@@ -1,9 +1,9 @@
-import { ClipboardCheck, CalendarClock, Inbox, Megaphone, PhoneForwarded } from 'lucide-react';
+import { ClipboardCheck, CalendarClock, PhoneOutgoing, Inbox, Megaphone, PhoneForwarded } from 'lucide-react';
 import { useLocale } from '../../lib/LocaleContext';
 import SectionHeading from '../SectionHeading';
 import StatusBadge from './StatusBadge';
 
-const icons = [ClipboardCheck, CalendarClock, Inbox, Megaphone, PhoneForwarded];
+const icons = [ClipboardCheck, CalendarClock, PhoneOutgoing, Inbox, Megaphone, PhoneForwarded];
 
 export default function GrcUseCases() {
   const { copy } = useLocale();
