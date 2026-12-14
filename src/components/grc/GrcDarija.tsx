@@ -19,13 +19,13 @@ export default function GrcDarija() {
         <ul className="mt-10 grid gap-4 lg:grid-cols-2">
           {darija.examples.map((example) => (
             <li key={example.role} className="surface p-6">
-              <p className="text-xs font-semibold tracking-[0.14em] text-primary uppercase">
+              <p className="text-xs font-semibold tracking-[0.14em] text-primary uppercase rtl:tracking-normal">
                 {example.role}
               </p>
               <blockquote
                 lang="ar"
                 dir="rtl"
-                className="mt-4 font-arabic text-lg leading-relaxed text-foreground"
+                className="mt-4 font-arabic text-lg leading-[1.85] text-foreground"
               >
                 {example.text}
               </blockquote>

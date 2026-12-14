@@ -1,6 +1,7 @@
 import { type FormEvent, type InputHTMLAttributes, useState } from 'react';
 import { CONTACT_EMAIL, type Copy } from '../copy';
 import { useLocale } from '../lib/LocaleContext';
+import BidiText from './BidiText';
 import SectionHeading from './SectionHeading';
 
 type Props = {
@@ -93,7 +94,7 @@ export default function Contact({ content }: Props) {
             </div>
           </div>
           <button type="submit" className="btn-primary mt-6 w-full" disabled={status === 'sending'}>
-            {status === 'sending' ? fields.sending : fields.submit}
+            <BidiText>{status === 'sending' ? fields.sending : fields.submit}</BidiText>
           </button>
           <p className="mt-3 text-xs leading-relaxed text-muted" aria-live="polite">
             {statusText}

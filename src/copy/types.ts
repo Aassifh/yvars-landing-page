@@ -20,6 +20,6 @@ export const LOCALES: readonly Locale[] = ['fr', 'en', 'ar'];
 export const LOCALE_LABELS: Record<Locale, string> = {
   fr: 'Français',
   en: 'English',
-  ar: 'العربية',
+  ar: 'الدارجة',
 };
 export const STORAGE_KEY = 'yvars-lang';

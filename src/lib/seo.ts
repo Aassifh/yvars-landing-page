@@ -47,6 +47,7 @@ export function syncDocumentMeta(locale: Locale, copy: Copy) {
   const root = document.documentElement;
   root.lang = locale;
   root.dir = locale === 'ar' ? 'rtl' : 'ltr';
+  root.classList.toggle('page-grc', grc);
 
   setMeta('name', 'description', description);
   setMeta('property', 'og:title', title);

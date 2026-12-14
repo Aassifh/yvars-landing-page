@@ -1,3 +1,12 @@
+import BidiText from '../BidiText';
+
+const TONE_CLASS: Record<string, string> = {
+  soon: 'inline-flex max-w-full items-center rounded-full border border-border bg-slate-50 px-2.5 py-1 text-[0.7rem] font-semibold leading-none text-muted whitespace-nowrap',
+  beta: 'inline-flex max-w-full items-center rounded-full border border-violet-200 bg-violet-50 px-2.5 py-1 text-[0.7rem] font-semibold leading-none text-violet-800 whitespace-nowrap',
+  pilot:
+    'chip py-1 text-[0.7rem] leading-none',
+};
+
 export default function StatusBadge({
   children,
   tone = 'pilot',
@@ -6,9 +15,9 @@ export default function StatusBadge({
   tone?: string;
 }) {
   if (!children) return null;
-  const className =
-    tone === 'soon'
-      ? 'inline-flex rounded-full border border-border bg-slate-50 px-2.5 py-0.5 text-[0.7rem] font-semibold tracking-wide text-muted uppercase'
-      : 'chip';
-  return <span className={className}>{children}</span>;
+  return (
+    <span className={TONE_CLASS[tone] ?? TONE_CLASS.pilot}>
+      <BidiText>{children}</BidiText>
+    </span>
+  );
 }

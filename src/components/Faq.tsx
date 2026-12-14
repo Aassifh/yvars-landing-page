@@ -22,14 +22,14 @@ export default function Faq({ faq }: Props) {
               name="faq"
               className="surface group px-5 transition-colors duration-200 open:border-primary/25"
             >
-              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 text-start text-base font-semibold tracking-tight text-foreground transition-colors duration-200 hover:text-primary [&::-webkit-details-marker]:hidden">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 text-start text-base font-semibold tracking-tight text-foreground transition-colors duration-200 hover:text-primary rtl:tracking-normal [&::-webkit-details-marker]:hidden">
                 {item.q}
                 <ChevronDown
                   className="size-5 shrink-0 text-muted transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
                   aria-hidden
                 />
               </summary>
-              <p className="pb-5 text-sm leading-relaxed text-muted">{item.a}</p>
+              <p className="pb-5 text-sm leading-relaxed text-muted rtl:leading-[1.85]">{item.a}</p>
             </details>
           ))}
         </div>

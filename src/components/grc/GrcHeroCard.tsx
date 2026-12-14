@@ -13,7 +13,7 @@ export default function GrcHeroCard() {
   return (
     <div className="surface overflow-hidden p-5 shadow-md ring-1 ring-border/70 sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-xs font-semibold tracking-[0.14em] text-primary uppercase">
+        <p className="text-xs font-semibold tracking-[0.14em] text-primary uppercase rtl:tracking-normal">
           {card.eyebrow}
         </p>
         <span className="chip inline-flex items-center gap-1.5">
@@ -22,7 +22,7 @@ export default function GrcHeroCard() {
         </span>
       </div>
 
-      <h2 className="mt-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
+      <h2 className="mt-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl rtl:tracking-normal">
         {card.title}
       </h2>
 
@@ -44,18 +44,20 @@ export default function GrcHeroCard() {
       <blockquote
         lang="ar"
         dir="rtl"
-        className="mt-5 rounded-xl border border-border bg-slate-50/80 p-4 font-arabic text-base leading-relaxed text-foreground"
+        className="mt-5 rounded-xl border border-border bg-slate-50/80 p-4 font-arabic text-base leading-[1.85] text-foreground"
       >
         {card.quote}
       </blockquote>
       <p className="mt-2 text-xs leading-relaxed text-muted">{card.quoteCaption}</p>
-      <p className="mt-3 text-xs font-semibold tracking-wide text-primary uppercase">
+      <p className="mt-3 text-xs font-semibold tracking-wide text-primary uppercase rtl:tracking-normal">
         {card.transcriptLabel}
       </p>
 
       <div className="mt-5 rounded-xl border border-border bg-white p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="text-xs font-semibold tracking-wide text-muted uppercase">{log.title}</p>
+          <p className="text-xs font-semibold tracking-wide text-muted uppercase rtl:tracking-normal">
+            {log.title}
+          </p>
           <StatusBadge tone="pilot">{copy.grc.crmBadge}</StatusBadge>
         </div>
         <ul className="mt-3 space-y-2">

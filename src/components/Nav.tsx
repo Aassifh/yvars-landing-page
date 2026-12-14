@@ -3,6 +3,7 @@ import { Menu, X } from 'lucide-react';
 import { useActiveSection } from '../lib/useActiveSection';
 import { useLocale } from '../lib/LocaleContext';
 import { homeHref, isGrcPage, panelHref, sectionHref } from '../lib/site';
+import BidiText from './BidiText';
 import LangSwitcher from './LangSwitcher';
 import Logo from './Logo';
 
@@ -122,8 +123,8 @@ export default function Nav() {
               {copy.nav.participate}
             </a>
           )}
-          <a href={contactHref} className="btn-primary hidden lg:inline-flex">
-            {ctaLabel}
+          <a href={contactHref} className="btn-primary hidden shrink-0 lg:inline-flex">
+            <BidiText>{ctaLabel}</BidiText>
           </a>
           <button
             ref={buttonRef}
@@ -131,10 +132,10 @@ export default function Nav() {
             className="inline-flex size-11 cursor-pointer items-center justify-center rounded-xl border border-border bg-card text-foreground transition-colors duration-200 hover:bg-accent lg:hidden"
             aria-expanded={open}
             aria-controls={menuId}
+            aria-label={open ? copy.nav.closeMenu : copy.nav.openMenu}
             onClick={() => setOpen((v) => !v)}
           >
             {open ? <X className="size-5" aria-hidden /> : <Menu className="size-5" aria-hidden />}
-            <span className="sr-only">{open ? copy.nav.closeMenu : copy.nav.openMenu}</span>
           </button>
         </div>
       </div>
@@ -174,7 +175,7 @@ export default function Nav() {
               </a>
             )}
             <a href={contactHref} className="btn-primary mt-1 w-full" onClick={() => setOpen(false)}>
-              {ctaLabel}
+              <BidiText>{ctaLabel}</BidiText>
             </a>
           </nav>
         </div>

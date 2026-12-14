@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLocale } from '../lib/LocaleContext';
 import { isGrcPage, sectionHref } from '../lib/site';
+import BidiText from './BidiText';
 
 export default function MobileCta() {
   const { copy } = useLocale();
@@ -27,7 +28,7 @@ export default function MobileCta() {
       style={{ paddingBottom: 'max(0.75rem, env(safe-area-inset-bottom))' }}
     >
       <a href={grc ? '#contact' : sectionHref('#contact')} className="btn-primary w-full">
-        {grc ? copy.grc.cta : copy.nav.cta}
+        <BidiText>{grc ? copy.grc.cta : copy.nav.cta}</BidiText>
       </a>
     </div>
   );
