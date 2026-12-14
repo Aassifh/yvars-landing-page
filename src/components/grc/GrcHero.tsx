@@ -28,7 +28,7 @@ export default function GrcHero() {
               </span>
             ))}
           </h1>
-          <p className="mt-4 text-sm font-medium tracking-tight text-foreground rtl:tracking-normal">
+          <p className="mt-5 inline-flex max-w-xl rounded-xl border border-primary/25 bg-accent px-4 py-3 text-sm font-semibold leading-relaxed text-foreground rtl:max-w-lg">
             {hero.languages}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">

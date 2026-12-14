@@ -40,6 +40,6 @@ Optional: copy `.env.example` to `.env` to set `VITE_CONTACT_EMAIL`.
 ## Notes
 
 - Copy lives in `src/copy/` (`fr.ts` is the schema source; `en.ts` and `ar.ts` match it). Locale detection is in `src/copy/index.ts`.
-- CRC / GRC claims (live vs programme pilote / bientôt) live in `src/copy/grcClaims.ts` so they can be adjusted without hunting through the page.
+- CRC / GRC claims (live vs Extensions YVARS / Bientôt) live in `src/copy/grcClaims.ts` so they can be adjusted without hunting through the page.
 - Do not add `/admin`, Google SSO, or “Se connecter”.
 - Do not claim worldwide panels, video interviews, or fake social proof.

@@ -58,7 +58,7 @@ export default function GrcHeroCard() {
           <p className="text-xs font-semibold tracking-wide text-muted uppercase rtl:tracking-normal">
             {log.title}
           </p>
-          <StatusBadge tone="pilot">{copy.grc.crmBadge}</StatusBadge>
+          <StatusBadge tone="extension">{copy.grc.crmBadge}</StatusBadge>
         </div>
         <ul className="mt-3 space-y-2">
           {log.items.map((item) => (

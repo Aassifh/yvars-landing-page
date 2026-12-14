@@ -3,22 +3,26 @@
  *
  * LIVE (safe to present as available):
  *   - Voice in the browser and by inbound phone
- *   - French, English, Moroccan Darija
+ *   - French, English, Moroccan Darija (capability: understands and speaks)
  *   - Live transcript stored per session (the transcript is the record)
  *   - Agent ends the call cleanly
  *   - Noise cancellation on phone calls
  *   - App hosting in the EU (GCP Belgium, europe-west1)
  *
- * PROGRAMME PILOTE / BIENTÔT (never present as live):
- *   - Outbound campaigns, callbacks, appointment reminders
- *   - Moroccan or French local numbers
- *   - Transfer to a human agent
- *   - Call recording / replay
- *   - CRM write-back, Salesforce or in-house (pilot):
+ * EXTENSIONS YVARS (not presented as the default live product):
+ *   - CRM write-back, Salesforce or in-house:
  *       Salesforce: Task + call-summary via REST API
  *       In-house CRM: generic connector — signed outbound webhooks and/or
  *       client REST API; client can trigger calls via a YVARS REST API
- *   - Production-grade Darija for call centers (CRC Darija = bêta)
+ *   - NPS/CSAT surveys
+ *   - Appointment reminders
+ *
+ * BIENTÔT / COMING SOON:
+ *   - Outbound campaigns, callbacks
+ *   - Moroccan or French local numbers
+ *   - Transfer to a human agent
+ *   - Call recording / replay
+ *   - Inbound FAQ with a knowledge base
  *
  * NEVER CLAIM:
  *   Service Cloud Voice, Open CTI, AppExchange, Salesforce certified/native,
@@ -31,28 +35,29 @@ export const grcClaims = {
   fr: {
     labels: {
       soon: 'Bientôt',
-      pilot: 'Programme pilote',
-      beta: 'Bêta',
+      extension: 'Extension YVARS',
+      extensions: 'Extensions YVARS',
       illustration: 'Illustration',
     },
-    cta: 'Rejoindre le programme pilote',
+    cta: 'Demander une démo',
     ctaSecondary: 'Voir le fonctionnement',
+    darijaLine: 'YVARS comprend et parle la darija marocaine',
     neverLine:
       'Nous ne revendiquons pas Service Cloud Voice, Open CTI, AppExchange, une app Salesforce certifiée ou native, des connecteurs préconstruits vers d’autres CRM nommés (Dynamics, Zendesk, HubSpot, SAP, etc.), un déploiement on-premise, une certification RGPD ou CNDP, ni une résidence des données en France ou au Maroc.',
     liveIntro:
-      'YVARS tient déjà des conversations vocales dans le navigateur et en appel téléphonique entrant, en français, en anglais et en darija marocain. Transcription live par session, fin d’appel propre, réduction de bruit sur le téléphone. L’application est hébergée dans l’UE (GCP Belgique).',
+      'Voix dans le navigateur et en appel entrant. Transcript par session, fin d’appel propre, réduction de bruit. Hébergé dans l’UE (GCP Belgique).',
     liveItems: [
       {
-        title: 'Navigateur et téléphone',
-        body: 'Conversations vocales dans le navigateur et en appel entrant.',
+        title: 'YVARS comprend et parle la darija marocaine',
+        body: 'Aussi le français et l’anglais, dans le même appel.',
       },
       {
-        title: 'Français, anglais, darija',
-        body: 'Trois langues à l’oral. En CRC, le darija marocain est en bêta — pas un agent de grade production.',
+        title: 'Navigateur et téléphone',
+        body: 'Conversation vocale dans le navigateur, ou appel entrant.',
       },
       {
         title: 'Transcript live',
-        body: 'La transcription est stockée par session. C’est le record : pas d’enregistrement ni de replay.',
+        body: 'Stocké par session. C’est le record : pas d’enregistrement, pas de replay.',
       },
       {
         title: 'Fin d’appel',
@@ -60,91 +65,91 @@ export const grcClaims = {
       },
       {
         title: 'Réduction de bruit',
-        body: 'Annulation de bruit sur les appels téléphoniques.',
+        body: 'Sur les appels téléphoniques.',
       },
       {
         title: 'Hébergement UE',
-        body: 'Application hébergée dans l’UE (GCP Belgique, europe-west1). Ce n’est pas une résidence France ou Maroc.',
+        body: 'Application hébergée dans l’UE (GCP Belgique, europe-west1). Pas une résidence France ou Maroc.',
       },
     ],
     darija: {
-      badge: 'Bêta',
+      badge: '',
       crcNote:
-        'En contexte CRC, le darija est en bêta. Nous ne vendons pas un agent CRC darija de grade production.',
+        'YVARS comprend et parle la darija marocaine, ainsi que le français et l’anglais.',
     },
     crm: {
       productName: 'votre CRM (Salesforce ou CRM interne)',
-      badge: 'Programme pilote',
-      statusPhrase: 'programme pilote',
+      badge: 'Extension YVARS',
+      statusPhrase: 'extension YVARS',
       heroClause:
-        'L’intégration à votre CRM (Salesforce ou CRM interne) est un programme pilote. Salesforce, en exemple nommé : write-back d’une Task et de la synthèse d’appel via l’API REST. CRM maison : connecteur générique (webhooks HMAC, API REST). Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas de connecteurs préconstruits Dynamics / Zendesk / HubSpot / SAP, pas de déploiement on-premise.',
+        'L’écriture dans votre CRM (Salesforce ou CRM interne) est une extension YVARS. Salesforce, en exemple : Task + synthèse d’appel via REST. CRM interne : webhooks HMAC et/ou API REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas de connecteurs Dynamics / Zendesk / HubSpot / SAP, pas d’on-premise.',
       howStep: {
-        title: 'Journalisation dans votre CRM',
-        body: 'Programme pilote : YVARS se branche sur votre CRM — Salesforce ou un CRM interne. Salesforce (exemple) : Task + synthèse via REST. CRM maison : webhooks sortants signés HMAC et/ou API REST du client ; le client peut déclencher des appels via une API REST YVARS. Payload JSON, retries.',
+        title: 'Retour dans votre CRM',
+        body: 'Extension YVARS : Salesforce (Task + synthèse via REST) ou CRM interne (webhooks HMAC / API REST, payload JSON, retries). Le client peut déclencher des appels via une API REST YVARS.',
       },
       section: {
-        eyebrow: 'Intégrations CRM',
-        title: 'Votre CRM — Salesforce, ou l’outil interne du CRC.',
+        eyebrow: 'Extensions YVARS',
+        title: 'Le dossier revient dans votre CRM.',
         subtitle:
-          'Les banques et centres d’appels marocains tournent souvent un CRM maison. Le pilote s’adapte : Salesforce comme exemple nommé, ou un connecteur générique vers votre API. Pas un contact center Salesforce, pas une suite de connecteurs du marché.',
+          'Salesforce, ou le CRM interne du CRC. Pas de connecteur Dynamics, Zendesk, HubSpot ou SAP.',
         disclaimer:
-          'Programme pilote. Deux voies : Salesforce (Task + synthèse via REST) ou CRM interne (webhooks HMAC / API REST). Nous n’avons pas de connecteurs préconstruits Dynamics, Zendesk, HubSpot, SAP ou autres CRM nommés. Pas de déploiement on-premise. Pas Service Cloud Voice, Open CTI, AppExchange, ni app Salesforce certifiée ou native. Les cartes ci-dessous sont illustratives, pas un org client.',
+          'Extension YVARS. Deux voies : Salesforce (Task + synthèse via REST) ou CRM interne (webhooks HMAC / API REST). Pas de connecteurs préconstruits Dynamics, Zendesk, HubSpot, SAP. Pas d’on-premise. Pas Service Cloud Voice, Open CTI, AppExchange, ni app Salesforce certifiée ou native. Cartes illustratives, pas un org client.',
       },
       salesforce: {
         title: 'Salesforce',
-        body: 'Write-back d’une Task et de la synthèse d’appel via l’API REST Salesforce. Salesforce est un exemple nommé, pas le seul CRM visé.',
+        body: 'Task et synthèse d’appel via l’API REST. Salesforce est un exemple, pas le seul CRM.',
         items: [
           {
             title: 'Task + synthèse',
-            body: 'Après l’appel, une Task rattachée au Contact / Lead et un write-back de la synthèse. La transcription live existe déjà par session ; l’écriture Salesforce est le pilote.',
+            body: 'Après l’appel : une Task sur le Contact / Lead, et la synthèse. Le transcript live existe déjà ; l’écriture Salesforce est l’extension.',
           },
           {
             title: 'API REST',
-            body: 'Périmètre du pilote : API REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une application certifiée ou native.',
+            body: 'Périmètre : REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native.',
           },
         ],
       },
       inhouse: {
         title: 'CRM interne',
-        body: 'Connecteur générique pour un CRM maison. YVARS pousse le résultat d’appel ; le client peut aussi déclencher des appels.',
+        body: 'Connecteur générique. YVARS pousse le résultat d’appel ; le client peut lancer des appels.',
         items: [
           {
             title: 'Webhooks sortants',
-            body: 'Payload JSON : synthèse de transcription, score NPS/CSAT, tags, flag de suivi. Webhooks signés HMAC, avec retries.',
+            body: 'JSON : synthèse, score NPS/CSAT, tags, flag de suivi. Signés HMAC, avec retries.',
           },
           {
             title: 'API REST',
-            body: 'YVARS peut appeler l’API REST du client. Le client peut déclencher des appels via une API REST YVARS. Pas de connecteur nommé hors Salesforce, pas d’on-premise.',
+            body: 'YVARS appelle l’API du client. Le client déclenche des appels via une API REST YVARS. Pas d’autre CRM nommé, pas d’on-premise.',
           },
         ],
       },
       faq: {
         q: 'Vous ne vous intégrez qu’à Salesforce ?',
-        a: 'Non. Le programme pilote vise votre CRM : Salesforce (exemple nommé) ou un CRM interne. Salesforce : Task + synthèse via REST. CRM maison : webhooks HMAC et/ou API REST, payload JSON, retries ; le client peut déclencher des appels via une API REST YVARS. Pas de connecteurs préconstruits Dynamics, Zendesk, HubSpot, SAP, etc. Pas de déploiement on-premise.',
+        a: 'Non. L’extension vise votre CRM : Salesforce (exemple) ou un CRM interne. Salesforce : Task + synthèse via REST. Interne : webhooks HMAC et/ou API REST, JSON, retries ; le client peut lancer des appels via une API REST YVARS. Pas de connecteurs Dynamics, Zendesk, HubSpot, SAP. Pas d’on-premise.',
       },
       faqSalesforce: {
         q: 'L’intégration Salesforce est-elle native, certifiée, ou sur AppExchange ?',
-        a: 'Non. C’est un programme pilote : écriture d’une Task et d’une synthèse d’appel via l’API REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native. Salesforce est un exemple, à côté du CRM interne.',
+        a: 'Non. Extension YVARS : Task et synthèse via REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native.',
       },
       contactHint:
-        'Votre CRM : Salesforce (Task + synthèse) ou CRM interne (webhooks / API) — l’intégration est un programme pilote, pas live',
+        'Votre CRM : Salesforce ou interne — écriture en extension YVARS, pas le produit live par défaut',
       cardLogTitle: 'Write-back CRM',
-      cardLogCaption: 'Maquette illustrative — programme pilote, pas un org client.',
+      cardLogCaption: 'Maquette — extension YVARS, pas un org client.',
       cardLogItems: [
-        { label: 'Salesforce', value: 'Task + synthèse via REST (exemple, pilote)' },
-        { label: 'CRM interne', value: 'Webhooks HMAC / API REST (pilote)' },
+        { label: 'Salesforce', value: 'Task + synthèse via REST' },
+        { label: 'CRM interne', value: 'Webhooks HMAC / API REST' },
       ],
     },
     soon: {
       handoff: {
         badge: 'Bientôt',
         title: 'Transfert vers un conseiller',
-        body: 'Bientôt : escalation vers un agent humain du CRC. Ce n’est pas disponible aujourd’hui. En pilote, l’agent clôt l’appel ; un dossier / callback se traite ensuite.',
+        body: 'Bientôt : escalation vers un agent humain. Pas disponible aujourd’hui. L’agent clôt l’appel ; le dossier se traite ensuite.',
       },
       outbound: {
         badge: 'Bientôt',
         title: 'Campagnes sortantes',
-        body: 'Bientôt. Hors du programme pilote actuel (enquêtes et rappels de RDV).',
+        body: 'Bientôt. Hors des extensions actuelles (enquêtes et rappels de RDV).',
       },
       callbacks: {
         badge: 'Bientôt',
@@ -152,57 +157,58 @@ export const grcClaims = {
         body: 'Bientôt. Pas une file de rappel live.',
       },
       reminders: {
-        badge: 'Programme pilote',
+        badge: 'Extension YVARS',
         title: 'Rappels de rendez-vous',
-        body: 'Offre du programme pilote (pas live) : confirmer / reporter un RDV, en français d’abord, darija en bêta.',
+        body: 'Extension YVARS : confirmer ou reporter un RDV, en darija, français ou anglais.',
       },
       surveys: {
-        badge: 'Programme pilote',
+        badge: 'Extension YVARS',
         title: 'Enquêtes de satisfaction (NPS / CSAT)',
-        body: 'Offre du programme pilote (pas live) : un script court, un score, un commentaire optionnel, puis clôture de l’appel.',
+        body: 'Extension YVARS : un script court, un score, un commentaire optionnel, puis clôture.',
       },
       inbound: {
         badge: 'Bientôt',
         title: 'Triage et FAQ entrants',
-        body: 'Bientôt sur la feuille de route. L’appel entrant existe déjà ; un CRC FAQ avec base de connaissance n’est pas l’offre pilote.',
+        body: 'Bientôt. L’appel entrant existe déjà ; une FAQ avec base de connaissance n’est pas l’offre actuelle.',
       },
       localNumbers: {
         badge: 'Bientôt',
         title: 'Numéros locaux MA / FR',
-        body: 'Bientôt. Pas de numéros locaux marocains ou français aujourd’hui. Le pilote s’appuie sur BYO SIP.',
+        body: 'Bientôt. Pas de numéros locaux marocains ou français aujourd’hui. BYO SIP en attendant.',
       },
       recording: {
         badge: 'Bientôt',
         title: 'Enregistrement et replay',
-        body: 'Pas live. La transcription est le record. Pas d’enregistrement audio ni de replay d’appel.',
+        body: 'Pas live. Le transcript est le record. Pas d’enregistrement audio ni de replay.',
       },
     },
   },
   en: {
     labels: {
       soon: 'Coming soon',
-      pilot: 'Pilot programme',
-      beta: 'Beta',
+      extension: 'YVARS extension',
+      extensions: 'YVARS extensions',
       illustration: 'Illustration',
     },
-    cta: 'Join the paid pilot',
+    cta: 'Request a demo',
     ctaSecondary: 'See how it works',
+    darijaLine: 'YVARS understands and speaks Moroccan Darija',
     neverLine:
       'We do not claim Service Cloud Voice, Open CTI, AppExchange, a certified or native Salesforce app, pre-built connectors for other named CRMs (Dynamics, Zendesk, HubSpot, SAP, etc.), on-premise deployment, GDPR or CNDP certification, or data residency in France or Morocco.',
     liveIntro:
-      'YVARS already runs voice conversations in the browser and on inbound phone, in French, English and Moroccan Darija. Live transcript per session, a clean hang-up, noise cancellation on phone calls. The app is hosted in the EU (GCP Belgium).',
+      'Voice in the browser and on inbound phone. Transcript per session, clean hang-up, noise cancellation. Hosted in the EU (GCP Belgium).',
     liveItems: [
       {
-        title: 'Browser and phone',
-        body: 'Voice conversations in the browser and on inbound calls.',
+        title: 'YVARS understands and speaks Moroccan Darija',
+        body: 'Also French and English, in the same call.',
       },
       {
-        title: 'French, English, Darija',
-        body: 'Three spoken languages. In a CRC, Moroccan Darija is beta — not a production-grade CRC agent.',
+        title: 'Browser and phone',
+        body: 'Voice in the browser, or an inbound call.',
       },
       {
         title: 'Live transcript',
-        body: 'The transcript is stored per session. That is the record: no recording and no replay.',
+        body: 'Stored per session. That is the record: no recording, no replay.',
       },
       {
         title: 'Clean hang-up',
@@ -210,91 +216,91 @@ export const grcClaims = {
       },
       {
         title: 'Noise cancellation',
-        body: 'Noise cancellation on phone calls.',
+        body: 'On phone calls.',
       },
       {
         title: 'EU hosting',
-        body: 'App hosted in the EU (GCP Belgium, europe-west1). This is not France or Morocco residency.',
+        body: 'App hosted in the EU (GCP Belgium, europe-west1). Not France or Morocco residency.',
       },
     ],
     darija: {
-      badge: 'Beta',
+      badge: '',
       crcNote:
-        'In a CRC context, Darija is beta. We are not selling a production-grade Darija CRC agent.',
+        'YVARS understands and speaks Moroccan Darija, as well as French and English.',
     },
     crm: {
       productName: 'your CRM (Salesforce or in-house)',
-      badge: 'Pilot programme',
-      statusPhrase: 'pilot programme',
+      badge: 'YVARS extension',
+      statusPhrase: 'YVARS extension',
       heroClause:
-        'Integration with your CRM (Salesforce or in-house) is a pilot programme. Salesforce, as a named example: Task + call-summary write-back via the REST API. In-house CRM: a generic connector (HMAC-signed webhooks, REST API). Not Service Cloud Voice, not Open CTI, not AppExchange, no pre-built Dynamics / Zendesk / HubSpot / SAP connectors, no on-premise deployment.',
+        'Write-back to your CRM (Salesforce or in-house) is a YVARS extension. Salesforce, as an example: Task + call summary via REST. In-house CRM: HMAC webhooks and/or REST API. Not Service Cloud Voice, not Open CTI, not AppExchange, no Dynamics / Zendesk / HubSpot / SAP connectors, no on-premise.',
       howStep: {
-        title: 'Logging into your CRM',
-        body: 'Pilot programme: YVARS connects to your CRM — Salesforce or an in-house system. Salesforce (example): Task + summary via REST. In-house CRM: HMAC-signed outbound webhooks and/or the client’s REST API; the client can trigger calls via a YVARS REST API. JSON payload, retries.',
+        title: 'Back into your CRM',
+        body: 'YVARS extension: Salesforce (Task + summary via REST) or in-house CRM (HMAC webhooks / REST API, JSON payload, retries). The client can trigger calls via a YVARS REST API.',
       },
       section: {
-        eyebrow: 'CRM integrations',
-        title: 'Your CRM — Salesforce, or the CRC’s own system.',
+        eyebrow: 'YVARS extensions',
+        title: 'The case lands back in your CRM.',
         subtitle:
-          'Banks and Moroccan call centers often run a home-made CRM. The pilot fits: Salesforce as a named example, or a generic connector to your API. Not a Salesforce contact center, not a catalogue of market connectors.',
+          'Salesforce, or the CRC’s own CRM. No Dynamics, Zendesk, HubSpot or SAP connector.',
         disclaimer:
-          'Pilot programme. Two paths: Salesforce (Task + summary via REST) or in-house CRM (HMAC webhooks / REST API). No pre-built connectors for Dynamics, Zendesk, HubSpot, SAP or other named CRMs. No on-premise deployment. Not Service Cloud Voice, Open CTI, AppExchange, or a certified/native Salesforce app. Cards below are illustrative, not a customer org.',
+          'YVARS extension. Two paths: Salesforce (Task + summary via REST) or in-house CRM (HMAC webhooks / REST API). No pre-built connectors for Dynamics, Zendesk, HubSpot, SAP. No on-premise. Not Service Cloud Voice, Open CTI, AppExchange, or a certified/native Salesforce app. Cards are illustrative, not a customer org.',
       },
       salesforce: {
         title: 'Salesforce',
-        body: 'Write-back of a Task and the call summary via the Salesforce REST API. Salesforce is a named example, not the only CRM in scope.',
+        body: 'Task and call summary via the REST API. Salesforce is an example, not the only CRM.',
         items: [
           {
             title: 'Task + summary',
-            body: 'After the call, a Task on the Contact / Lead and a summary write-back. The live transcript already exists per session; Salesforce write-back is the pilot.',
+            body: 'After the call: a Task on the Contact / Lead, and the summary. The live transcript already exists; Salesforce write-back is the extension.',
           },
           {
             title: 'REST API',
-            body: 'Pilot scope: REST API. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
+            body: 'Scope: REST. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
           },
         ],
       },
       inhouse: {
         title: 'In-house CRM',
-        body: 'A generic connector for a home-made CRM. YVARS pushes the call result; the client can also trigger calls.',
+        body: 'Generic connector. YVARS pushes the call result; the client can trigger calls.',
         items: [
           {
             title: 'Outbound webhooks',
-            body: 'JSON payload: transcript summary, NPS/CSAT score, tags, follow-up flag. HMAC-signed webhooks, with retries.',
+            body: 'JSON: summary, NPS/CSAT score, tags, follow-up flag. HMAC-signed, with retries.',
           },
           {
             title: 'REST API',
-            body: 'YVARS can call the client’s REST API. The client can trigger calls via a YVARS REST API. No named connector outside Salesforce, no on-premise.',
+            body: 'YVARS calls the client’s API. The client triggers calls via a YVARS REST API. No other named CRM, no on-premise.',
           },
         ],
       },
       faq: {
         q: 'Do you only integrate with Salesforce?',
-        a: 'No. The pilot programme targets your CRM: Salesforce (named example) or an in-house CRM. Salesforce: Task + summary via REST. In-house: HMAC-signed webhooks and/or REST API, JSON payload, retries; the client can trigger calls via a YVARS REST API. No pre-built connectors for Dynamics, Zendesk, HubSpot, SAP, etc. No on-premise deployment.',
+        a: 'No. The extension targets your CRM: Salesforce (example) or in-house. Salesforce: Task + summary via REST. In-house: HMAC webhooks and/or REST API, JSON, retries; the client can trigger calls via a YVARS REST API. No Dynamics, Zendesk, HubSpot, SAP connectors. No on-premise.',
       },
       faqSalesforce: {
         q: 'Is the Salesforce integration native, certified, or on AppExchange?',
-        a: 'No. It is a pilot programme: writing a Task and a call summary via the REST API. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app. Salesforce is an example, alongside in-house CRM.',
+        a: 'No. YVARS extension: Task and summary via REST. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
       },
       contactHint:
-        'Your CRM: Salesforce (Task + summary) or in-house (webhooks / API) — the integration is a pilot programme, not live',
+        'Your CRM: Salesforce or in-house — write-back is a YVARS extension, not the default live product',
       cardLogTitle: 'CRM write-back',
-      cardLogCaption: 'Illustrative mockup — pilot programme, not a customer org.',
+      cardLogCaption: 'Mockup — YVARS extension, not a customer org.',
       cardLogItems: [
-        { label: 'Salesforce', value: 'Task + summary via REST (example, pilot)' },
-        { label: 'In-house CRM', value: 'HMAC webhooks / REST API (pilot)' },
+        { label: 'Salesforce', value: 'Task + summary via REST' },
+        { label: 'In-house CRM', value: 'HMAC webhooks / REST API' },
       ],
     },
     soon: {
       handoff: {
         badge: 'Coming soon',
         title: 'Transfer to an advisor',
-        body: 'Coming soon: escalation to a human CRC agent. Not available today. In the pilot, the agent ends the call; a case / callback is handled afterwards.',
+        body: 'Coming soon: escalation to a human agent. Not available today. The agent ends the call; the case is handled afterwards.',
       },
       outbound: {
         badge: 'Coming soon',
         title: 'Outbound campaigns',
-        body: 'Coming soon. Outside the current pilot (surveys and appointment reminders).',
+        body: 'Coming soon. Outside current extensions (surveys and appointment reminders).',
       },
       callbacks: {
         badge: 'Coming soon',
@@ -302,179 +308,179 @@ export const grcClaims = {
         body: 'Coming soon. Not a live callback queue.',
       },
       reminders: {
-        badge: 'Pilot programme',
+        badge: 'YVARS extension',
         title: 'Appointment reminders',
-        body: 'Pilot offer (not live): confirm / reschedule an appointment, French first, Darija in beta.',
+        body: 'YVARS extension: confirm or reschedule an appointment, in Darija, French or English.',
       },
       surveys: {
-        badge: 'Pilot programme',
+        badge: 'YVARS extension',
         title: 'Satisfaction surveys (NPS / CSAT)',
-        body: 'Pilot offer (not live): a short script, a score, an optional comment, then the call ends.',
+        body: 'YVARS extension: a short script, a score, an optional comment, then the call ends.',
       },
       inbound: {
         badge: 'Coming soon',
         title: 'Inbound triage and FAQ',
-        body: 'Coming soon on the roadmap. Inbound calling already exists; a CRC FAQ with a knowledge base is not the pilot offer.',
+        body: 'Coming soon. Inbound calling already exists; a FAQ with a knowledge base is not the current offer.',
       },
       localNumbers: {
         badge: 'Coming soon',
         title: 'Local MA / FR numbers',
-        body: 'Coming soon. No Moroccan or French local numbers today. The pilot uses BYO SIP.',
+        body: 'Coming soon. No Moroccan or French local numbers today. BYO SIP in the meantime.',
       },
       recording: {
         badge: 'Coming soon',
         title: 'Recording and replay',
-        body: 'Not live. The transcript is the record. No audio recording and no call replay.',
+        body: 'Not live. The transcript is the record. No audio recording and no replay.',
       },
     },
   },
   ar: {
     labels: {
-      soon: 'قريب',
-      pilot: 'برنامج pilote',
-      beta: 'Bêta',
-      illustration: 'مثال',
+      soon: 'قريبًا',
+      extension: 'إضافة YVARS',
+      extensions: 'إضافات YVARS',
+      illustration: 'توضيح',
     },
-    cta: 'دخلو فالبرنامج pilote',
-    ctaSecondary: 'شوفو كيفاش كايخدم',
+    cta: 'اطلب عرضاً توضيحياً',
+    ctaSecondary: 'شاهدوا كيف يعمل',
+    darijaLine: 'YVARS يفهم ويتحدث الدارجة المغربية',
     neverLine:
-      'ما كندعيوش Service Cloud Voice، ولا Open CTI، ولا AppExchange، ولا تطبيق Salesforce معتمد ولا native، ولا connecteurs جاهزين لـ CRM خرين مسماين (Dynamics، Zendesk، HubSpot، SAP، إلخ)، ولا نشر on-premise، ولا شهادة RGPD ولا CNDP، ولا إقامة البيانات فالمغرب ولا فرنسا.',
+      'لا ندّعي Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيق Salesforce معتمدًا أو أصليًا، ولا موصلات جاهزة لـ CRM أخرى مسماة (Dynamics وZendesk وHubSpot وSAP وغيرها)، ولا نشرًا محليًا on-premise، ولا شهادة RGPD أو CNDP، ولا إقامة بيانات في فرنسا أو المغرب.',
     liveIntro:
-      'دابا YVARS كيهضر مع الكليان فالمتصفح وفالتيليفون الداخل، بالفرنسية والإنجليزية والدارجة المغربية. transcript live لكل session، كيسالي المكالمة مزيان، وفيه إلغاء الضوضاء فالتيليفون. التطبيق مستضاف فالاتحاد الأوروبي (GCP بلجيكا).',
+      'صوت في المتصفح وعلى الهاتف الوارد. تفريغ لكل جلسة، إنهاء نظيف، إلغاء ضوضاء. مستضاف في الاتحاد الأوروبي (GCP بلجيكا).',
     liveItems: [
       {
-        title: 'المتصفح والتيليفون',
-        body: 'محادثات صوتية فالمتصفح وفالمكالمات الداخلة.',
+        title: 'YVARS يفهم ويتحدث الدارجة المغربية',
+        body: 'وكذلك الفرنسية والإنجليزية، في المكالمة نفسها.',
       },
       {
-        title: 'فرنسية، إنجليزية، دارجة',
-        body: 'تلاتة داللغات كيتهدرو. فالمراكز، الدارجة المغربية Bêta — ماشي وكيل production.',
+        title: 'المتصفح والهاتف',
+        body: 'محادثة صوتية في المتصفح، أو مكالمة واردة.',
       },
       {
-        title: 'transcript live',
-        body: 'الـ transcript كيتسجل لكل session. هادشي هو السجل: ما كاينش تسجيل صوتي ولا replay.',
+        title: 'تفريغ مباشر',
+        body: 'يُحفظ لكل جلسة. هذا هو السجل: لا تسجيل ولا إعادة تشغيل.',
       },
       {
-        title: 'ساليان المكالمة',
-        body: 'الوكيل كيسالي المكالمة مزيان ونقي.',
+        title: 'إنهاء المكالمة',
+        body: 'ينهى الوكيل المكالمة بشكل نظيف.',
       },
       {
         title: 'إلغاء الضوضاء',
-        body: 'إلغاء الضوضاء فالمكالمات ديال التيليفون.',
+        body: 'على المكالمات الهاتفية.',
       },
       {
         title: 'استضافة أوروبية',
-        body: 'التطبيق مستضاف فالاتحاد الأوروبي (GCP بلجيكا، europe-west1). هادشي ماشي إقامة البيانات فالمغرب ولا فرنسا.',
+        body: 'التطبيق مستضاف في الاتحاد الأوروبي (GCP بلجيكا، europe-west1). ليست إقامة فرنسا أو المغرب.',
       },
     ],
     darija: {
-      badge: 'Bêta',
-      crcNote:
-        'فالمراكز، الدارجة Bêta. ما كنبيعوش وكيل دارجة بدرجة production للـ CRC.',
+      badge: '',
+      crcNote: 'YVARS يفهم ويتحدث الدارجة المغربية، وكذلك الفرنسية والإنجليزية.',
     },
     crm: {
-      productName: 'CRM ديالكم (Salesforce ولا CRM داخلي)',
-      badge: 'برنامج pilote',
-      statusPhrase: 'برنامج pilote',
+      productName: 'نظام CRM لديكم (Salesforce أو CRM داخلي)',
+      badge: 'إضافة YVARS',
+      statusPhrase: 'إضافة YVARS',
       heroClause:
-        'التكامل مع CRM ديالكم (Salesforce ولا CRM داخلي) برنامج pilote. Salesforce، كمثال مسمّى: write-back ديال Task وملخص المكالمة عبر REST API. CRM داخلي: connecteur عام (webhooks HMAC، REST API). ماشي Service Cloud Voice، ماشي Open CTI، ماشي AppExchange، ما كاينش connecteurs جاهزين لـ Dynamics / Zendesk / HubSpot / SAP، وما كاينش نشر on-premise.',
+        'الكتابة إلى نظام CRM لديكم (Salesforce أو CRM داخلي) إضافة YVARS. Salesforce كمثال: Task وملخص المكالمة عبر REST. CRM داخلي: webhooks HMAC و/أو REST API. ليس Service Cloud Voice ولا Open CTI ولا AppExchange، ولا موصلات Dynamics / Zendesk / HubSpot / SAP، ولا نشرًا محليًا.',
       howStep: {
-        title: 'التسجيل فـ CRM ديالكم',
-        body: 'برنامج pilote: YVARS كيتّصل بـ CRM ديالكم — Salesforce ولا CRM داخلي. Salesforce (مثال): Task + ملخص عبر REST. CRM داخلي: webhooks خارجة موقعة HMAC و/ولا REST API ديال العميل؛ العميل يقدر يطلق المكالمات عبر REST API ديال YVARS. payload JSON و retries.',
+        title: 'العودة إلى نظام CRM لديكم',
+        body: 'إضافة YVARS: Salesforce (Task + ملخص عبر REST) أو CRM داخلي (webhooks HMAC / REST API، حمولة JSON، إعادة محاولات). يمكن للعميل إطلاق مكالمات عبر REST API لـ YVARS.',
       },
       section: {
-        eyebrow: 'تكاملات CRM',
-        title: 'CRM ديالكم — Salesforce، ولا الأداة الداخلية ديال المركز.',
+        eyebrow: 'إضافات YVARS',
+        title: 'يعود الملف إلى نظام CRM لديكم.',
         subtitle:
-          'البنوك ومراكز الاتصال فالمغرب غالباً كيشغّلو CRM منزلِي. البرنامج pilote كيتأقلم: Salesforce كمثال مسمّى، ولا connecteur عام لـ API ديالكم. ماشي contact center ديال Salesforce، وماشي كتالوج ديال connecteurs السوق.',
+          'Salesforce، أو CRM المركز الداخلي. لا موصل Dynamics أو Zendesk أو HubSpot أو SAP.',
         disclaimer:
-          'برنامج pilote. جوج مسارات: Salesforce (Task + ملخص عبر REST) ولا CRM داخلي (webhooks HMAC / REST API). ما كاينش connecteurs جاهزين لـ Dynamics، Zendesk، HubSpot، SAP ولا CRM خرين مسماين. ما كاينش نشر on-premise. ماشي Service Cloud Voice، Open CTI، AppExchange، ولا تطبيق Salesforce معتمد ولا native. البطاقات لتحت غير مثال، ماشي org ديال عميل.',
+          'إضافة YVARS. مساران: Salesforce (Task + ملخص عبر REST) أو CRM داخلي (webhooks HMAC / REST API). لا موصلات جاهزة لـ Dynamics أو Zendesk أو HubSpot أو SAP. لا نشر on-premise. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيق Salesforce معتمدًا أو أصليًا. البطاقات توضيحية، وليست بيئة عميل.',
       },
       salesforce: {
         title: 'Salesforce',
-        body: 'write-back ديال Task وملخص المكالمة عبر Salesforce REST API. Salesforce مثال مسمّى، ماشي الوحيد CRM اللي كنستهدفو.',
+        body: 'Task وملخص المكالمة عبر REST API. Salesforce مثال، وليس نظام CRM الوحيد.',
         items: [
           {
             title: 'Task + ملخص',
-            body: 'من بعد المكالمة، Task على Contact / Lead و write-back ديال الملخص. الـ transcript live كاين لكل session؛ الكتابة لـ Salesforce هي البرنامج pilote.',
+            body: 'بعد المكالمة: Task على Contact / Lead والملخص. التفريغ المباشر موجود؛ الكتابة إلى Salesforce هي الإضافة.',
           },
           {
             title: 'REST API',
-            body: 'نطاق البرنامج pilote: REST API. ماشي Service Cloud Voice، ماشي Open CTI، ماشي AppExchange، ماشي تطبيق معتمد ولا native.',
+            body: 'النطاق: REST. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا.',
           },
         ],
       },
       inhouse: {
         title: 'CRM داخلي',
-        body: 'connecteur عام لـ CRM منزلِي. YVARS كيدفع نتيجة المكالمة؛ والعميل يقدر حتى يطلق المكالمات.',
+        body: 'موصل عام. يدفع YVARS نتيجة المكالمة؛ ويمكن للعميل إطلاق مكالمات.',
         items: [
           {
-            title: 'Webhooks خارجة',
-            body: 'payload JSON: ملخص الـ transcript، نقطة NPS/CSAT، tags، flag ديال المتابعة. Webhooks موقعة HMAC، مع retries.',
+            title: 'Webhooks صادرة',
+            body: 'JSON: ملخص، درجة NPS/CSAT، وسوم، علامة متابعة. موقعة HMAC، مع إعادة محاولات.',
           },
           {
             title: 'REST API',
-            body: 'YVARS يقدر ينادي REST API ديال العميل. العميل يقدر يطلق المكالمات عبر REST API ديال YVARS. ما كاينش connecteur مسمّى برا Salesforce، وما كاينش on-premise.',
+            body: 'يستدعي YVARS واجهة العميل. يطلق العميل مكالمات عبر REST API لـ YVARS. لا CRM مسمّى آخر، ولا نشر محلي.',
           },
         ],
       },
       faq: {
-        q: 'واش كاتربطو غير مع Salesforce؟',
-        a: 'لا. البرنامج pilote كيستهدف CRM ديالكم: Salesforce (مثال مسمّى) ولا CRM داخلي. Salesforce: Task + ملخص عبر REST. الداخلي: webhooks HMAC و/ولا REST API، payload JSON، retries؛ العميل يقدر يطلق المكالمات عبر REST API ديال YVARS. ما كاينش connecteurs جاهزين لـ Dynamics، Zendesk، HubSpot، SAP، إلخ. ما كاينش نشر on-premise.',
+        q: 'هل تتكاملون مع Salesforce فقط؟',
+        a: 'لا. الإضافة تستهدف نظام CRM لديكم: Salesforce (مثال) أو CRM داخلي. Salesforce: Task + ملخص عبر REST. الداخلي: webhooks HMAC و/أو REST API، JSON، إعادة محاولات؛ يمكن للعميل إطلاق مكالمات عبر REST API لـ YVARS. لا موصلات Dynamics أو Zendesk أو HubSpot أو SAP. لا نشر on-premise.',
       },
       faqSalesforce: {
-        q: 'واش التكامل Salesforce native، معتمد، ولا على AppExchange؟',
-        a: 'لا. هادشي برنامج pilote: كنكتبو Task وملخص المكالمة عبر REST API. ماشي Service Cloud Voice، ماشي Open CTI، ماشي AppExchange، ماشي تطبيق معتمد ولا native. Salesforce مثال، حدا CRM الداخلي.',
+        q: 'هل تكامل Salesforce أصلي أو معتمد أو على AppExchange؟',
+        a: 'لا. إضافة YVARS: Task وملخص عبر REST. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا.',
       },
       contactHint:
-        'CRM ديالكم: Salesforce (Task + ملخص) ولا داخلي (webhooks / API) — التكامل برنامج pilote، ماشي live',
-      cardLogTitle: 'write-back CRM',
-      cardLogCaption: 'ماكيت توضيحية — برنامج pilote، ماشي org ديال عميل.',
+        'نظام CRM لديكم: Salesforce أو داخلي — الكتابة إضافة YVARS، وليست المنتج المباشر الافتراضي',
+      cardLogTitle: 'كتابة CRM',
+      cardLogCaption: 'نموذج — إضافة YVARS، وليست بيئة عميل.',
       cardLogItems: [
-        { label: 'Salesforce', value: 'Task + ملخص عبر REST (مثال، pilote)' },
-        { label: 'CRM داخلي', value: 'Webhooks HMAC / REST API (pilote)' },
+        { label: 'Salesforce', value: 'Task + ملخص عبر REST' },
+        { label: 'CRM داخلي', value: 'Webhooks HMAC / REST API' },
       ],
     },
     soon: {
       handoff: {
-        badge: 'قريب',
-        title: 'تحويل عند مستشار',
-        body: 'قريب: التصعيد عند وكيل بشري فالمركز. ما كاينش دابا. فالبرنامج pilote الوكيل كيسالي المكالمة؛ الملف / الـ callback كيتّعالج من بعد.',
+        badge: 'قريبًا',
+        title: 'تحويل إلى مستشار',
+        body: 'قريبًا: تصعيد إلى وكيل بشري. غير متاح اليوم. ينهي الوكيل المكالمة؛ يُعالج الملف بعد ذلك.',
       },
       outbound: {
-        badge: 'قريب',
-        title: 'حملات خارجة',
-        body: 'قريب. برا البرنامج pilote الحالي (الاستبيانات وتذكير المواعيد).',
+        badge: 'قريبًا',
+        title: 'حملات صادرة',
+        body: 'قريبًا. خارج الإضافات الحالية (الاستبيانات وتذكير المواعيد).',
       },
       callbacks: {
-        badge: 'قريب',
-        title: 'Callbacks',
-        body: 'قريب. ماشي طابور ديال إعادة الاتصال live.',
+        badge: 'قريبًا',
+        title: 'إعادة اتصال',
+        body: 'قريبًا. ليست قائمة إعادة اتصال مباشرة.',
       },
       reminders: {
-        badge: 'برنامج pilote',
+        badge: 'إضافة YVARS',
         title: 'تذكير بالمواعيد',
-        body: 'عرض البرنامج pilote (ماشي live): تأكيد / تأجيل موعد، الفرنسية اللولة، الدارجة Bêta.',
+        body: 'إضافة YVARS: تأكيد أو تأجيل موعد، بالدارجة أو الفرنسية أو الإنجليزية.',
       },
       surveys: {
-        badge: 'برنامج pilote',
-        title: 'استبيانات الرضا (NPS / CSAT)',
-        body: 'عرض البرنامج pilote (ماشي live): سكربت قصير، نقطة، تعليق اختياري، ومن بعد ساليان المكالمة.',
+        badge: 'إضافة YVARS',
+        title: 'استبيانات رضا (NPS / CSAT)',
+        body: 'إضافة YVARS: سكربت قصير، درجة، تعليق اختياري، ثم إنهاء المكالمة.',
       },
       inbound: {
-        badge: 'قريب',
-        title: 'فرز وأسئلة داخلة',
-        body: 'قريب فالـ roadmap. المكالمة الداخلة كاينة؛ FAQ ديال المركز بقاعدة معرفة ماشي هو عرض البرنامج pilote.',
+        badge: 'قريبًا',
+        title: 'فرز وأسئلة واردة',
+        body: 'قريبًا. المكالمة الواردة موجودة؛ أسئلة بقاعدة معرفة ليست العرض الحالي.',
       },
       localNumbers: {
-        badge: 'قريب',
+        badge: 'قريبًا',
         title: 'أرقام محلية المغرب / فرنسا',
-        body: 'قريب. ما كاينش أرقام محلية مغربية ولا فرنسية دابا. البرنامج pilote كيعتمد على BYO SIP.',
+        body: 'قريبًا. لا أرقام محلية مغربية أو فرنسية اليوم. BYO SIP في الأثناء.',
       },
       recording: {
-        badge: 'قريب',
-        title: 'تسجيل و replay',
-        body: 'ماشي live. الـ transcript هو السجل. ما كاينش تسجيل صوتي ولا replay ديال المكالمة.',
+        badge: 'قريبًا',
+        title: 'تسجيل وإعادة تشغيل',
+        body: 'ليس مباشرًا. التفريغ هو السجل. لا تسجيل صوتي ولا إعادة تشغيل.',
       },
     },
   },

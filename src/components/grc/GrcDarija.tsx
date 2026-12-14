@@ -9,12 +9,12 @@ export default function GrcDarija() {
   return (
     <section id="darija" className="reveal scroll-mt-28 py-14 lg:py-20">
       <div className="page-shell">
-        <div className="flex flex-wrap items-center gap-3">
-          <StatusBadge tone="beta">{darija.badge}</StatusBadge>
-        </div>
-        <div className="mt-4">
-          <SectionHeading eyebrow={darija.eyebrow} title={darija.title} subtitle={darija.subtitle} />
-        </div>
+        {darija.badge ? (
+          <div className="mb-4 flex flex-wrap items-center gap-3">
+            <StatusBadge tone="extension">{darija.badge}</StatusBadge>
+          </div>
+        ) : null}
+        <SectionHeading eyebrow={darija.eyebrow} title={darija.title} subtitle={darija.subtitle} />
 
         <ul className="mt-10 grid gap-4 lg:grid-cols-2">
           {darija.examples.map((example) => (

@@ -21,13 +21,13 @@ export default function GrcUseCases() {
         <div className="mt-10 grid gap-4 lg:grid-cols-2">
           {useCases.items.map((item, index) => {
             const Icon = icons[index] ?? ClipboardCheck;
-            const tone = item.status === 'soon' ? 'soon' : 'pilot';
+            const tone = item.status === 'soon' ? 'soon' : 'extension';
             const badge =
-              item.status === 'soon' ? copy.grc.labels.soon : copy.grc.labels.pilot;
+              item.status === 'soon' ? copy.grc.labels.soon : copy.grc.labels.extension;
             return (
               <article
                 key={item.title}
-                className={`surface flex flex-col p-6 ${item.status === 'pilot' ? 'border-primary/25' : ''}`}
+                className={`surface flex flex-col p-6 ${item.status === 'extension' ? 'border-primary/25' : ''}`}
               >
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="icon-well">

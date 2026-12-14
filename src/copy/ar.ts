@@ -8,12 +8,12 @@ export const ar: Copy = {
       'يجري YVARS مقابلات صوتية متكيّفة بالفرنسية والإنجليزية والعربية، ثم يقاطع هذه التصريحات مع الذكاء التنافسي. مساحة عمل للقرار، لا عرضًا مجمّدًا.',
   },
   a11y: {
-    skip: 'مشيو للمحتوى',
-    home: 'YVARS، رأس الصفحة',
+    skip: 'الانتقال إلى المحتوى',
+    home: 'YVARS، أعلى الصفحة',
     sections: 'الأقسام',
-    sectionsMobile: 'أقسام التيليفون',
+    sectionsMobile: 'أقسام الجوال',
     languages: 'اللغة',
-    footer: 'أسفل الصفحة',
+    footer: 'تذييل الصفحة',
   },
   nav: {
     product: 'المنتج',
@@ -24,8 +24,8 @@ export const ar: Copy = {
     about: 'من نحن',
     cta: 'طلب عرض',
     participate: 'المشاركة',
-    openMenu: 'حلّ القائمة',
-    closeMenu: 'سدّ القائمة',
+    openMenu: 'فتح القائمة',
+    closeMenu: 'إغلاق القائمة',
   },
   hero: {
     eyebrow: 'منصة بحوث كيفية',
@@ -337,8 +337,8 @@ export const ar: Copy = {
     blurb:
       'بحوث كيفية صوتية وذكاء سوق، في مساحة العمل نفسها. الفرنسية والإنجليزية والعربية.',
     copyright: `© ${new Date().getFullYear()} YVARS`,
-    top: 'رجع لفوق',
-    grc: 'مراكز علاقة الكليان',
+    top: 'أعلى الصفحة',
+    grc: 'مراكز علاقة الزبناء',
   },
   grc: grcPageAr,
   panel: {

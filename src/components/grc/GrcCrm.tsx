@@ -13,7 +13,7 @@ export default function GrcCrm() {
     <section id="crm" className="reveal scroll-mt-28 border-y border-border bg-white">
       <div className="page-shell">
         <div className="flex flex-wrap items-center gap-3">
-          <StatusBadge tone="pilot">{badge}</StatusBadge>
+          <StatusBadge tone="extension">{badge}</StatusBadge>
         </div>
         <div className="mt-4">
           <SectionHeading
@@ -73,7 +73,7 @@ function CrmCard({
         <div className="icon-well">
           <Icon className="size-5" aria-hidden />
         </div>
-        <StatusBadge tone="pilot">{badge}</StatusBadge>
+        <StatusBadge tone="extension">{badge}</StatusBadge>
       </div>
       <h3
         className="mt-5 text-lg font-semibold tracking-tight text-foreground rtl:tracking-normal"

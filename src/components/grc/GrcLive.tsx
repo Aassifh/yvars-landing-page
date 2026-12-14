@@ -2,7 +2,7 @@ import { Headphones, Languages, FileText, PhoneOff, AudioLines, Server } from 'l
 import { useLocale } from '../../lib/LocaleContext';
 import SectionHeading from '../SectionHeading';
 
-const icons = [Headphones, Languages, FileText, PhoneOff, AudioLines, Server];
+const icons = [Languages, Headphones, FileText, PhoneOff, AudioLines, Server];
 
 export default function GrcLive() {
   const { copy } = useLocale();
@@ -18,7 +18,7 @@ export default function GrcLive() {
           {copy.grc.liveItems.map((item, index) => {
             const Icon = icons[index] ?? Headphones;
             return (
-              <li key={item.title} className="surface p-6">
+              <li key={item.title} className={`surface p-6 ${index === 0 ? 'border-primary/25' : ''}`}>
                 <div className="icon-well">
                   <Icon className="size-5" aria-hidden />
                 </div>
