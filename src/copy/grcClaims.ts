@@ -152,7 +152,7 @@ export const grcClaims = {
       complaintFollowUp: {
         badge: 'Extension YVARS',
         title: 'Relance après réclamation',
-        body: 'Extension YVARS. Un appel court après une réclamation. Relance à faire. Le dossier est à jour.',
+        body: 'Un appel court après une réclamation. Le client dit si le problème est réglé, et un conseiller rappelle si besoin.',
       },
       inbound: {
         badge: 'Bientôt',
@@ -296,7 +296,7 @@ export const grcClaims = {
       complaintFollowUp: {
         badge: 'YVARS extension',
         title: 'Follow-up after a complaint',
-        body: 'YVARS extension. A short call after a complaint. Follow-up to do. The record is updated.',
+        body: 'A short call after a complaint. The customer says whether the issue is resolved, and an advisor calls back if needed.',
       },
       inbound: {
         badge: 'Coming soon',
@@ -439,7 +439,7 @@ export const grcClaims = {
       complaintFollowUp: {
         badge: 'إضافة YVARS',
         title: 'متابعة بعد شكوى',
-        body: 'إضافة YVARS. مكالمة قصيرة بعد شكوى. متابعة مطلوبة. الملف محدَّث.',
+        body: 'مكالمة قصيرة بعد الشكوى. يخبر الزبون إن كانت المشكلة قد حُلّت، ويعاود مستشار الاتصال عند الحاجة.',
       },
       inbound: {
         badge: 'قريبًا',
