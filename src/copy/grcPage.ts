@@ -27,7 +27,6 @@ export const grcPageFr = {
   liveTitle: 'Ce qui tourne déjà',
   liveIntro: frC.liveIntro,
   liveItems: frC.liveItems,
-  neverLine: frC.neverLine,
   darijaLine: frC.darijaLine,
   hero: {
     eyebrow: 'CRC et équipes qualité',
@@ -42,13 +41,13 @@ export const grcPageFr = {
       liveChip: 'Appel en cours',
       title: 'Session CRC · darija',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'Accueil, darija en alphabet arabe (pas d’arabizi).',
+      quoteCaption: 'Accueil, darija en alphabet arabe.',
       transcriptLabel: 'Transcript live · par session',
     },
   },
   problem: {
     eyebrow: 'Le quotidien du CRC',
-    title: 'Les files s’allongent. Le dossier ne remonte pas.',
+    title: 'Les files s’allongent. Le dossier reste dans le CRC.',
     subtitle: 'Banques, télécoms, assurance, utilities. Maroc et France.',
     items: [
       {
@@ -118,7 +117,7 @@ export const grcPageFr = {
     eyebrow: 'Darija',
     badge: frC.darija.badge,
     title: `${frC.darijaLine}.`,
-    subtitle: `${frC.darija.crcNote} Exemples en alphabet arabe, pas en latin (« 3lik », « kifach »).`,
+    subtitle: `${frC.darija.crcNote} Exemples en alphabet arabe.`,
     examples: [
       {
         role: 'Accueil',
@@ -138,7 +137,7 @@ export const grcPageFr = {
       {
         role: 'Clôture',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'Fin d’appel. Pas de transfert vers un conseiller pour l’instant.',
+        caption: 'Fin d’appel.',
       },
     ],
   },
@@ -182,7 +181,7 @@ export const grcPageFr = {
   security: {
     eyebrow: 'Sécurité',
     title: 'Le transcript est le dossier',
-    subtitle: frC.neverLine,
+    subtitle: 'Conservé par session.',
     items: [
       {
         title: 'Transcript',
@@ -190,11 +189,7 @@ export const grcPageFr = {
       },
       {
         title: 'RGPD',
-        body: 'Cadre RGPD (finalités, minimisation) avec votre DPO. Nous ne sommes pas certifiés RGPD.',
-      },
-      {
-        title: 'CNDP · Maroc',
-        body: 'Loi 09-08 et CNDP : le cadre se pose avec vous. Pas de certification CNDP.',
+        body: 'Cadre RGPD (finalités, minimisation) avec votre DPO.',
       },
     ],
   },
@@ -211,18 +206,13 @@ export const grcPageFr = {
         a: `${frC.darijaLine}. Aussi le français et l’anglais. Les exemples darija sont en alphabet arabe.`,
       },
       frC.crm.faq,
-      frC.crm.faqSalesforce,
       {
         q: 'Pouvez-vous transférer l’appel à un conseiller ?',
         a: frC.soon.handoff.body,
       },
       {
-        q: 'Enregistrez-vous les appels ?',
+        q: 'Comment est conservé l’appel ?',
         a: frC.soon.recording.body,
-      },
-      {
-        q: 'Êtes-vous certifiés RGPD ou CNDP ?',
-        a: 'Non. Le cadre se pose avec votre DPO. Pas de certification RGPD ou CNDP.',
       },
       {
         q: 'Comment demander une démo ?',
@@ -247,7 +237,7 @@ export const grcPageFr = {
     sending: 'Ouverture de votre client email…',
     sent: 'Votre client email s’ouvre avec le message préparé.',
     subject: 'Demande de démo YVARS · CRC / GRC',
-    privacy: 'Aucun compte à créer. Votre message s’ouvre dans votre client email.',
+    privacy: 'Votre message s’ouvre dans votre client email.',
   },
   footerBlurb:
     'Agent vocal CRC. YVARS comprend et parle la darija marocaine. Salesforce ou CRM interne, enquêtes et rappels : extensions YVARS.',
@@ -276,7 +266,6 @@ export const grcPageEn = {
   liveTitle: 'What already runs',
   liveIntro: enC.liveIntro,
   liveItems: enC.liveItems,
-  neverLine: enC.neverLine,
   darijaLine: enC.darijaLine,
   hero: {
     eyebrow: 'CRC and quality teams',
@@ -291,18 +280,18 @@ export const grcPageEn = {
       liveChip: 'Call in progress',
       title: 'CRC session · Darija',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'Greeting, Darija in Arabic script (not Arabizi).',
+      quoteCaption: 'Greeting, Darija in Arabic script.',
       transcriptLabel: 'Live transcript · per session',
     },
   },
   problem: {
     eyebrow: 'CRC day to day',
-    title: 'Queues grow. The case never lands in the CRM.',
+    title: 'Queues grow. The case stays in the CRC.',
     subtitle: 'Banks, telcos, insurance, utilities. Morocco and France.',
     items: [
       {
         title: 'Volume',
-        body: 'Balances, bills, surveys. Too many short calls. Advisors lack time for the hard cases.',
+        body: 'Balances, bills, surveys. Too many short calls. Advisors spend that time on the hard cases.',
       },
       {
         title: 'Wait times',
@@ -367,7 +356,7 @@ export const grcPageEn = {
     eyebrow: 'Darija',
     badge: enC.darija.badge,
     title: `${enC.darijaLine}.`,
-    subtitle: `${enC.darija.crcNote} Examples in Arabic script, not Latin (“3lik”, “kifach”).`,
+    subtitle: `${enC.darija.crcNote} Examples in Arabic script.`,
     examples: [
       {
         role: 'Greeting',
@@ -387,7 +376,7 @@ export const grcPageEn = {
       {
         role: 'Close',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'End of call. No transfer to an advisor for now.',
+        caption: 'End of call.',
       },
     ],
   },
@@ -431,7 +420,7 @@ export const grcPageEn = {
   security: {
     eyebrow: 'Security',
     title: 'The transcript is the record',
-    subtitle: enC.neverLine,
+    subtitle: 'Kept per session.',
     items: [
       {
         title: 'Transcript',
@@ -439,11 +428,7 @@ export const grcPageEn = {
       },
       {
         title: 'GDPR',
-        body: 'GDPR frame (purposes, minimisation) with your DPO. We are not GDPR certified.',
-      },
-      {
-        title: 'CNDP · Morocco',
-        body: 'Law 09-08 and CNDP: the frame is set with you. No CNDP certification.',
+        body: 'GDPR frame (purposes, minimisation) with your DPO.',
       },
     ],
   },
@@ -460,18 +445,13 @@ export const grcPageEn = {
         a: `${enC.darijaLine}. Also French and English. Darija examples are in Arabic script.`,
       },
       enC.crm.faq,
-      enC.crm.faqSalesforce,
       {
         q: 'Can you transfer the call to an advisor?',
         a: enC.soon.handoff.body,
       },
       {
-        q: 'Do you record calls?',
+        q: 'How is the call kept?',
         a: enC.soon.recording.body,
-      },
-      {
-        q: 'Are you GDPR or CNDP certified?',
-        a: 'No. The frame is set with your DPO. No GDPR or CNDP certification.',
       },
       {
         q: 'How do we request a demo?',
@@ -496,7 +476,7 @@ export const grcPageEn = {
     sending: 'Opening your email client…',
     sent: 'Your email client opens with the message ready.',
     subject: 'YVARS demo request · CRC / GRC',
-    privacy: 'No account to create. Your message opens in your email client.',
+    privacy: 'Your message opens in your email client.',
   },
   footerBlurb:
     'CRC voice agent. YVARS understands and speaks Moroccan Darija. Salesforce or in-house CRM, surveys and reminders: YVARS extensions.',
@@ -525,7 +505,6 @@ export const grcPageAr = {
   liveTitle: 'ما يعمل الآن',
   liveIntro: arC.liveIntro,
   liveItems: arC.liveItems,
-  neverLine: arC.neverLine,
   darijaLine: arC.darijaLine,
   hero: {
     eyebrow: 'مراكز العلاقة وفرق الجودة',
@@ -540,18 +519,18 @@ export const grcPageAr = {
       liveChip: 'مكالمة جارية',
       title: 'جلسة المركز · دارجة',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'ترحيب، دارجة بالحرف العربي (لا أرابيزي).',
+      quoteCaption: 'ترحيب، دارجة بالحرف العربي.',
       transcriptLabel: 'تفريغ مباشر · لكل جلسة',
     },
   },
   problem: {
     eyebrow: 'يوم المركز',
-    title: 'الطوابير تطول. والملف لا يصل إلى نظام CRM.',
+    title: 'الطوابير تطول. والملف يبقى في المركز.',
     subtitle: 'بنوك، اتصالات، تأمين، مرافق. المغرب وفرنسا.',
     items: [
       {
         title: 'الحجم',
-        body: 'أرصدة، فواتير، استبيانات. مكالمات قصيرة كثيرة. لا يبقى للمستشارين وقت الحالات الصعبة.',
+        body: 'أرصدة، فواتير، استبيانات. مكالمات قصيرة كثيرة. وقت المستشارين يذهب إلى الحالات القصيرة.',
       },
       {
         title: 'الانتظار',
@@ -616,7 +595,7 @@ export const grcPageAr = {
     eyebrow: 'الدارجة',
     badge: arC.darija.badge,
     title: `${arC.darijaLine}.`,
-    subtitle: `${arC.darija.crcNote} الأمثلة بالحرف العربي، لا باللاتيني («3lik» أو «kifach»).`,
+    subtitle: `${arC.darija.crcNote} الأمثلة بالحرف العربي.`,
     examples: [
       {
         role: 'ترحيب',
@@ -636,7 +615,7 @@ export const grcPageAr = {
       {
         role: 'إغلاق',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'نهاية المكالمة. لا تحويل إلى مستشار حالياً.',
+        caption: 'نهاية المكالمة.',
       },
     ],
   },
@@ -680,7 +659,7 @@ export const grcPageAr = {
   security: {
     eyebrow: 'الأمان',
     title: 'التفريغ هو الملف',
-    subtitle: arC.neverLine,
+    subtitle: 'يُحفظ لكل جلسة.',
     items: [
       {
         title: 'التفريغ',
@@ -688,11 +667,7 @@ export const grcPageAr = {
       },
       {
         title: 'RGPD',
-        body: 'إطار RGPD (الغايات، التقليل) مع مسؤول الحماية لديكم. لسنا معتمدين RGPD.',
-      },
-      {
-        title: 'CNDP · المغرب',
-        body: 'القانون 09-08 وCNDP: يُضبط الإطار معكم. لا شهادة CNDP.',
+        body: 'إطار RGPD (الغايات، التقليل) مع مسؤول الحماية لديكم.',
       },
     ],
   },
@@ -709,18 +684,13 @@ export const grcPageAr = {
         a: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية. أمثلة الدارجة بالحرف العربي.`,
       },
       arC.crm.faq,
-      arC.crm.faqSalesforce,
       {
         q: 'هل يمكن تحويل المكالمة إلى مستشار؟',
         a: arC.soon.handoff.body,
       },
       {
-        q: 'هل تسجّلون المكالمات؟',
+        q: 'كيف يُحفظ محتوى المكالمة؟',
         a: arC.soon.recording.body,
-      },
-      {
-        q: 'هل أنتم معتمدون RGPD أو CNDP؟',
-        a: 'لا. يُضبط الإطار مع مسؤول الحماية لديكم. لا شهادة RGPD أو CNDP.',
       },
       {
         q: 'كيف نطلب عرضاً توضيحياً؟',
@@ -745,7 +715,7 @@ export const grcPageAr = {
     sending: 'فتح برنامج البريد…',
     sent: 'يُفتح برنامج البريد والرسالة جاهزة.',
     subject: 'طلب عرض توضيحي YVARS · CRC / GRC',
-    privacy: 'لا حساب للإنشاء. تُفتح رسالتكم في برنامج البريد.',
+    privacy: 'تُفتح رسالتكم في برنامج البريد.',
   },
   footerBlurb:
     'وكيل صوتي للمراكز. YVARS يفهم ويتحدث الدارجة المغربية. Salesforce أو CRM داخلي، الاستبيانات والتذكير: إضافات YVARS.',

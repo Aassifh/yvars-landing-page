@@ -8,7 +8,7 @@
  *   - Agent ends the call cleanly
  *   - Noise cancellation on phone calls
  *
- * EXTENSIONS YVARS (not presented as the default live product):
+ * EXTENSIONS YVARS (status badge, separate from live):
  *   - Result written into Salesforce or the CRC’s own CRM
  *   - NPS/CSAT surveys
  *   - Appointment reminders
@@ -20,9 +20,9 @@
  *   - Call recording / replay
  *   - Inbound FAQ with a knowledge base
  *
- * NEVER CLAIM (keep out of the page):
- *   certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP,
- *   GDPR/CNDP certified. Do not discuss where the product runs.
+ * Keep off the page:
+ *   certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP.
+ *   Where the product runs.
  */
 
 export const grcClaims = {
@@ -36,8 +36,6 @@ export const grcClaims = {
     cta: 'Demander une démo',
     ctaSecondary: 'Voir le fonctionnement',
     darijaLine: 'YVARS comprend et parle la darija marocaine',
-    neverLine:
-      'Hors périmètre : app Salesforce certifiée, Dynamics, Zendesk, HubSpot, SAP. Pas de certification RGPD ou CNDP.',
     liveIntro:
       'Voix dans le navigateur ou en appel entrant. Transcript par session. Fin d’appel propre. Réduction de bruit.',
     liveItems: [
@@ -51,7 +49,7 @@ export const grcClaims = {
       },
       {
         title: 'Transcript live',
-        body: 'Conservé par session. C’est le dossier. Pas d’enregistrement audio pour l’instant.',
+        body: 'Conservé par session. C’est le dossier.',
       },
       {
         title: 'Fin d’appel',
@@ -81,8 +79,7 @@ export const grcClaims = {
         eyebrow: 'Extensions YVARS',
         title: 'Le dossier revient dans votre CRM',
         subtitle: 'Salesforce, ou le CRM que vous avez déjà en interne.',
-        disclaimer:
-          'Extension YVARS. Cartes d’exemple, pas un compte client. Hors périmètre : Dynamics, Zendesk, HubSpot, SAP, app Salesforce certifiée.',
+        disclaimer: 'Extension YVARS. Cartes d’exemple.',
       },
       salesforce: {
         title: 'Salesforce',
@@ -113,17 +110,13 @@ export const grcClaims = {
         ],
       },
       faq: {
-        q: 'Vous ne marchez qu’avec Salesforce ?',
-        a: 'Non. Salesforce ou le CRM interne du centre. Extension YVARS. Hors périmètre : Dynamics, Zendesk, HubSpot, SAP.',
-      },
-      faqSalesforce: {
-        q: 'C’est une app Salesforce certifiée ?',
-        a: 'Non. YVARS écrit le résultat dans Salesforce. Ce n’est pas une app Salesforce certifiée.',
+        q: 'Avec quels CRM travaillez-vous ?',
+        a: 'Salesforce, ou le CRM interne du centre. Extension YVARS.',
       },
       contactHint:
         'Votre CRM : Salesforce ou interne. L’écriture est une extension YVARS.',
       cardLogTitle: 'Dans le CRM',
-      cardLogCaption: 'Maquette. Extension YVARS, pas un compte client.',
+      cardLogCaption: 'Maquette. Extension YVARS.',
       cardLogItems: [
         { label: 'Salesforce', value: 'Score et résumé sur la fiche' },
         { label: 'CRM interne', value: 'Même écriture, relances signalées' },
@@ -138,12 +131,12 @@ export const grcClaims = {
       outbound: {
         badge: 'Bientôt',
         title: 'Campagnes sortantes',
-        body: 'Bientôt. Hors des extensions actuelles (enquêtes et rappels de RDV).',
+        body: 'Bientôt. Les extensions actuelles : enquêtes et rappels de RDV.',
       },
       callbacks: {
         badge: 'Bientôt',
         title: 'Rappels automatiques',
-        body: 'Bientôt. Pas une file de rappel live.',
+        body: 'Bientôt.',
       },
       reminders: {
         badge: 'Extension YVARS',
@@ -158,17 +151,17 @@ export const grcClaims = {
       inbound: {
         badge: 'Bientôt',
         title: 'Triage et FAQ entrants',
-        body: 'Bientôt. L’appel entrant existe déjà. Une FAQ avec base de connaissance n’est pas l’offre actuelle.',
+        body: 'Bientôt. L’appel entrant existe déjà.',
       },
       localNumbers: {
         badge: 'Bientôt',
         title: 'Numéros locaux MA / FR',
-        body: 'Bientôt. Pas de numéros locaux marocains ou français pour l’instant.',
+        body: 'Bientôt : numéros locaux marocains et français.',
       },
       recording: {
         badge: 'Bientôt',
         title: 'Enregistrement et replay',
-        body: 'Pas live. Le transcript est le dossier. Pas d’enregistrement audio pour l’instant.',
+        body: 'Le transcript est le dossier, conservé par session. Enregistrement : bientôt.',
       },
     },
   },
@@ -182,8 +175,6 @@ export const grcClaims = {
     cta: 'Request a demo',
     ctaSecondary: 'See how it works',
     darijaLine: 'YVARS understands and speaks Moroccan Darija',
-    neverLine:
-      'Out of scope: certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP. No GDPR or CNDP certification.',
     liveIntro:
       'Voice in the browser or on an inbound call. Transcript per session. Clean hang-up. Noise cancellation.',
     liveItems: [
@@ -197,7 +188,7 @@ export const grcClaims = {
       },
       {
         title: 'Live transcript',
-        body: 'Kept per session. That is the record. No audio recording for now.',
+        body: 'Kept per session. That is the record.',
       },
       {
         title: 'Clean hang-up',
@@ -227,8 +218,7 @@ export const grcClaims = {
         eyebrow: 'YVARS extensions',
         title: 'The case lands back in your CRM',
         subtitle: 'Salesforce, or the CRM you already run.',
-        disclaimer:
-          'YVARS extension. Sample cards, not a customer account. Out of scope: Dynamics, Zendesk, HubSpot, SAP, certified Salesforce app.',
+        disclaimer: 'YVARS extension. Sample cards.',
       },
       salesforce: {
         title: 'Salesforce',
@@ -259,17 +249,13 @@ export const grcClaims = {
         ],
       },
       faq: {
-        q: 'Do you only work with Salesforce?',
-        a: 'No. Salesforce or the centre’s own CRM. YVARS extension. Out of scope: Dynamics, Zendesk, HubSpot, SAP.',
-      },
-      faqSalesforce: {
-        q: 'Is this a certified Salesforce app?',
-        a: 'No. YVARS writes the result into Salesforce. It is not a certified Salesforce app.',
+        q: 'Which CRMs do you work with?',
+        a: 'Salesforce, or the centre’s own CRM. YVARS extension.',
       },
       contactHint:
         'Your CRM: Salesforce or in-house. Writing into the CRM is a YVARS extension.',
       cardLogTitle: 'In the CRM',
-      cardLogCaption: 'Mock-up. YVARS extension, not a customer account.',
+      cardLogCaption: 'Mock-up. YVARS extension.',
       cardLogItems: [
         { label: 'Salesforce', value: 'Score and summary on the record' },
         { label: 'In-house CRM', value: 'Same write, follow-ups flagged' },
@@ -284,12 +270,12 @@ export const grcClaims = {
       outbound: {
         badge: 'Coming soon',
         title: 'Outbound campaigns',
-        body: 'Coming soon. Outside current extensions (surveys and appointment reminders).',
+        body: 'Coming soon. Current extensions: surveys and appointment reminders.',
       },
       callbacks: {
         badge: 'Coming soon',
         title: 'Automatic callbacks',
-        body: 'Coming soon. Not a live callback queue.',
+        body: 'Coming soon.',
       },
       reminders: {
         badge: 'YVARS extension',
@@ -304,17 +290,17 @@ export const grcClaims = {
       inbound: {
         badge: 'Coming soon',
         title: 'Inbound triage and FAQ',
-        body: 'Coming soon. Inbound calling already exists. A FAQ with a knowledge base is not the current offer.',
+        body: 'Coming soon. Inbound calling already exists.',
       },
       localNumbers: {
         badge: 'Coming soon',
         title: 'Local MA / FR numbers',
-        body: 'Coming soon. No Moroccan or French local numbers for now.',
+        body: 'Coming soon: Moroccan and French local numbers.',
       },
       recording: {
         badge: 'Coming soon',
         title: 'Recording and replay',
-        body: 'Not live. The transcript is the record. No audio recording for now.',
+        body: 'The transcript is the record, kept per session. Recording: coming soon.',
       },
     },
   },
@@ -328,8 +314,6 @@ export const grcClaims = {
     cta: 'اطلب عرضاً توضيحياً',
     ctaSecondary: 'شاهدوا كيف يعمل',
     darijaLine: 'YVARS يفهم ويتحدث الدارجة المغربية',
-    neverLine:
-      'خارج النطاق: تطبيق Salesforce معتمد، Dynamics، Zendesk، HubSpot، SAP. لا شهادة RGPD أو CNDP.',
     liveIntro:
       'صوت في المتصفح أو مكالمة واردة. تفريغ لكل جلسة. إنهاء نظيف. إلغاء ضوضاء.',
     liveItems: [
@@ -343,7 +327,7 @@ export const grcClaims = {
       },
       {
         title: 'تفريغ مباشر',
-        body: 'يُحفظ لكل جلسة. هذا هو الملف. لا تسجيل صوتي حالياً.',
+        body: 'يُحفظ لكل جلسة. هذا هو الملف.',
       },
       {
         title: 'إنهاء المكالمة',
@@ -372,8 +356,7 @@ export const grcClaims = {
         eyebrow: 'إضافات YVARS',
         title: 'يعود الملف إلى نظام CRM لديكم',
         subtitle: 'Salesforce، أو نظام CRM الذي تستخدمونه أصلاً.',
-        disclaimer:
-          'إضافة YVARS. بطاقات للتوضيح، وليست حساب عميل. خارج النطاق: Dynamics، Zendesk، HubSpot، SAP، تطبيق Salesforce معتمد.',
+        disclaimer: 'إضافة YVARS. بطاقات للتوضيح.',
       },
       salesforce: {
         title: 'Salesforce',
@@ -404,17 +387,13 @@ export const grcClaims = {
         ],
       },
       faq: {
-        q: 'هل تعملون مع Salesforce فقط؟',
-        a: 'لا. Salesforce أو نظام CRM الداخلي للمركز. إضافة YVARS. خارج النطاق: Dynamics، Zendesk، HubSpot، SAP.',
-      },
-      faqSalesforce: {
-        q: 'هل هذا تطبيق Salesforce معتمد؟',
-        a: 'لا. YVARS يكتب النتيجة في Salesforce. وليس تطبيقاً معتمداً.',
+        q: 'مع أي أنظمة CRM تعملون؟',
+        a: 'Salesforce، أو نظام CRM الداخلي للمركز. إضافة YVARS.',
       },
       contactHint:
         'نظام CRM لديكم: Salesforce أو داخلي. الكتابة إضافة YVARS.',
       cardLogTitle: 'في نظام CRM',
-      cardLogCaption: 'نموذج. إضافة YVARS، وليست حساب عميل.',
+      cardLogCaption: 'نموذج. إضافة YVARS.',
       cardLogItems: [
         { label: 'Salesforce', value: 'درجة وملخص على الملف' },
         { label: 'CRM داخلي', value: 'الكتابة نفسها، ومتابعات معلَّمة' },
@@ -429,12 +408,12 @@ export const grcClaims = {
       outbound: {
         badge: 'قريبًا',
         title: 'حملات صادرة',
-        body: 'قريبًا. خارج الإضافات الحالية (الاستبيانات وتذكير المواعيد).',
+        body: 'قريبًا. الإضافات الحالية: الاستبيانات وتذكير المواعيد.',
       },
       callbacks: {
         badge: 'قريبًا',
         title: 'إعادة اتصال تلقائية',
-        body: 'قريبًا. ليست قائمة إعادة اتصال مباشرة.',
+        body: 'قريبًا.',
       },
       reminders: {
         badge: 'إضافة YVARS',
@@ -449,17 +428,17 @@ export const grcClaims = {
       inbound: {
         badge: 'قريبًا',
         title: 'فرز وأسئلة واردة',
-        body: 'قريبًا. المكالمة الواردة موجودة. أسئلة بقاعدة معرفة ليست العرض الحالي.',
+        body: 'قريبًا. المكالمة الواردة موجودة.',
       },
       localNumbers: {
         badge: 'قريبًا',
         title: 'أرقام محلية المغرب / فرنسا',
-        body: 'قريبًا. لا أرقام محلية مغربية أو فرنسية حالياً.',
+        body: 'قريبًا: أرقام محلية مغربية وفرنسية.',
       },
       recording: {
         badge: 'قريبًا',
         title: 'تسجيل وإعادة تشغيل',
-        body: 'ليس مباشراً. التفريغ هو الملف. لا تسجيل صوتي حالياً.',
+        body: 'التفريغ هو الملف، يُحفظ لكل جلسة. التسجيل: قريبًا.',
       },
     },
   },
