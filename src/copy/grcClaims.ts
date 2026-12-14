@@ -22,7 +22,7 @@
  *
  * NEVER CLAIM (keep out of the page):
  *   certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP,
- *   GDPR/CNDP certified. Do not discuss where the product runs.
+ *   GDPR certified. Do not discuss where the product runs.
  */
 
 export const grcClaims = {
@@ -37,7 +37,7 @@ export const grcClaims = {
     ctaSecondary: 'Voir le fonctionnement',
     darijaLine: 'YVARS comprend et parle la darija marocaine',
     neverLine:
-      'Hors périmètre : app Salesforce certifiée, Dynamics, Zendesk, HubSpot, SAP. Pas de certification RGPD ou CNDP.',
+      'Hors périmètre : app Salesforce certifiée, Dynamics, Zendesk, HubSpot, SAP.',
     liveIntro:
       'Voix dans le navigateur ou en appel entrant. Transcript par session. Fin d’appel propre. Réduction de bruit.',
     liveItems: [
@@ -183,7 +183,7 @@ export const grcClaims = {
     ctaSecondary: 'See how it works',
     darijaLine: 'YVARS understands and speaks Moroccan Darija',
     neverLine:
-      'Out of scope: certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP. No GDPR or CNDP certification.',
+      'Out of scope: certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP.',
     liveIntro:
       'Voice in the browser or on an inbound call. Transcript per session. Clean hang-up. Noise cancellation.',
     liveItems: [
@@ -329,7 +329,7 @@ export const grcClaims = {
     ctaSecondary: 'شاهدوا كيف يعمل',
     darijaLine: 'YVARS يفهم ويتحدث الدارجة المغربية',
     neverLine:
-      'خارج النطاق: تطبيق Salesforce معتمد، Dynamics، Zendesk، HubSpot، SAP. لا شهادة RGPD أو CNDP.',
+      'خارج النطاق: تطبيق Salesforce معتمد، Dynamics، Zendesk، HubSpot، SAP.',
     liveIntro:
       'صوت في المتصفح أو مكالمة واردة. تفريغ لكل جلسة. إنهاء نظيف. إلغاء ضوضاء.',
     liveItems: [

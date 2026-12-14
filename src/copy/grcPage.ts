@@ -192,10 +192,6 @@ export const grcPageFr = {
         title: 'RGPD',
         body: 'Cadre RGPD (finalités, minimisation) avec votre DPO. Nous ne sommes pas certifiés RGPD.',
       },
-      {
-        title: 'CNDP · Maroc',
-        body: 'Loi 09-08 et CNDP : le cadre se pose avec vous. Pas de certification CNDP.',
-      },
     ],
   },
   faq: {
@@ -219,10 +215,6 @@ export const grcPageFr = {
       {
         q: 'Enregistrez-vous les appels ?',
         a: frC.soon.recording.body,
-      },
-      {
-        q: 'Êtes-vous certifiés RGPD ou CNDP ?',
-        a: 'Non. Le cadre se pose avec votre DPO. Pas de certification RGPD ou CNDP.',
       },
       {
         q: 'Comment demander une démo ?',
@@ -441,10 +433,6 @@ export const grcPageEn = {
         title: 'GDPR',
         body: 'GDPR frame (purposes, minimisation) with your DPO. We are not GDPR certified.',
       },
-      {
-        title: 'CNDP · Morocco',
-        body: 'Law 09-08 and CNDP: the frame is set with you. No CNDP certification.',
-      },
     ],
   },
   faq: {
@@ -468,10 +456,6 @@ export const grcPageEn = {
       {
         q: 'Do you record calls?',
         a: enC.soon.recording.body,
-      },
-      {
-        q: 'Are you GDPR or CNDP certified?',
-        a: 'No. The frame is set with your DPO. No GDPR or CNDP certification.',
       },
       {
         q: 'How do we request a demo?',
@@ -690,10 +674,6 @@ export const grcPageAr = {
         title: 'RGPD',
         body: 'إطار RGPD (الغايات، التقليل) مع مسؤول الحماية لديكم. لسنا معتمدين RGPD.',
       },
-      {
-        title: 'CNDP · المغرب',
-        body: 'القانون 09-08 وCNDP: يُضبط الإطار معكم. لا شهادة CNDP.',
-      },
     ],
   },
   faq: {
@@ -717,10 +697,6 @@ export const grcPageAr = {
       {
         q: 'هل تسجّلون المكالمات؟',
         a: arC.soon.recording.body,
-      },
-      {
-        q: 'هل أنتم معتمدون RGPD أو CNDP؟',
-        a: 'لا. يُضبط الإطار مع مسؤول الحماية لديكم. لا شهادة RGPD أو CNDP.',
       },
       {
         q: 'كيف نطلب عرضاً توضيحياً؟',
