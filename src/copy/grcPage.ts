@@ -30,7 +30,7 @@ export const grcPageFr = {
   darijaLine: frC.darijaLine,
   hero: {
     eyebrow: 'CRC et équipes qualité',
-    lines: ['L’agent prend l’appel en darija.', 'Le résultat s’écrit dans votre CRM.'],
+    lines: ['L’agent mène l’appel en darija.', 'Le résultat rejoint votre CRM.'],
     subtitle:
       'Enquêtes NPS/CSAT, relance après réclamation, rappel de rendez-vous. Salesforce ou le CRM interne du centre. Extension YVARS.',
     languages: `${frC.darijaLine}. Aussi le français et l’anglais.`,
@@ -60,7 +60,7 @@ export const grcPageFr = {
       },
       {
         title: 'Darija et français',
-        body: 'Le client commence en français, continue en darija. YVARS comprend les deux.',
+        body: 'Le client parle français ou darija. YVARS mène l’appel dans la langue de la session.',
       },
     ],
     sectorsLabel: 'Secteurs visés',
@@ -81,7 +81,7 @@ export const grcPageFr = {
       {
         kicker: '02',
         title: 'L’agent mène l’appel',
-        body: `${frC.darijaLine}. Aussi le français et l’anglais. Il réduit le bruit. Il raccroche proprement.`,
+        body: `${frC.darijaLine}. Aussi le français et l’anglais, selon la session. Il réduit le bruit. Il raccroche proprement.`,
         badge: '',
         tone: 'extension' as const,
       },
@@ -144,7 +144,7 @@ export const grcPageFr = {
   useCases: {
     eyebrow: 'Cas d’usage CRC',
     title: 'Enquêtes, rappels, relances',
-    subtitle: 'NPS/CSAT et rappels de RDV : extensions YVARS. Le reste : bientôt.',
+    subtitle: 'NPS/CSAT, relance après réclamation et rappels de RDV : extensions YVARS. Le reste : bientôt.',
     items: [
       {
         status: 'extension' as const,
@@ -157,6 +157,12 @@ export const grcPageFr = {
         title: frC.soon.reminders.title,
         description: frC.soon.reminders.body,
         chips: ['RDV', 'Confirmer / reporter', frC.labels.extension],
+      },
+      {
+        status: 'extension' as const,
+        title: frC.soon.complaintFollowUp.title,
+        description: frC.soon.complaintFollowUp.body,
+        chips: ['Réclamation', 'Relance', frC.labels.extension],
       },
       {
         status: 'soon' as const,
@@ -199,7 +205,7 @@ export const grcPageFr = {
     items: [
       {
         q: 'Qu’est-ce qui est live, et qu’est-ce qui est une extension ?',
-        a: 'Live : voix dans le navigateur et en appel entrant, français, anglais, darija marocaine, transcript, fin d’appel propre, réduction de bruit. Extensions YVARS : NPS/CSAT, rappels de RDV, écriture dans Salesforce ou le CRM interne. Bientôt : transfert vers un conseiller, campagnes sortantes, rappels automatiques, numéros locaux, enregistrement.',
+        a: 'Live : voix dans le navigateur et en appel entrant, français, anglais, darija marocaine, transcript, fin d’appel propre, réduction de bruit. Extensions YVARS : NPS/CSAT, relance après réclamation, rappels de RDV, écriture dans Salesforce ou le CRM interne. Bientôt : transfert vers un conseiller, campagnes sortantes, rappels automatiques, numéros locaux, enregistrement.',
       },
       {
         q: 'Quelles langues à l’oral ?',
@@ -269,7 +275,7 @@ export const grcPageEn = {
   darijaLine: enC.darijaLine,
   hero: {
     eyebrow: 'CRC and quality teams',
-    lines: ['The agent takes the call in Darija.', 'The result lands in your CRM.'],
+    lines: ['The agent runs the call in Darija.', 'The result reaches your CRM.'],
     subtitle:
       'NPS/CSAT surveys, follow-up after a complaint, appointment reminders. Salesforce or the centre’s own CRM. YVARS extension.',
     languages: `${enC.darijaLine}. Also French and English.`,
@@ -299,7 +305,7 @@ export const grcPageEn = {
       },
       {
         title: 'Darija and French',
-        body: 'Callers start in French, continue in Darija. YVARS understands both.',
+        body: 'The customer speaks French or Darija. YVARS runs the call in the session language.',
       },
     ],
     sectorsLabel: 'Sectors in scope',
@@ -320,7 +326,7 @@ export const grcPageEn = {
       {
         kicker: '02',
         title: 'The agent runs the call',
-        body: `${enC.darijaLine}. Also French and English. It cuts the noise. It hangs up cleanly.`,
+        body: `${enC.darijaLine}. Also French and English, according to the session. It cuts the noise. It hangs up cleanly.`,
         badge: '',
         tone: 'extension' as const,
       },
@@ -383,7 +389,7 @@ export const grcPageEn = {
   useCases: {
     eyebrow: 'CRC use cases',
     title: 'Surveys, reminders, follow-ups',
-    subtitle: 'NPS/CSAT and appointment reminders: YVARS extensions. Everything else: coming soon.',
+    subtitle: 'NPS/CSAT, follow-up after a complaint, and appointment reminders: YVARS extensions. Everything else: coming soon.',
     items: [
       {
         status: 'extension' as const,
@@ -396,6 +402,12 @@ export const grcPageEn = {
         title: enC.soon.reminders.title,
         description: enC.soon.reminders.body,
         chips: ['Appointment', 'Confirm / reschedule', enC.labels.extension],
+      },
+      {
+        status: 'extension' as const,
+        title: enC.soon.complaintFollowUp.title,
+        description: enC.soon.complaintFollowUp.body,
+        chips: ['Complaint', 'Follow-up', enC.labels.extension],
       },
       {
         status: 'soon' as const,
@@ -438,7 +450,7 @@ export const grcPageEn = {
     items: [
       {
         q: 'What is live, and what is an extension?',
-        a: 'Live: voice in the browser and on inbound phone, French, English, Moroccan Darija, transcript, clean hang-up, noise cancellation. YVARS extensions: NPS/CSAT, appointment reminders, writing into Salesforce or the in-house CRM. Coming soon: transfer to an advisor, outbound campaigns, automatic callbacks, local numbers, recording.',
+        a: 'Live: voice in the browser and on inbound phone, French, English, Moroccan Darija, transcript, clean hang-up, noise cancellation. YVARS extensions: NPS/CSAT, follow-up after a complaint, appointment reminders, writing into Salesforce or the in-house CRM. Coming soon: transfer to an advisor, outbound campaigns, automatic callbacks, local numbers, recording.',
       },
       {
         q: 'Which spoken languages?',
@@ -508,7 +520,7 @@ export const grcPageAr = {
   darijaLine: arC.darijaLine,
   hero: {
     eyebrow: 'مراكز العلاقة وفرق الجودة',
-    lines: ['الوكيل يأخذ المكالمة بالدارجة.', 'والنتيجة تُكتب في نظام CRM لديكم.'],
+    lines: ['الوكيل يدير المكالمة بالدارجة.', 'النتيجة تصل إلى نظام CRM لديكم.'],
     subtitle:
       'استبيانات NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد. Salesforce أو نظام CRM الداخلي للمركز. إضافة YVARS.',
     languages: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية.`,
@@ -538,7 +550,7 @@ export const grcPageAr = {
       },
       {
         title: 'دارجة وفرنسية',
-        body: 'يبدأ الزبون بالفرنسية ويكمل بالدارجة. YVARS يفهم الاثنتين.',
+        body: 'يتحدث الزبون الفرنسية أو الدارجة. YVARS يدير المكالمة بلغة الجلسة.',
       },
     ],
     sectorsLabel: 'القطاعات المعنية',
@@ -559,7 +571,7 @@ export const grcPageAr = {
       {
         kicker: '02',
         title: 'الوكيل يدير المكالمة',
-        body: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية. يقلل الضوضاء. وينهي المكالمة بشكل نظيف.`,
+        body: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية، حسب الجلسة. يقلل الضوضاء. وينهي المكالمة بشكل نظيف.`,
         badge: '',
         tone: 'extension' as const,
       },
@@ -622,7 +634,7 @@ export const grcPageAr = {
   useCases: {
     eyebrow: 'حالات استخدام المركز',
     title: 'استبيانات، تذكير، متابعة',
-    subtitle: 'NPS/CSAT وتذكير المواعيد: إضافات YVARS. الباقي: قريبًا.',
+    subtitle: 'NPS/CSAT ومتابعة بعد شكوى وتذكير المواعيد: إضافات YVARS. الباقي: قريبًا.',
     items: [
       {
         status: 'extension' as const,
@@ -635,6 +647,12 @@ export const grcPageAr = {
         title: arC.soon.reminders.title,
         description: arC.soon.reminders.body,
         chips: ['موعد', 'تأكيد / تأجيل', arC.labels.extension],
+      },
+      {
+        status: 'extension' as const,
+        title: arC.soon.complaintFollowUp.title,
+        description: arC.soon.complaintFollowUp.body,
+        chips: ['شكوى', 'متابعة', arC.labels.extension],
       },
       {
         status: 'soon' as const,
@@ -677,7 +695,7 @@ export const grcPageAr = {
     items: [
       {
         q: 'ما المباشر وما الإضافة؟',
-        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد، فرنسية وإنجليزية ودارجة مغربية، تفريغ، إنهاء نظيف، إلغاء ضوضاء. إضافات YVARS: NPS/CSAT، تذكير مواعيد، كتابة في Salesforce أو نظام CRM الداخلي. قريبًا: تحويل إلى مستشار، حملات صادرة، إعادة اتصال تلقائية، أرقام محلية، تسجيل.',
+        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد، فرنسية وإنجليزية ودارجة مغربية، تفريغ، إنهاء نظيف، إلغاء ضوضاء. إضافات YVARS: NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد، كتابة في Salesforce أو نظام CRM الداخلي. قريبًا: تحويل إلى مستشار، حملات صادرة، إعادة اتصال تلقائية، أرقام محلية، تسجيل.',
       },
       {
         q: 'ما اللغات المحكية؟',

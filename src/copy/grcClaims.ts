@@ -12,6 +12,7 @@
  *   - Result written into Salesforce or the CRC’s own CRM
  *   - NPS/CSAT surveys
  *   - Appointment reminders
+ *   - Follow-up after a complaint
  *
  * BIENTÔT / COMING SOON:
  *   - Outbound campaigns, callbacks
@@ -41,7 +42,7 @@ export const grcClaims = {
     liveItems: [
       {
         title: 'YVARS comprend et parle la darija marocaine',
-        body: 'Aussi le français et l’anglais, dans le même appel.',
+        body: 'Aussi le français et l’anglais, au choix de la session.',
       },
       {
         title: 'Navigateur et téléphone',
@@ -148,6 +149,11 @@ export const grcClaims = {
         title: 'Enquêtes de satisfaction (NPS / CSAT)',
         body: 'Extension YVARS. Un script court, un score, un commentaire optionnel, puis clôture.',
       },
+      complaintFollowUp: {
+        badge: 'Extension YVARS',
+        title: 'Relance après réclamation',
+        body: 'Un appel court après une réclamation. Le client dit si le problème est réglé, et un conseiller rappelle si besoin.',
+      },
       inbound: {
         badge: 'Bientôt',
         title: 'Triage et FAQ entrants',
@@ -180,7 +186,7 @@ export const grcClaims = {
     liveItems: [
       {
         title: 'YVARS understands and speaks Moroccan Darija',
-        body: 'Also French and English, in the same call.',
+        body: 'Also French and English, chosen per session.',
       },
       {
         title: 'Browser and phone',
@@ -287,6 +293,11 @@ export const grcClaims = {
         title: 'Satisfaction surveys (NPS / CSAT)',
         body: 'YVARS extension. A short script, a score, an optional comment, then the call ends.',
       },
+      complaintFollowUp: {
+        badge: 'YVARS extension',
+        title: 'Follow-up after a complaint',
+        body: 'A short call after a complaint. The customer says whether the issue is resolved, and an advisor calls back if needed.',
+      },
       inbound: {
         badge: 'Coming soon',
         title: 'Inbound triage and FAQ',
@@ -319,7 +330,7 @@ export const grcClaims = {
     liveItems: [
       {
         title: 'YVARS يفهم ويتحدث الدارجة المغربية',
-        body: 'وكذلك الفرنسية والإنجليزية، في المكالمة نفسها.',
+        body: 'وكذلك الفرنسية والإنجليزية، حسب اختيار الجلسة.',
       },
       {
         title: 'المتصفح والهاتف',
@@ -424,6 +435,11 @@ export const grcClaims = {
         badge: 'إضافة YVARS',
         title: 'استبيانات رضا (NPS / CSAT)',
         body: 'إضافة YVARS. أسئلة قصيرة، درجة، تعليق اختياري، ثم إنهاء المكالمة.',
+      },
+      complaintFollowUp: {
+        badge: 'إضافة YVARS',
+        title: 'متابعة بعد شكوى',
+        body: 'مكالمة قصيرة بعد الشكوى. يخبر الزبون إن كانت المشكلة قد حُلّت، ويعاود مستشار الاتصال عند الحاجة.',
       },
       inbound: {
         badge: 'قريبًا',
