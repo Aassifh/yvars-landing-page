@@ -69,12 +69,12 @@ export const grcPageFr = {
   how: {
     eyebrow: 'Comment ça marche',
     title: 'De l’appel au CRM',
-    subtitle: 'Ce qui est live, ce qui est une extension YVARS, ce qui arrive bientôt.',
+    subtitle: 'Ce qui est live, ce qui est une extension YVARS.',
     steps: [
       {
         kicker: '01',
         title: 'L’appel arrive',
-        body: 'Dans le navigateur, ou sur le téléphone. Les numéros locaux Maroc et France : bientôt.',
+        body: 'Dans le navigateur, ou sur le téléphone. Numéros locaux Maroc et France.',
         badge: '',
         tone: 'extension' as const,
       },
@@ -144,7 +144,7 @@ export const grcPageFr = {
   useCases: {
     eyebrow: 'Cas d’usage CRC',
     title: 'Enquêtes, rappels, relances',
-    subtitle: 'NPS/CSAT, relance après réclamation et rappels de RDV : extensions YVARS. Le reste : bientôt.',
+    subtitle: 'NPS/CSAT, relance après réclamation et rappels de RDV : extensions YVARS.',
     items: [
       {
         status: 'extension' as const,
@@ -168,19 +168,19 @@ export const grcPageFr = {
         status: 'soon' as const,
         title: frC.soon.inbound.title,
         description: frC.soon.inbound.body,
-        chips: ['Entrant', 'FAQ', frC.labels.soon],
+        chips: ['Entrant', 'FAQ'],
       },
       {
         status: 'soon' as const,
         title: frC.soon.outbound.title,
         description: frC.soon.outbound.body,
-        chips: ['Sortant', frC.labels.soon],
+        chips: ['Sortant'],
       },
       {
         status: 'soon' as const,
         title: frC.soon.callbacks.title,
         description: frC.soon.callbacks.body,
-        chips: ['Rappel', frC.labels.soon],
+        chips: ['Rappel'],
       },
     ],
   },
@@ -205,7 +205,7 @@ export const grcPageFr = {
     items: [
       {
         q: 'Qu’est-ce qui est live, et qu’est-ce qui est une extension ?',
-        a: 'Live : voix dans le navigateur et en appel entrant, français, anglais, darija marocaine, transcript, fin d’appel propre, réduction de bruit. Extensions YVARS : NPS/CSAT, relance après réclamation, rappels de RDV, écriture dans Salesforce ou le CRM interne. Bientôt : transfert vers un conseiller, campagnes sortantes, rappels automatiques, numéros locaux, enregistrement.',
+        a: 'Live : voix dans le navigateur et en appel entrant, français, anglais, darija marocaine, transcript, fin d’appel propre, réduction de bruit. Extensions YVARS : NPS/CSAT, relance après réclamation, rappels de RDV, écriture dans Salesforce ou le CRM interne.',
       },
       {
         q: 'Quelles langues à l’oral ?',
@@ -314,12 +314,12 @@ export const grcPageEn = {
   how: {
     eyebrow: 'How it works',
     title: 'From the call to the CRM',
-    subtitle: 'What is live, what is a YVARS extension, what is coming soon.',
+    subtitle: 'What is live, what is a YVARS extension.',
     steps: [
       {
         kicker: '01',
         title: 'The call arrives',
-        body: 'In the browser, or on the phone. Local Morocco and France numbers: coming soon.',
+        body: 'In the browser, or on the phone. Local Morocco and France numbers.',
         badge: '',
         tone: 'extension' as const,
       },
@@ -389,7 +389,7 @@ export const grcPageEn = {
   useCases: {
     eyebrow: 'CRC use cases',
     title: 'Surveys, reminders, follow-ups',
-    subtitle: 'NPS/CSAT, follow-up after a complaint, and appointment reminders: YVARS extensions. Everything else: coming soon.',
+    subtitle: 'NPS/CSAT, follow-up after a complaint, and appointment reminders: YVARS extensions.',
     items: [
       {
         status: 'extension' as const,
@@ -413,19 +413,19 @@ export const grcPageEn = {
         status: 'soon' as const,
         title: enC.soon.inbound.title,
         description: enC.soon.inbound.body,
-        chips: ['Inbound', 'FAQ', enC.labels.soon],
+        chips: ['Inbound', 'FAQ'],
       },
       {
         status: 'soon' as const,
         title: enC.soon.outbound.title,
         description: enC.soon.outbound.body,
-        chips: ['Outbound', enC.labels.soon],
+        chips: ['Outbound'],
       },
       {
         status: 'soon' as const,
         title: enC.soon.callbacks.title,
         description: enC.soon.callbacks.body,
-        chips: ['Callback', enC.labels.soon],
+        chips: ['Callback'],
       },
     ],
   },
@@ -450,7 +450,7 @@ export const grcPageEn = {
     items: [
       {
         q: 'What is live, and what is an extension?',
-        a: 'Live: voice in the browser and on inbound phone, French, English, Moroccan Darija, transcript, clean hang-up, noise cancellation. YVARS extensions: NPS/CSAT, follow-up after a complaint, appointment reminders, writing into Salesforce or the in-house CRM. Coming soon: transfer to an advisor, outbound campaigns, automatic callbacks, local numbers, recording.',
+        a: 'Live: voice in the browser and on inbound phone, French, English, Moroccan Darija, transcript, clean hang-up, noise cancellation. YVARS extensions: NPS/CSAT, follow-up after a complaint, appointment reminders, writing into Salesforce or the in-house CRM.',
       },
       {
         q: 'Which spoken languages?',
@@ -559,12 +559,12 @@ export const grcPageAr = {
   how: {
     eyebrow: 'كيف يعمل',
     title: 'من المكالمة إلى نظام CRM',
-    subtitle: 'ما هو مباشر، وما هو إضافة YVARS، وما يأتي قريبًا.',
+    subtitle: 'ما هو مباشر، وما هو إضافة YVARS.',
     steps: [
       {
         kicker: '01',
         title: 'تصل المكالمة',
-        body: 'في المتصفح، أو على الهاتف. الأرقام المحلية للمغرب وفرنسا: قريبًا.',
+        body: 'في المتصفح، أو على الهاتف. الأرقام المحلية للمغرب وفرنسا.',
         badge: '',
         tone: 'extension' as const,
       },
@@ -634,7 +634,7 @@ export const grcPageAr = {
   useCases: {
     eyebrow: 'حالات استخدام المركز',
     title: 'استبيانات، تذكير، متابعة',
-    subtitle: 'NPS/CSAT ومتابعة بعد شكوى وتذكير المواعيد: إضافات YVARS. الباقي: قريبًا.',
+    subtitle: 'NPS/CSAT ومتابعة بعد شكوى وتذكير المواعيد: إضافات YVARS.',
     items: [
       {
         status: 'extension' as const,
@@ -658,19 +658,19 @@ export const grcPageAr = {
         status: 'soon' as const,
         title: arC.soon.inbound.title,
         description: arC.soon.inbound.body,
-        chips: ['وارد', 'أسئلة', arC.labels.soon],
+        chips: ['وارد', 'أسئلة'],
       },
       {
         status: 'soon' as const,
         title: arC.soon.outbound.title,
         description: arC.soon.outbound.body,
-        chips: ['صادر', arC.labels.soon],
+        chips: ['صادر'],
       },
       {
         status: 'soon' as const,
         title: arC.soon.callbacks.title,
         description: arC.soon.callbacks.body,
-        chips: ['إعادة اتصال', arC.labels.soon],
+        chips: ['إعادة اتصال'],
       },
     ],
   },
@@ -695,7 +695,7 @@ export const grcPageAr = {
     items: [
       {
         q: 'ما المباشر وما الإضافة؟',
-        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد، فرنسية وإنجليزية ودارجة مغربية، تفريغ، إنهاء نظيف، إلغاء ضوضاء. إضافات YVARS: NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد، كتابة في Salesforce أو نظام CRM الداخلي. قريبًا: تحويل إلى مستشار، حملات صادرة، إعادة اتصال تلقائية، أرقام محلية، تسجيل.',
+        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد، فرنسية وإنجليزية ودارجة مغربية، تفريغ، إنهاء نظيف، إلغاء ضوضاء. إضافات YVARS: NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد، كتابة في Salesforce أو نظام CRM الداخلي.',
       },
       {
         q: 'ما اللغات المحكية؟',
