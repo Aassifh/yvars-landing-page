@@ -12,8 +12,9 @@
 ## Isolation
 
 - This repository is the marketing site only. No shared router, AppShell, login, or LiveKit.
-- Single CTA: **Demander une démo** → `#contact` (mailto).
+- Single CTA on the research home: **Demander une démo** → `#contact` (mailto).
 - Do not link to `/admin`, Google SSO, or “Se connecter”.
+- CRC / GRC is a **separate** page (`grc.html`). Do not merge CRC claims into the research home pitch. Salesforce, outbound, human handoff, and CRC Darija status live in `src/copy/grcClaims.ts` (pilot / bientôt / bêta — never certified Salesforce, AppExchange, GDPR/CNDP certified, or FR/MA residency).
 
 ## Pitch (do not dilute)
 

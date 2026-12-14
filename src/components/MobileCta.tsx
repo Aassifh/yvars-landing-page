@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { useLocale } from '../lib/LocaleContext';
-import { sectionHref } from '../lib/site';
+import { isGrcPage, sectionHref } from '../lib/site';
 
 export default function MobileCta() {
   const { copy } = useLocale();
   const [hidden, setHidden] = useState(false);
+  const grc = isGrcPage();
 
   useEffect(() => {
     const contact = document.getElementById('contact');
@@ -25,8 +26,8 @@ export default function MobileCta() {
       }`}
       style={{ paddingBottom: 'max(0.75rem, env(safe-area-inset-bottom))' }}
     >
-      <a href={sectionHref('#contact')} className="btn-primary w-full">
-        {copy.nav.cta}
+      <a href={grc ? '#contact' : sectionHref('#contact')} className="btn-primary w-full">
+        {grc ? copy.grc.cta : copy.nav.cta}
       </a>
     </div>
   );

@@ -1,8 +1,9 @@
 import type { Copy, Locale } from '../copy';
-import { isPanelPage } from './site';
+import { isGrcPage, isPanelPage } from './site';
 
 export const SITE_ORIGIN = 'https://yvars.io';
 export const SITE_NAME = 'YVARS';
+export const GRC_PATH = '/grc.html';
 
 const OG_LOCALE: Record<Locale, string> = {
   fr: 'fr_FR',
@@ -27,9 +28,18 @@ function setMeta(attr: 'name' | 'property', key: string, content: string) {
 
 export function syncDocumentMeta(locale: Locale, copy: Copy) {
   const panel = isPanelPage();
-  const title = panel ? copy.panel.meta.title : copy.meta.title;
-  const description = panel ? copy.panel.meta.description : copy.meta.description;
-  const url = panel ? `${SITE_ORIGIN}/panel.html` : `${SITE_ORIGIN}/`;
+  const grc = isGrcPage();
+  const title = panel ? copy.panel.meta.title : grc ? copy.grc.meta.title : copy.meta.title;
+  const description = panel
+    ? copy.panel.meta.description
+    : grc
+      ? copy.grc.meta.description
+      : copy.meta.description;
+  const url = panel
+    ? `${SITE_ORIGIN}/panel.html`
+    : grc
+      ? `${SITE_ORIGIN}${GRC_PATH}`
+      : `${SITE_ORIGIN}/`;
   const image = `${SITE_ORIGIN}/og.png`;
 
   document.title = title;
@@ -60,8 +70,8 @@ export function syncDocumentMeta(locale: Locale, copy: Copy) {
   canonical.href = url;
 }
 
-export function buildHomeJsonLd(copy: Copy, locale: Locale) {
-  const organization = {
+function organizationJsonLd(copy: Copy) {
+  return {
     '@type': 'Organization',
     name: SITE_NAME,
     url: SITE_ORIGIN,
@@ -70,7 +80,9 @@ export function buildHomeJsonLd(copy: Copy, locale: Locale) {
     areaServed: ['FR', 'MA'],
     knowsLanguage: ['fr', 'en', 'ar'],
   };
+}
 
+export function buildHomeJsonLd(copy: Copy, locale: Locale) {
   const website = {
     '@type': 'WebSite',
     name: SITE_NAME,
@@ -93,6 +105,35 @@ export function buildHomeJsonLd(copy: Copy, locale: Locale) {
 
   return {
     '@context': 'https://schema.org',
-    '@graph': [organization, website, faq],
+    '@graph': [organizationJsonLd(copy), website, faq],
+  };
+}
+
+export function buildGrcJsonLd(copy: Copy, locale: Locale) {
+  const pageUrl = `${SITE_ORIGIN}${GRC_PATH}`;
+  const webPage = {
+    '@type': 'WebPage',
+    name: copy.grc.meta.title,
+    description: copy.grc.meta.description,
+    url: pageUrl,
+    inLanguage: locale,
+    isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_ORIGIN },
+  };
+
+  const faq = {
+    '@type': 'FAQPage',
+    mainEntity: copy.grc.faq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  };
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [organizationJsonLd(copy), webPage, faq],
   };
 }

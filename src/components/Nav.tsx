@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { useActiveSection } from '../lib/useActiveSection';
 import { useLocale } from '../lib/LocaleContext';
-import { homeHref, panelHref, sectionHref } from '../lib/site';
+import { homeHref, isGrcPage, panelHref, sectionHref } from '../lib/site';
 import LangSwitcher from './LangSwitcher';
 import Logo from './Logo';
 
@@ -13,8 +13,9 @@ export default function Nav() {
   const active = useActiveSection();
   const menuId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const grc = isGrcPage();
 
-  const links = [
+  const researchLinks = [
     { href: sectionHref('#produit'), id: 'produit', label: copy.nav.product },
     { href: sectionHref('#cas-usage'), id: 'cas-usage', label: copy.nav.useCases },
     { href: sectionHref('#pour-qui'), id: 'pour-qui', label: copy.nav.audience },
@@ -22,6 +23,19 @@ export default function Nav() {
     { href: sectionHref('#faq'), id: 'faq', label: copy.nav.faq },
     { href: sectionHref('#a-propos'), id: 'a-propos', label: copy.nav.about },
   ] as const;
+
+  const grcLinks = [
+    { href: '#probleme', id: 'probleme', label: copy.grc.nav.problem },
+    { href: '#fonctionnement', id: 'fonctionnement', label: copy.grc.nav.how },
+    { href: '#salesforce', id: 'salesforce', label: copy.grc.nav.salesforce },
+    { href: '#darija', id: 'darija', label: copy.grc.nav.darija },
+    { href: '#cas-crc', id: 'cas-crc', label: copy.grc.nav.useCases },
+    { href: '#faq', id: 'faq', label: copy.grc.nav.faq },
+  ] as const;
+
+  const links = grc ? grcLinks : researchLinks;
+  const contactHref = grc ? '#contact' : sectionHref('#contact');
+  const ctaLabel = grc ? copy.grc.cta : copy.nav.cta;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -64,9 +78,13 @@ export default function Nav() {
             <span className="wordmark text-sm font-semibold tracking-tight text-foreground">
               YVARS
             </span>
-            <span className="wordmark hidden text-xs font-medium text-muted sm:inline">
-              Research
-            </span>
+            {grc ? (
+              <span className="wordmark hidden text-xs font-medium text-muted sm:inline">CRC</span>
+            ) : (
+              <span className="wordmark hidden text-xs font-medium text-muted sm:inline">
+                Research
+              </span>
+            )}
           </span>
         </a>
 
@@ -92,14 +110,20 @@ export default function Nav() {
           <div className="hidden lg:block">
             <LangSwitcher />
           </div>
-          <a
-            href={panelHref()}
-            className="btn-ghost hidden min-h-11 px-3 text-sm lg:inline-flex"
-          >
-            {copy.nav.participate}
-          </a>
-          <a href={sectionHref('#contact')} className="btn-primary hidden lg:inline-flex">
-            {copy.nav.cta}
+          {grc ? (
+            <a href="./" className="btn-ghost hidden min-h-11 px-3 text-sm lg:inline-flex">
+              {copy.grc.nav.research}
+            </a>
+          ) : (
+            <a
+              href={panelHref()}
+              className="btn-ghost hidden min-h-11 px-3 text-sm lg:inline-flex"
+            >
+              {copy.nav.participate}
+            </a>
+          )}
+          <a href={contactHref} className="btn-primary hidden lg:inline-flex">
+            {ctaLabel}
           </a>
           <button
             ref={buttonRef}
@@ -132,15 +156,25 @@ export default function Nav() {
               </a>
             ))}
             <LangSwitcher stacked onPick={() => setOpen(false)} />
-            <a
-              href={panelHref()}
-              className="min-h-11 cursor-pointer rounded-xl px-3 py-3 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-accent hover:text-primary"
-              onClick={() => setOpen(false)}
-            >
-              {copy.nav.participate}
-            </a>
-            <a href={sectionHref('#contact')} className="btn-primary mt-1 w-full" onClick={() => setOpen(false)}>
-              {copy.nav.cta}
+            {grc ? (
+              <a
+                href="./"
+                className="min-h-11 cursor-pointer rounded-xl px-3 py-3 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-accent hover:text-primary"
+                onClick={() => setOpen(false)}
+              >
+                {copy.grc.nav.research}
+              </a>
+            ) : (
+              <a
+                href={panelHref()}
+                className="min-h-11 cursor-pointer rounded-xl px-3 py-3 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-accent hover:text-primary"
+                onClick={() => setOpen(false)}
+              >
+                {copy.nav.participate}
+              </a>
+            )}
+            <a href={contactHref} className="btn-primary mt-1 w-full" onClick={() => setOpen(false)}>
+              {ctaLabel}
             </a>
           </nav>
         </div>

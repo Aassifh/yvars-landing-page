@@ -1,3 +1,4 @@
+import { grcPageEn } from './grcPage';
 import type { Copy } from './types';
 
 export const en: Copy = {
@@ -337,7 +338,9 @@ export const en: Copy = {
       'Voice qualitative research and market intelligence, in the same workspace. French, English, Arabic.',
     copyright: `© ${new Date().getFullYear()} YVARS`,
     top: 'Back to top',
+    grc: 'Contact centers',
   },
+  grc: grcPageEn,
   panel: {
     meta: {
       title: 'YVARS · Take part in a study',

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { GRC_SECTION_IDS, isGrcPage } from './site';
 
 const SECTION_IDS = [
   'produit',
@@ -14,7 +15,8 @@ export function useActiveSection() {
   const [active, setActive] = useState<string | null>(null);
 
   useEffect(() => {
-    const nodes = SECTION_IDS.map((id) => document.getElementById(id)).filter(
+    const ids = isGrcPage() ? GRC_SECTION_IDS : SECTION_IDS;
+    const nodes = ids.map((id) => document.getElementById(id)).filter(
       (el): el is HTMLElement => el !== null,
     );
     if (nodes.length === 0) return;

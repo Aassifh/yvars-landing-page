@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocale } from '../lib/LocaleContext';
-import { buildHomeJsonLd } from '../lib/seo';
-import { isPanelPage } from '../lib/site';
+import { buildGrcJsonLd, buildHomeJsonLd } from '../lib/seo';
+import { isGrcPage, isPanelPage } from '../lib/site';
 
 export default function SeoJsonLd() {
   const { locale, copy } = useLocale();
@@ -21,7 +21,9 @@ export default function SeoJsonLd() {
       script.id = id;
       document.head.appendChild(script);
     }
-    script.textContent = JSON.stringify(buildHomeJsonLd(copy, locale));
+    script.textContent = JSON.stringify(
+      isGrcPage() ? buildGrcJsonLd(copy, locale) : buildHomeJsonLd(copy, locale),
+    );
   }, [copy, locale]);
 
   return null;

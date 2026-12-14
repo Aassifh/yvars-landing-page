@@ -1,3 +1,5 @@
+import { grcPageFr } from './grcPage';
+
 export const fr = {
   meta: {
     title: 'YVARS · Études qualitatives vocales et intelligence de marché',
@@ -335,7 +337,9 @@ export const fr = {
       'Études qualitatives vocales et intelligence de marché, dans le même espace de travail. Français, anglais, arabe.',
     copyright: `© ${new Date().getFullYear()} YVARS`,
     top: 'Haut de page',
+    grc: 'Centres de relation client',
   },
+  grc: grcPageFr,
   panel: {
     meta: {
       title: 'YVARS · Participer à une étude',

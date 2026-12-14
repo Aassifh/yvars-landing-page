@@ -1,3 +1,4 @@
+import { grcPageAr } from './grcPage';
 import type { Copy } from './types';
 
 export const ar: Copy = {
@@ -337,7 +338,9 @@ export const ar: Copy = {
       'بحوث كيفية صوتية وذكاء سوق، في مساحة العمل نفسها. الفرنسية والإنجليزية والعربية.',
     copyright: `© ${new Date().getFullYear()} YVARS`,
     top: 'أعلى الصفحة',
+    grc: 'مراكز علاقة الزبناء',
   },
+  grc: grcPageAr,
   panel: {
     meta: {
       title: 'YVARS · المشاركة في دراسة',

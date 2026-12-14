@@ -1,16 +1,22 @@
 import { ChevronDown } from 'lucide-react';
+import type { Copy } from '../copy';
 import { useLocale } from '../lib/LocaleContext';
 import SectionHeading from './SectionHeading';
 
-export default function Faq() {
+type Props = {
+  faq?: Copy['faq'] | Copy['grc']['faq'];
+};
+
+export default function Faq({ faq }: Props) {
   const { copy } = useLocale();
+  const content = faq ?? copy.faq;
   return (
     <section id="faq" className="reveal scroll-mt-28 py-14 lg:py-20">
       <div className="page-shell max-w-3xl">
-        <SectionHeading eyebrow={copy.faq.eyebrow} title={copy.faq.title} tight />
+        <SectionHeading eyebrow={content.eyebrow} title={content.title} tight />
 
         <div className="mt-10 space-y-3">
-          {copy.faq.items.map((item) => (
+          {content.items.map((item) => (
             <details
               key={item.q}
               name="faq"
