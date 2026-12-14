@@ -12,8 +12,9 @@
 ## Isolation
 
 - This repository is the marketing site only. No shared router, AppShell, login, or LiveKit.
-- Single CTA: **Demander une démo** → `#contact` (mailto).
+- Single CTA on the research home: **Demander une démo** → `#contact` (mailto).
 - Do not link to `/admin`, Google SSO, or “Se connecter”.
+- CRC / GRC is a **separate** page (`grc.html`). Do not merge CRC claims into the research home pitch. CRM (Salesforce or in-house), outbound, and human handoff live in `src/copy/grcClaims.ts` (live / Extensions YVARS / Bientôt — never certified Salesforce, AppExchange, named non-Salesforce CRM connectors, on-premise, GDPR/CNDP certified, or FR/MA residency). Moroccan Darija is a spoken capability (not a Bêta badge; the AR locale of `/grc.html` is MSA, consistent with the rest of the site).
 
 ## Pitch (do not dilute)
 

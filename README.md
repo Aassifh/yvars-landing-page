@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-Opens on [http://localhost:5174](http://localhost:5174). Panel application: [http://localhost:5174/panel.html](http://localhost:5174/panel.html).
+Opens on [http://localhost:5174](http://localhost:5174). Panel application: [http://localhost:5174/panel.html](http://localhost:5174/panel.html). CRC / GRC landing: [http://localhost:5174/grc.html](http://localhost:5174/grc.html).
 
 Optional: copy `.env.example` to `.env` to set `VITE_CONTACT_EMAIL`.
 
@@ -40,5 +40,6 @@ Optional: copy `.env.example` to `.env` to set `VITE_CONTACT_EMAIL`.
 ## Notes
 
 - Copy lives in `src/copy/` (`fr.ts` is the schema source; `en.ts` and `ar.ts` match it). Locale detection is in `src/copy/index.ts`.
+- CRC / GRC claims (live vs Extensions YVARS / Bientôt) live in `src/copy/grcClaims.ts` so they can be adjusted without hunting through the page.
 - Do not add `/admin`, Google SSO, or “Se connecter”.
 - Do not claim worldwide panels, video interviews, or fake social proof.

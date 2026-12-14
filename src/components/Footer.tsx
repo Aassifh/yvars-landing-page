@@ -1,10 +1,11 @@
 import { useLocale } from '../lib/LocaleContext';
-import { homeHref, panelHref, sectionHref } from '../lib/site';
+import { grcHref, homeHref, isGrcPage, panelHref, sectionHref } from '../lib/site';
 import Logo from './Logo';
 
 export default function Footer() {
   const { copy } = useLocale();
-  const links = [
+  const grc = isGrcPage();
+  const researchLinks = [
     { href: sectionHref('#produit'), label: copy.nav.product },
     { href: sectionHref('#cas-usage'), label: copy.nav.useCases },
     { href: sectionHref('#pour-qui'), label: copy.nav.audience },
@@ -12,8 +13,21 @@ export default function Footer() {
     { href: sectionHref('#faq'), label: copy.nav.faq },
     { href: sectionHref('#a-propos'), label: copy.nav.about },
     { href: panelHref(), label: copy.nav.participate },
+    { href: grcHref(), label: copy.footer.grc },
     { href: sectionHref('#contact'), label: copy.nav.cta },
   ] as const;
+  const grcLinks = [
+    { href: '#probleme', label: copy.grc.nav.problem },
+    { href: '#fonctionnement', label: copy.grc.nav.how },
+    { href: '#crm', label: copy.grc.nav.crm },
+    { href: '#darija', label: copy.grc.nav.darija },
+    { href: '#cas-crc', label: copy.grc.nav.useCases },
+    { href: '#securite', label: copy.grc.nav.security },
+    { href: '#faq', label: copy.grc.nav.faq },
+    { href: './', label: copy.grc.nav.research },
+    { href: '#contact', label: copy.grc.cta },
+  ] as const;
+  const links = grc ? grcLinks : researchLinks;
 
   return (
     <footer className="border-t border-border py-12 lg:py-16">
@@ -23,7 +37,9 @@ export default function Footer() {
             <Logo className="h-8 w-auto" />
             <p className="wordmark text-sm font-semibold tracking-tight text-foreground">YVARS</p>
           </div>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">{copy.footer.blurb}</p>
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">
+            {grc ? copy.grc.footerBlurb : copy.footer.blurb}
+          </p>
         </div>
         <nav aria-label={copy.a11y.footer} className="flex flex-wrap gap-x-6 gap-y-2">
           {links.map((item) => (

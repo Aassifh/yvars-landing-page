@@ -1,10 +1,16 @@
 import { type FormEvent, type InputHTMLAttributes, useState } from 'react';
-import { CONTACT_EMAIL } from '../copy';
+import { CONTACT_EMAIL, type Copy } from '../copy';
 import { useLocale } from '../lib/LocaleContext';
+import BidiText from './BidiText';
 import SectionHeading from './SectionHeading';
 
-export default function Contact() {
+type Props = {
+  content?: Copy['contact'] | Copy['grc']['contact'];
+};
+
+export default function Contact({ content }: Props) {
   const { copy } = useLocale();
+  const fields = content ?? copy.contact;
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent'>('idle');
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -17,25 +23,21 @@ export default function Contact() {
     const message = String(data.get('message') ?? '').trim();
 
     const body = [
-      `${copy.contact.name} : ${name}`,
-      `${copy.contact.email} : ${email}`,
-      `${copy.contact.org} : ${org}`,
+      `${fields.name} : ${name}`,
+      `${fields.email} : ${email}`,
+      `${fields.org} : ${org}`,
       '',
       message,
     ].join('\n');
 
     setStatus('sending');
-    const href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(copy.contact.subject)}&body=${encodeURIComponent(body)}`;
+    const href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(fields.subject)}&body=${encodeURIComponent(body)}`;
     window.location.href = href;
     window.setTimeout(() => setStatus('sent'), 400);
   };
 
   const statusText =
-    status === 'sending'
-      ? copy.contact.sending
-      : status === 'sent'
-        ? copy.contact.sent
-        : copy.contact.privacy;
+    status === 'sending' ? fields.sending : status === 'sent' ? fields.sent : fields.privacy;
 
   return (
     <section
@@ -45,12 +47,12 @@ export default function Contact() {
       <div className="page-shell grid gap-8 lg:grid-cols-2 lg:gap-10">
         <div>
           <SectionHeading
-            eyebrow={copy.contact.eyebrow}
-            title={copy.contact.title}
-            subtitle={copy.contact.subtitle}
+            eyebrow={fields.eyebrow}
+            title={fields.title}
+            subtitle={fields.subtitle}
           />
           <ul className="mt-8 space-y-3">
-            {copy.contact.points.map((point) => (
+            {fields.points.map((point) => (
               <li key={point} className="flex gap-3 text-sm leading-relaxed text-foreground">
                 <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
                 {point}
@@ -61,12 +63,12 @@ export default function Contact() {
 
         <form className="surface p-6 sm:p-8" onSubmit={onSubmit} noValidate={false}>
           <div className="space-y-4">
-            <Field id="name" name="name" label={copy.contact.name} autoComplete="name" required />
+            <Field id="name" name="name" label={fields.name} autoComplete="name" required />
             <Field
               id="email"
               name="email"
               type="email"
-              label={copy.contact.email}
+              label={fields.email}
               autoComplete="email"
               inputMode="email"
               required
@@ -74,13 +76,13 @@ export default function Contact() {
             <Field
               id="org"
               name="org"
-              label={copy.contact.org}
+              label={fields.org}
               autoComplete="organization"
               required
             />
             <div>
               <label htmlFor="message" className="block text-sm font-medium text-foreground">
-                {copy.contact.message}
+                {fields.message}
               </label>
               <textarea
                 id="message"
@@ -92,7 +94,7 @@ export default function Contact() {
             </div>
           </div>
           <button type="submit" className="btn-primary mt-6 w-full" disabled={status === 'sending'}>
-            {status === 'sending' ? copy.contact.sending : copy.contact.submit}
+            <BidiText>{status === 'sending' ? fields.sending : fields.submit}</BidiText>
           </button>
           <p className="mt-3 text-xs leading-relaxed text-muted" aria-live="polite">
             {statusText}

@@ -3,14 +3,35 @@ export function isPanelPage() {
   return window.location.pathname.includes('panel');
 }
 
+export function isGrcPage() {
+  if (typeof window === 'undefined') return false;
+  return window.location.pathname.includes('grc');
+}
+
 export function homeHref() {
-  return isPanelPage() ? './' : '#top';
+  if (isPanelPage()) return './';
+  return '#top';
 }
 
 export function sectionHref(hash: `#${string}`) {
-  return isPanelPage() ? `./${hash}` : hash;
+  return isPanelPage() || isGrcPage() ? `./${hash}` : hash;
 }
 
 export function panelHref() {
   return isPanelPage() ? '#formulaire' : './panel.html';
 }
+
+export function grcHref() {
+  return isGrcPage() ? '#top' : './grc.html';
+}
+
+export const GRC_SECTION_IDS = [
+  'probleme',
+  'fonctionnement',
+  'crm',
+  'darija',
+  'cas-crc',
+  'securite',
+  'faq',
+  'contact',
+] as const;
