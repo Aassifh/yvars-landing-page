@@ -27,7 +27,7 @@ French, English, Arabic (interview language = participant language)
 
 - [Home](https://yvars.io/): product, use cases, FAQ, contact / demo
 - [Panel](https://yvars.io/panel.html): apply to paid respondent pool
-- [CRC / GRC](https://yvars.io/grc.html): voice agent for contact centers (Darija + French + English). Salesforce Task + summary is a **pilot**, not AppExchange / Service Cloud Voice. CRC Darija is **beta**.
+- [CRC / GRC](https://yvars.io/grc.html): voice agent for contact centers (Darija + French + English). CRM write-back (Salesforce REST Task + summary, or in-house HMAC webhooks / REST API) is a **pilot**. Not AppExchange / Service Cloud Voice; no pre-built connectors for other named CRMs; no on-premise. CRC Darija is **beta**.
 - [Full brief for LLMs](https://yvars.io/llms-full.txt)
 
 ## Contact

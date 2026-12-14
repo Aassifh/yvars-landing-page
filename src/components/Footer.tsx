@@ -19,7 +19,7 @@ export default function Footer() {
   const grcLinks = [
     { href: '#probleme', label: copy.grc.nav.problem },
     { href: '#fonctionnement', label: copy.grc.nav.how },
-    { href: '#salesforce', label: copy.grc.nav.salesforce },
+    { href: '#crm', label: copy.grc.nav.crm },
     { href: '#darija', label: copy.grc.nav.darija },
     { href: '#cas-crc', label: copy.grc.nav.useCases },
     { href: '#securite', label: copy.grc.nav.security },

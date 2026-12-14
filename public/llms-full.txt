@@ -36,7 +36,7 @@ Interviews can run in French, English, or Arabic. Same depth of probing and same
 
 - https://yvars.io/ — marketing home
 - https://yvars.io/panel.html — respondent applications
-- https://yvars.io/grc.html — CRC / GRC voice-agent landing (separate from qualitative research). Live: browser + inbound phone, FR/EN/Moroccan Darija, live transcript, clean hang-up, phone noise cancellation, EU hosting (GCP Belgium). Pilot / coming soon: Salesforce Task + call-summary write-back (BYO SIP), NPS/CSAT and appointment reminders, outbound, callbacks, human transfer, local MA/FR numbers, recording. Never claim Service Cloud Voice, Open CTI, AppExchange, Salesforce certified/native, GDPR/CNDP certified, or France/Morocco data residency. CRC Darija is beta.
+- https://yvars.io/grc.html — CRC / GRC voice-agent landing (separate from qualitative research). Live: browser + inbound phone, FR/EN/Moroccan Darija, live transcript, clean hang-up, phone noise cancellation, EU hosting (GCP Belgium). Pilot / coming soon: CRM write-back (Salesforce REST Task + summary, or in-house HMAC-signed webhooks / REST API), NPS/CSAT and appointment reminders, outbound, callbacks, human transfer, local MA/FR numbers, recording. Never claim Service Cloud Voice, Open CTI, AppExchange, Salesforce certified/native, pre-built connectors for named non-Salesforce CRMs, on-premise deployment, GDPR/CNDP certified, or France/Morocco data residency. CRC Darija is beta.
 - https://yvars.io/llms.txt — short machine summary
 - https://yvars.io/sitemap.xml — crawl map
 - https://yvars.io/robots.txt — crawl policy

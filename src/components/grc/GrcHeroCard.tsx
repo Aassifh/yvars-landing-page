@@ -8,7 +8,7 @@ const PULSE_INDEXES = new Set([3, 5, 9]);
 export default function GrcHeroCard() {
   const { copy } = useLocale();
   const card = copy.grc.hero.card;
-  const log = copy.grc.salesforceCard;
+  const log = copy.grc.crmCard;
 
   return (
     <div className="surface overflow-hidden p-5 shadow-md ring-1 ring-border/70 sm:p-6">
@@ -56,7 +56,7 @@ export default function GrcHeroCard() {
       <div className="mt-5 rounded-xl border border-border bg-white p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-xs font-semibold tracking-wide text-muted uppercase">{log.title}</p>
-          <StatusBadge tone="pilot">{copy.grc.salesforceBadge}</StatusBadge>
+          <StatusBadge tone="pilot">{copy.grc.crmBadge}</StatusBadge>
         </div>
         <ul className="mt-3 space-y-2">
           {log.items.map((item) => (

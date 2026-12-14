@@ -14,12 +14,17 @@
  *   - Moroccan or French local numbers
  *   - Transfer to a human agent
  *   - Call recording / replay
- *   - ALL Salesforce (pilot: Task + call-summary write-back, BYO SIP)
+ *   - CRM write-back, Salesforce or in-house (pilot):
+ *       Salesforce: Task + call-summary via REST API
+ *       In-house CRM: generic connector — signed outbound webhooks and/or
+ *       client REST API; client can trigger calls via a YVARS REST API
  *   - Production-grade Darija for call centers (CRC Darija = bêta)
  *
  * NEVER CLAIM:
  *   Service Cloud Voice, Open CTI, AppExchange, Salesforce certified/native,
- *   GDPR/CNDP certified, France or Morocco data residency.
+ *   pre-built connectors for named non-Salesforce CRMs (Dynamics, Zendesk,
+ *   HubSpot, SAP, etc.), on-premise deployment, GDPR/CNDP certified,
+ *   France or Morocco data residency.
  */
 
 export const grcClaims = {
@@ -33,7 +38,7 @@ export const grcClaims = {
     cta: 'Rejoindre le programme pilote',
     ctaSecondary: 'Voir le fonctionnement',
     neverLine:
-      'Nous ne revendiquons pas Service Cloud Voice, Open CTI, AppExchange, une app Salesforce certifiée ou native, une certification RGPD ou CNDP, ni une résidence des données en France ou au Maroc.',
+      'Nous ne revendiquons pas Service Cloud Voice, Open CTI, AppExchange, une app Salesforce certifiée ou native, des connecteurs préconstruits vers d’autres CRM nommés (Dynamics, Zendesk, HubSpot, SAP, etc.), un déploiement on-premise, une certification RGPD ou CNDP, ni une résidence des données en France ou au Maroc.',
     liveIntro:
       'YVARS tient déjà des conversations vocales dans le navigateur et en appel téléphonique entrant, en français, en anglais et en darija marocain. Transcription live par session, fin d’appel propre, réduction de bruit sur le téléphone. L’application est hébergée dans l’UE (GCP Belgique).',
     liveItems: [
@@ -67,53 +72,68 @@ export const grcClaims = {
       crcNote:
         'En contexte CRC, le darija est en bêta. Nous ne vendons pas un agent CRC darija de grade production.',
     },
-    salesforce: {
-      productName: 'Intégration Salesforce',
+    crm: {
+      productName: 'votre CRM (Salesforce ou CRM interne)',
       badge: 'Programme pilote',
       statusPhrase: 'programme pilote',
-      scope:
-        'Périmètre du pilote : écriture d’une Salesforce Task et d’une synthèse d’appel (write-back), avec BYO SIP (votre trunk).',
       heroClause:
-        'L’intégration Salesforce est un programme pilote : Task + synthèse d’appel, BYO SIP — pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native.',
+        'L’intégration à votre CRM (Salesforce ou CRM interne) est un programme pilote. Salesforce, en exemple nommé : write-back d’une Task et de la synthèse d’appel via l’API REST. CRM maison : connecteur générique (webhooks HMAC, API REST). Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas de connecteurs préconstruits Dynamics / Zendesk / HubSpot / SAP, pas de déploiement on-premise.',
       howStep: {
-        title: 'Salesforce Task + synthèse',
-        body: 'Programme pilote : write-back d’une Task et de la synthèse d’appel vers votre org, via BYO SIP. Pas Service Cloud Voice, pas Open CTI, pas AppExchange.',
+        title: 'Journalisation dans votre CRM',
+        body: 'Programme pilote : YVARS se branche sur votre CRM — Salesforce ou un CRM interne. Salesforce (exemple) : Task + synthèse via REST. CRM maison : webhooks sortants signés HMAC et/ou API REST du client ; le client peut déclencher des appels via une API REST YVARS. Payload JSON, retries.',
       },
       section: {
-        eyebrow: 'Intégration Salesforce',
-        title: 'Un pilote de journalisation — pas un contact center Salesforce.',
+        eyebrow: 'Intégrations CRM',
+        title: 'Votre CRM — Salesforce, ou l’outil interne du CRC.',
         subtitle:
-          'Objectif du programme pilote : après l’appel, écrire une Task et une synthèse dans votre org Salesforce. Le trunk est le vôtre (BYO SIP). Le périmètre se cale avec chaque CRC.',
+          'Les banques et centres d’appels marocains tournent souvent un CRM maison. Le pilote s’adapte : Salesforce comme exemple nommé, ou un connecteur générique vers votre API. Pas un contact center Salesforce, pas une suite de connecteurs du marché.',
         disclaimer:
-          'Programme pilote. Intégration Salesforce = Task + synthèse d’appel (write-back) + BYO SIP. Ce n’est pas Service Cloud Voice, pas Open CTI, pas une listing AppExchange, pas une application certifiée ou native. Les écrans ci-dessous sont des maquettes illustratives, pas un org client.',
+          'Programme pilote. Deux voies : Salesforce (Task + synthèse via REST) ou CRM interne (webhooks HMAC / API REST). Nous n’avons pas de connecteurs préconstruits Dynamics, Zendesk, HubSpot, SAP ou autres CRM nommés. Pas de déploiement on-premise. Pas Service Cloud Voice, Open CTI, AppExchange, ni app Salesforce certifiée ou native. Les cartes ci-dessous sont illustratives, pas un org client.',
+      },
+      salesforce: {
+        title: 'Salesforce',
+        body: 'Write-back d’une Task et de la synthèse d’appel via l’API REST Salesforce. Salesforce est un exemple nommé, pas le seul CRM visé.',
         items: [
           {
-            title: 'Task',
-            body: 'Une Task rattachée au Contact / Lead : horodatage, durée, langue, court résumé — pour que le dossier porte la trace de l’appel.',
+            title: 'Task + synthèse',
+            body: 'Après l’appel, une Task rattachée au Contact / Lead et un write-back de la synthèse. La transcription live existe déjà par session ; l’écriture Salesforce est le pilote.',
           },
           {
-            title: 'Synthèse d’appel',
-            body: 'Un write-back de la synthèse (et, si vous le choisissez, un lien vers la transcription). La transcription live existe déjà par session ; l’écriture Salesforce est le pilote.',
-          },
-          {
-            title: 'BYO SIP',
-            body: 'Vous apportez le trunk SIP. Nous ne vendons pas de numéros locaux marocains ou français, ni un standard natif Salesforce.',
+            title: 'API REST',
+            body: 'Périmètre du pilote : API REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une application certifiée ou native.',
           },
         ],
       },
-      cardLogTitle: 'Write-back Salesforce',
-      cardLogCaption: 'Maquette illustrative — programme pilote, pas un org client.',
-      cardLogItems: [
-        { label: 'Task', value: 'Prévue au record (pilote)' },
-        { label: 'Synthèse', value: 'Write-back en pilote' },
-        { label: 'BYO SIP', value: 'Votre trunk, pas nos DID' },
-      ],
+      inhouse: {
+        title: 'CRM interne',
+        body: 'Connecteur générique pour un CRM maison. YVARS pousse le résultat d’appel ; le client peut aussi déclencher des appels.',
+        items: [
+          {
+            title: 'Webhooks sortants',
+            body: 'Payload JSON : synthèse de transcription, score NPS/CSAT, tags, flag de suivi. Webhooks signés HMAC, avec retries.',
+          },
+          {
+            title: 'API REST',
+            body: 'YVARS peut appeler l’API REST du client. Le client peut déclencher des appels via une API REST YVARS. Pas de connecteur nommé hors Salesforce, pas d’on-premise.',
+          },
+        ],
+      },
       faq: {
+        q: 'Vous ne vous intégrez qu’à Salesforce ?',
+        a: 'Non. Le programme pilote vise votre CRM : Salesforce (exemple nommé) ou un CRM interne. Salesforce : Task + synthèse via REST. CRM maison : webhooks HMAC et/ou API REST, payload JSON, retries ; le client peut déclencher des appels via une API REST YVARS. Pas de connecteurs préconstruits Dynamics, Zendesk, HubSpot, SAP, etc. Pas de déploiement on-premise.',
+      },
+      faqSalesforce: {
         q: 'L’intégration Salesforce est-elle native, certifiée, ou sur AppExchange ?',
-        a: 'Non. C’est un programme pilote : écriture d’une Task et d’une synthèse d’appel, avec BYO SIP. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native.',
+        a: 'Non. C’est un programme pilote : écriture d’une Task et d’une synthèse d’appel via l’API REST. Pas Service Cloud Voice, pas Open CTI, pas AppExchange, pas une app certifiée ou native. Salesforce est un exemple, à côté du CRM interne.',
       },
       contactHint:
-        'Org Salesforce pour un pilote Task + synthèse, et SIP (BYO) — l’intégration n’est pas live',
+        'Votre CRM : Salesforce (Task + synthèse) ou CRM interne (webhooks / API) — l’intégration est un programme pilote, pas live',
+      cardLogTitle: 'Write-back CRM',
+      cardLogCaption: 'Maquette illustrative — programme pilote, pas un org client.',
+      cardLogItems: [
+        { label: 'Salesforce', value: 'Task + synthèse via REST (exemple, pilote)' },
+        { label: 'CRM interne', value: 'Webhooks HMAC / API REST (pilote)' },
+      ],
     },
     soon: {
       handoff: {
@@ -168,7 +188,7 @@ export const grcClaims = {
     cta: 'Join the paid pilot',
     ctaSecondary: 'See how it works',
     neverLine:
-      'We do not claim Service Cloud Voice, Open CTI, AppExchange, a certified or native Salesforce app, GDPR or CNDP certification, or data residency in France or Morocco.',
+      'We do not claim Service Cloud Voice, Open CTI, AppExchange, a certified or native Salesforce app, pre-built connectors for other named CRMs (Dynamics, Zendesk, HubSpot, SAP, etc.), on-premise deployment, GDPR or CNDP certification, or data residency in France or Morocco.',
     liveIntro:
       'YVARS already runs voice conversations in the browser and on inbound phone, in French, English and Moroccan Darija. Live transcript per session, a clean hang-up, noise cancellation on phone calls. The app is hosted in the EU (GCP Belgium).',
     liveItems: [
@@ -202,53 +222,68 @@ export const grcClaims = {
       crcNote:
         'In a CRC context, Darija is beta. We are not selling a production-grade Darija CRC agent.',
     },
-    salesforce: {
-      productName: 'Salesforce integration',
+    crm: {
+      productName: 'your CRM (Salesforce or in-house)',
       badge: 'Pilot programme',
       statusPhrase: 'pilot programme',
-      scope:
-        'Pilot scope: write a Salesforce Task and a call summary (write-back), with BYO SIP (your trunk).',
       heroClause:
-        'Salesforce integration is a pilot programme: Task + call summary, BYO SIP — not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
+        'Integration with your CRM (Salesforce or in-house) is a pilot programme. Salesforce, as a named example: Task + call-summary write-back via the REST API. In-house CRM: a generic connector (HMAC-signed webhooks, REST API). Not Service Cloud Voice, not Open CTI, not AppExchange, no pre-built Dynamics / Zendesk / HubSpot / SAP connectors, no on-premise deployment.',
       howStep: {
-        title: 'Salesforce Task + summary',
-        body: 'Pilot programme: write-back of a Task and the call summary to your org, via BYO SIP. Not Service Cloud Voice, not Open CTI, not AppExchange.',
+        title: 'Logging into your CRM',
+        body: 'Pilot programme: YVARS connects to your CRM — Salesforce or an in-house system. Salesforce (example): Task + summary via REST. In-house CRM: HMAC-signed outbound webhooks and/or the client’s REST API; the client can trigger calls via a YVARS REST API. JSON payload, retries.',
       },
       section: {
-        eyebrow: 'Salesforce integration',
-        title: 'A logging pilot — not a Salesforce contact center.',
+        eyebrow: 'CRM integrations',
+        title: 'Your CRM — Salesforce, or the CRC’s own system.',
         subtitle:
-          'Pilot goal: after the call, write a Task and a summary into your Salesforce org. The trunk is yours (BYO SIP). Scope is set with each CRC.',
+          'Banks and Moroccan call centers often run a home-made CRM. The pilot fits: Salesforce as a named example, or a generic connector to your API. Not a Salesforce contact center, not a catalogue of market connectors.',
         disclaimer:
-          'Pilot programme. Salesforce integration = Task + call-summary write-back + BYO SIP. Not Service Cloud Voice, not Open CTI, not an AppExchange listing, not a certified or native app. Screens below are illustrative mockups, not a customer org.',
+          'Pilot programme. Two paths: Salesforce (Task + summary via REST) or in-house CRM (HMAC webhooks / REST API). No pre-built connectors for Dynamics, Zendesk, HubSpot, SAP or other named CRMs. No on-premise deployment. Not Service Cloud Voice, Open CTI, AppExchange, or a certified/native Salesforce app. Cards below are illustrative, not a customer org.',
+      },
+      salesforce: {
+        title: 'Salesforce',
+        body: 'Write-back of a Task and the call summary via the Salesforce REST API. Salesforce is a named example, not the only CRM in scope.',
         items: [
           {
-            title: 'Task',
-            body: 'A Task on the Contact / Lead: timestamp, duration, language, short recap — so the record holds the call.',
+            title: 'Task + summary',
+            body: 'After the call, a Task on the Contact / Lead and a summary write-back. The live transcript already exists per session; Salesforce write-back is the pilot.',
           },
           {
-            title: 'Call summary',
-            body: 'Write-back of the summary (and, if you choose, a link to the transcript). The live transcript already exists per session; Salesforce write-back is the pilot.',
-          },
-          {
-            title: 'BYO SIP',
-            body: 'You bring the SIP trunk. We do not sell Moroccan or French local numbers, or a native Salesforce PBX.',
+            title: 'REST API',
+            body: 'Pilot scope: REST API. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
           },
         ],
       },
-      cardLogTitle: 'Salesforce write-back',
-      cardLogCaption: 'Illustrative mockup — pilot programme, not a customer org.',
-      cardLogItems: [
-        { label: 'Task', value: 'Intended for the record (pilot)' },
-        { label: 'Summary', value: 'Write-back in the pilot' },
-        { label: 'BYO SIP', value: 'Your trunk, not our DIDs' },
-      ],
+      inhouse: {
+        title: 'In-house CRM',
+        body: 'A generic connector for a home-made CRM. YVARS pushes the call result; the client can also trigger calls.',
+        items: [
+          {
+            title: 'Outbound webhooks',
+            body: 'JSON payload: transcript summary, NPS/CSAT score, tags, follow-up flag. HMAC-signed webhooks, with retries.',
+          },
+          {
+            title: 'REST API',
+            body: 'YVARS can call the client’s REST API. The client can trigger calls via a YVARS REST API. No named connector outside Salesforce, no on-premise.',
+          },
+        ],
+      },
       faq: {
+        q: 'Do you only integrate with Salesforce?',
+        a: 'No. The pilot programme targets your CRM: Salesforce (named example) or an in-house CRM. Salesforce: Task + summary via REST. In-house: HMAC-signed webhooks and/or REST API, JSON payload, retries; the client can trigger calls via a YVARS REST API. No pre-built connectors for Dynamics, Zendesk, HubSpot, SAP, etc. No on-premise deployment.',
+      },
+      faqSalesforce: {
         q: 'Is the Salesforce integration native, certified, or on AppExchange?',
-        a: 'No. It is a pilot programme: writing a Task and a call summary, with BYO SIP. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app.',
+        a: 'No. It is a pilot programme: writing a Task and a call summary via the REST API. Not Service Cloud Voice, not Open CTI, not AppExchange, not a certified or native app. Salesforce is an example, alongside in-house CRM.',
       },
       contactHint:
-        'Salesforce org for a Task + summary pilot, and SIP (BYO) — the integration is not live',
+        'Your CRM: Salesforce (Task + summary) or in-house (webhooks / API) — the integration is a pilot programme, not live',
+      cardLogTitle: 'CRM write-back',
+      cardLogCaption: 'Illustrative mockup — pilot programme, not a customer org.',
+      cardLogItems: [
+        { label: 'Salesforce', value: 'Task + summary via REST (example, pilot)' },
+        { label: 'In-house CRM', value: 'HMAC webhooks / REST API (pilot)' },
+      ],
     },
     soon: {
       handoff: {
@@ -303,7 +338,7 @@ export const grcClaims = {
     cta: 'الانضمام إلى البرنامج التجريبي',
     ctaSecondary: 'شاهدوا كيف يعمل',
     neverLine:
-      'لا ندّعي Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيق Salesforce معتمدًا أو أصليًا، ولا شهادة RGPD أو CNDP، ولا إقامة بيانات في فرنسا أو المغرب.',
+      'لا ندّعي Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيق Salesforce معتمدًا أو أصليًا، ولا موصلات جاهزة لـ CRM أخرى مسماة (Dynamics وZendesk وHubSpot وSAP وغيرها)، ولا نشرًا محليًا on-premise، ولا شهادة RGPD أو CNDP، ولا إقامة بيانات في فرنسا أو المغرب.',
     liveIntro:
       'يدير YVARS اليوم محادثات صوتية في المتصفح وعلى الهاتف الوارد، بالفرنسية والإنجليزية والدارجة المغربية. تفريغ مباشر لكل جلسة، إنهاء نظيف للمكالمة، وإلغاء ضوضاء على الهاتف. التطبيق مُستضاف في الاتحاد الأوروبي (GCP بلجيكا).',
     liveItems: [
@@ -337,53 +372,68 @@ export const grcClaims = {
       crcNote:
         'في سياق مراكز العلاقة، الدارجة تجريبية. لا نبيع وكيل دارجة بدرجة إنتاج للمركز.',
     },
-    salesforce: {
-      productName: 'تكامل Salesforce',
+    crm: {
+      productName: 'نظام CRM لديكم (Salesforce أو CRM داخلي)',
       badge: 'برنامج تجريبي',
       statusPhrase: 'برنامج تجريبي',
-      scope:
-        'نطاق التجريب: كتابة Salesforce Task وملخص مكالمة (write-back)، مع BYO SIP (خطكم).',
       heroClause:
-        'تكامل Salesforce برنامج تجريبي: Task + ملخص مكالمة، BYO SIP — ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا.',
+        'التكامل مع نظام CRM لديكم (Salesforce أو CRM داخلي) برنامج تجريبي. Salesforce كمثال مسمّى: كتابة Task وملخص المكالمة عبر REST API. CRM داخلي: موصل عام (webhooks بتوقيع HMAC، REST API). ليس Service Cloud Voice ولا Open CTI ولا AppExchange، ولا موصلات جاهزة لـ Dynamics / Zendesk / HubSpot / SAP، ولا نشرًا محليًا.',
       howStep: {
-        title: 'Salesforce Task + ملخص',
-        body: 'برنامج تجريبي: كتابة Task وملخص المكالمة إلى منظمتكم، عبر BYO SIP. ليس Service Cloud Voice ولا Open CTI ولا AppExchange.',
+        title: 'التسجيل في نظام CRM لديكم',
+        body: 'برنامج تجريبي: يتصل YVARS بنظام CRM لديكم — Salesforce أو نظام داخلي. Salesforce (مثال): Task + ملخص عبر REST. CRM داخلي: webhooks صادرة موقعة HMAC و/أو REST API للعميل؛ يمكن للعميل إطلاق مكالمات عبر REST API لـ YVARS. حمولة JSON وإعادة محاولات.',
       },
       section: {
-        eyebrow: 'تكامل Salesforce',
-        title: 'تجريب لتسجيل الأثر — لا مركز اتصال Salesforce.',
+        eyebrow: 'تكاملات CRM',
+        title: 'نظام CRM لديكم — Salesforce، أو أداة المركز الداخلية.',
         subtitle:
-          'هدف التجريب: بعد المكالمة، كتابة Task وملخص في منظمتكم Salesforce. الخط لكم (BYO SIP). يُضبط النطاق مع كل مركز.',
+          'غالبًا ما تشغّل البنوك ومراكز الاتصال المغربية CRMًا منزليًا. يتكيّف التجريب: Salesforce كمثال مسمّى، أو موصل عام نحو واجهتكم. ليس مركز اتصال Salesforce، ولا كتالوج موصلات السوق.',
         disclaimer:
-          'برنامج تجريبي. تكامل Salesforce = Task + ملخص مكالمة (write-back) + BYO SIP. ليس Service Cloud Voice ولا Open CTI ولا إدراج AppExchange ولا تطبيقًا معتمدًا أو أصليًا. الشاشات أدناه نماذج توضيحية، وليست بيئة عميل.',
+          'برنامج تجريبي. مساران: Salesforce (Task + ملخص عبر REST) أو CRM داخلي (webhooks HMAC / REST API). لا موصلات جاهزة لـ Dynamics أو Zendesk أو HubSpot أو SAP أو CRM أخرى مسماة. لا نشر on-premise. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيق Salesforce معتمدًا أو أصليًا. البطاقات أدناه توضيحية، وليست بيئة عميل.',
+      },
+      salesforce: {
+        title: 'Salesforce',
+        body: 'كتابة Task وملخص المكالمة عبر Salesforce REST API. Salesforce مثال مسمّى، وليس نظام CRM الوحيد المعني.',
         items: [
           {
-            title: 'Task',
-            body: 'مهمة على Contact / Lead: وقت، مدة، لغة، خلاصة قصيرة — حتى يحمل السجل أثر المكالمة.',
+            title: 'Task + ملخص',
+            body: 'بعد المكالمة، Task على Contact / Lead وكتابة الملخص. التفريغ المباشر موجود لكل جلسة؛ الكتابة إلى Salesforce هي التجريب.',
           },
           {
-            title: 'ملخص المكالمة',
-            body: 'كتابة الملخص (وربط للتفريغ إن اخترتم). التفريغ المباشر موجود لكل جلسة؛ الكتابة إلى Salesforce هي التجريب.',
-          },
-          {
-            title: 'BYO SIP',
-            body: 'تأتون بخط SIP. لا نبيع أرقامًا محلية مغربية أو فرنسية، ولا مقسمًا أصليًا في Salesforce.',
+            title: 'REST API',
+            body: 'نطاق التجريب: REST API. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا.',
           },
         ],
       },
-      cardLogTitle: 'كتابة Salesforce',
-      cardLogCaption: 'نموذج توضيحي — برنامج تجريبي، وليس بيئة عميل.',
-      cardLogItems: [
-        { label: 'Task', value: 'مخصص للسجل (تجريبي)' },
-        { label: 'الملخص', value: 'كتابة في التجريب' },
-        { label: 'BYO SIP', value: 'خطكم، لا أرقامنا' },
-      ],
+      inhouse: {
+        title: 'CRM داخلي',
+        body: 'موصل عام لـ CRM منزلي. يدفع YVARS نتيجة المكالمة؛ ويمكن للعميل أيضًا إطلاق مكالمات.',
+        items: [
+          {
+            title: 'Webhooks صادرة',
+            body: 'حمولة JSON: ملخص التفريغ، درجة NPS/CSAT، وسوم، علامة متابعة. Webhooks موقعة HMAC، مع إعادة محاولات.',
+          },
+          {
+            title: 'REST API',
+            body: 'يمكن لـ YVARS استدعاء REST API للعميل. يمكن للعميل إطلاق مكالمات عبر REST API لـ YVARS. لا موصل مسمّى خارج Salesforce، ولا نشر محلي.',
+          },
+        ],
+      },
       faq: {
+        q: 'هل تتكاملون مع Salesforce فقط؟',
+        a: 'لا. البرنامج التجريبي يستهدف نظام CRM لديكم: Salesforce (مثال مسمّى) أو CRM داخلي. Salesforce: Task + ملخص عبر REST. الداخلي: webhooks HMAC و/أو REST API، حمولة JSON، إعادة محاولات؛ يمكن للعميل إطلاق مكالمات عبر REST API لـ YVARS. لا موصلات جاهزة لـ Dynamics أو Zendesk أو HubSpot أو SAP وغيرها. لا نشر on-premise.',
+      },
+      faqSalesforce: {
         q: 'هل تكامل Salesforce أصلي أو معتمد أو على AppExchange؟',
-        a: 'لا. برنامج تجريبي: كتابة Task وملخص مكالمة، مع BYO SIP. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا.',
+        a: 'لا. برنامج تجريبي: كتابة Task وملخص مكالمة عبر REST API. ليس Service Cloud Voice ولا Open CTI ولا AppExchange ولا تطبيقًا معتمدًا أو أصليًا. Salesforce مثال، إلى جانب CRM الداخلي.',
       },
       contactHint:
-        'منظمة Salesforce لتجريب Task + ملخص، وSIP (BYO) — التكامل ليس مباشرًا اليوم',
+        'نظام CRM لديكم: Salesforce (Task + ملخص) أو داخلي (webhooks / API) — التكامل برنامج تجريبي، ليس مباشرًا',
+      cardLogTitle: 'كتابة CRM',
+      cardLogCaption: 'نموذج توضيحي — برنامج تجريبي، وليس بيئة عميل.',
+      cardLogItems: [
+        { label: 'Salesforce', value: 'Task + ملخص عبر REST (مثال، تجريبي)' },
+        { label: 'CRM داخلي', value: 'Webhooks HMAC / REST API (تجريبي)' },
+      ],
     },
     soon: {
       handoff: {

@@ -8,7 +8,7 @@ import GrcHero from './components/grc/GrcHero';
 import GrcLive from './components/grc/GrcLive';
 import GrcProblem from './components/grc/GrcProblem';
 import GrcHowItWorks from './components/grc/GrcHowItWorks';
-import GrcSalesforce from './components/grc/GrcSalesforce';
+import GrcCrm from './components/grc/GrcCrm';
 import GrcDarija from './components/grc/GrcDarija';
 import GrcUseCases from './components/grc/GrcUseCases';
 import GrcSecurity from './components/grc/GrcSecurity';
@@ -33,7 +33,7 @@ export default function GrcApp() {
           <GrcLive />
           <GrcProblem />
           <GrcHowItWorks />
-          <GrcSalesforce />
+          <GrcCrm />
           <GrcDarija />
           <GrcUseCases />
           <GrcSecurity />

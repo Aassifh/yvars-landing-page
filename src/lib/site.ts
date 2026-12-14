@@ -28,7 +28,7 @@ export function grcHref() {
 export const GRC_SECTION_IDS = [
   'probleme',
   'fonctionnement',
-  'salesforce',
+  'crm',
   'darija',
   'cas-crc',
   'securite',

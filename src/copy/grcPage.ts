@@ -6,16 +6,16 @@ const arC = grcClaims.ar;
 
 export const grcPageFr = {
   meta: {
-    title: 'YVARS · Agent vocal CRC — darija, français, Salesforce pilote',
+    title: 'YVARS · Agent vocal CRC — darija, français, votre CRM',
     description:
-      'Agent vocal YVARS pour CRC : conversations dans le navigateur et en appel entrant, en français, anglais et darija marocain (bêta CRC). Transcript live. Programme pilote : enquêtes NPS/CSAT, rappels de RDV, Salesforce Task + synthèse (BYO SIP).',
+      'Agent vocal YVARS pour CRC : conversations dans le navigateur et en appel entrant, en français, anglais et darija marocain (bêta CRC). Transcript live. Programme pilote : enquêtes NPS/CSAT, rappels de RDV, intégration à votre CRM (Salesforce ou CRM interne).',
   },
   skip: 'Aller au contenu CRC',
   cta: frC.cta,
   nav: {
     problem: 'Enjeux',
     how: 'Fonctionnement',
-    salesforce: 'Salesforce',
+    crm: 'CRM',
     darija: 'Darija',
     useCases: 'Cas d’usage',
     security: 'Sécurité',
@@ -31,7 +31,7 @@ export const grcPageFr = {
   hero: {
     eyebrow: 'Agent vocal pour centres de relation client',
     lines: ['Parlez.', 'Dans le navigateur ou au téléphone.', 'Le transcript reste.'],
-    subtitle: `${frC.liveIntro} ${frC.salesforce.heroClause}`,
+    subtitle: `${frC.liveIntro} ${frC.crm.heroClause}`,
     languages: 'Français, anglais, darija marocain — darija en bêta pour les CRC.',
     cta: frC.cta,
     secondary: frC.ctaSecondary,
@@ -88,9 +88,9 @@ export const grcPageFr = {
       },
       {
         kicker: '03',
-        title: frC.salesforce.howStep.title,
-        body: `${frC.salesforce.howStep.body} La transcription live est déjà stockée par session : c’est le record, pas un enregistrement.`,
-        badge: frC.salesforce.badge,
+        title: frC.crm.howStep.title,
+        body: `${frC.crm.howStep.body} La transcription live est déjà stockée par session : c’est le record, pas un enregistrement.`,
+        badge: frC.crm.badge,
         tone: 'pilot' as const,
       },
       {
@@ -102,13 +102,17 @@ export const grcPageFr = {
       },
     ],
   },
-  salesforce: frC.salesforce.section,
-  salesforceBadge: frC.salesforce.badge,
-  salesforceDisclaimer: frC.salesforce.section.disclaimer,
-  salesforceCard: {
-    title: frC.salesforce.cardLogTitle,
-    caption: frC.salesforce.cardLogCaption,
-    items: frC.salesforce.cardLogItems,
+  crm: frC.crm.section,
+  crmBadge: frC.crm.badge,
+  crmDisclaimer: frC.crm.section.disclaimer,
+  crmCards: {
+    salesforce: frC.crm.salesforce,
+    inhouse: frC.crm.inhouse,
+  },
+  crmCard: {
+    title: frC.crm.cardLogTitle,
+    caption: frC.crm.cardLogCaption,
+    items: frC.crm.cardLogItems,
   },
   darija: {
     eyebrow: 'Darija',
@@ -205,13 +209,14 @@ export const grcPageFr = {
     items: [
       {
         q: 'Qu’est-ce qui est live, et qu’est-ce qui est pilote ?',
-        a: 'Live : voix dans le navigateur et en appel entrant ; français, anglais, darija marocain ; transcript par session ; fin d’appel propre ; réduction de bruit ; hébergement UE (GCP Belgique). Programme pilote : enquêtes NPS/CSAT, rappels de RDV, Salesforce Task + synthèse (BYO SIP). Bientôt : transfert humain, campagnes sortantes, callbacks, numéros locaux MA/FR, enregistrement.',
+        a: 'Live : voix dans le navigateur et en appel entrant ; français, anglais, darija marocain ; transcript par session ; fin d’appel propre ; réduction de bruit ; hébergement UE (GCP Belgique). Programme pilote : enquêtes NPS/CSAT, rappels de RDV, intégration à votre CRM (Salesforce ou CRM interne). Bientôt : transfert humain, campagnes sortantes, callbacks, numéros locaux MA/FR, enregistrement.',
       },
       {
         q: 'Quelles langues à l’oral ?',
         a: 'Français, anglais et darija marocain. Les exemples darija sont en alphabet arabe, pas en arabizi. En CRC, le darija est en bêta : ce n’est pas un agent de grade production.',
       },
-      frC.salesforce.faq,
+      frC.crm.faq,
+      frC.crm.faqSalesforce,
       {
         q: 'Pouvez-vous transférer l’appel à un conseiller ?',
         a: frC.soon.handoff.body,
@@ -226,18 +231,18 @@ export const grcPageFr = {
       },
       {
         q: 'Comment rejoindre le programme pilote ?',
-        a: 'C’est un pilote payant, cadré sur vos files (NPS/CSAT ou rappels de RDV), vos langues, et — si Salesforce est votre dossier — un write-back Task + synthèse via BYO SIP. Envoyez le formulaire : nous calons un échange.',
+        a: 'C’est un pilote payant, cadré sur vos files (NPS/CSAT ou rappels de RDV), vos langues, et votre CRM — Salesforce (Task + synthèse via REST) ou un CRM interne (webhooks HMAC / API REST). Envoyez le formulaire : nous calons un échange.',
       },
     ],
   },
   contact: {
     eyebrow: 'Programme pilote CRC',
     title: 'Rejoindre un pilote payant, sur vos files réelles.',
-    subtitle: `NPS/CSAT ou rappels de rendez-vous, en français d’abord, darija en bêta. ${frC.salesforce.heroClause}`,
+    subtitle: `NPS/CSAT ou rappels de rendez-vous, en français d’abord, darija en bêta. ${frC.crm.heroClause}`,
     points: [
       'Votre CRC : banque, télécom, assurance, utility — Maroc et/ou France',
       'Langues des files : français, anglais, darija (bêta CRC)',
-      frC.salesforce.contactHint,
+      frC.crm.contactHint,
     ],
     name: 'Nom',
     email: 'Email',
@@ -250,21 +255,21 @@ export const grcPageFr = {
     privacy: 'Aucun compte à créer. Votre message s’ouvre dans votre client email.',
   },
   footerBlurb:
-    'Agent vocal CRC : voix live (navigateur, appel entrant), transcript. Salesforce, enquêtes et rappels : programme pilote. Darija CRC : bêta.',
+    'Agent vocal CRC : voix live (navigateur, appel entrant), transcript. Votre CRM (Salesforce ou interne), enquêtes et rappels : programme pilote. Darija CRC : bêta.',
 } as const;
 
 export const grcPageEn = {
   meta: {
-    title: 'YVARS · CRC voice agent — Darija, French, Salesforce pilot',
+    title: 'YVARS · CRC voice agent — Darija, French, your CRM',
     description:
-      'YVARS voice agent for CRCs: browser and inbound-phone conversations in French, English and Moroccan Darija (CRC beta). Live transcript. Pilot: NPS/CSAT surveys, appointment reminders, Salesforce Task + summary (BYO SIP).',
+      'YVARS voice agent for CRCs: browser and inbound-phone conversations in French, English and Moroccan Darija (CRC beta). Live transcript. Pilot: NPS/CSAT surveys, appointment reminders, your CRM (Salesforce or in-house).',
   },
   skip: 'Skip to CRC content',
   cta: enC.cta,
   nav: {
     problem: 'Challenges',
     how: 'How it works',
-    salesforce: 'Salesforce',
+    crm: 'CRM',
     darija: 'Darija',
     useCases: 'Use cases',
     security: 'Security',
@@ -280,7 +285,7 @@ export const grcPageEn = {
   hero: {
     eyebrow: 'Voice agent for customer relationship centers',
     lines: ['Speak.', 'In the browser or on the phone.', 'The transcript stays.'],
-    subtitle: `${enC.liveIntro} ${enC.salesforce.heroClause}`,
+    subtitle: `${enC.liveIntro} ${enC.crm.heroClause}`,
     languages: 'French, English, Moroccan Darija — Darija is beta for CRCs.',
     cta: enC.cta,
     secondary: enC.ctaSecondary,
@@ -336,9 +341,9 @@ export const grcPageEn = {
       },
       {
         kicker: '03',
-        title: enC.salesforce.howStep.title,
-        body: `${enC.salesforce.howStep.body} The live transcript is already stored per session: that is the record, not a recording.`,
-        badge: enC.salesforce.badge,
+        title: enC.crm.howStep.title,
+        body: `${enC.crm.howStep.body} The live transcript is already stored per session: that is the record, not a recording.`,
+        badge: enC.crm.badge,
         tone: 'pilot' as const,
       },
       {
@@ -350,13 +355,17 @@ export const grcPageEn = {
       },
     ],
   },
-  salesforce: enC.salesforce.section,
-  salesforceBadge: enC.salesforce.badge,
-  salesforceDisclaimer: enC.salesforce.section.disclaimer,
-  salesforceCard: {
-    title: enC.salesforce.cardLogTitle,
-    caption: enC.salesforce.cardLogCaption,
-    items: enC.salesforce.cardLogItems,
+  crm: enC.crm.section,
+  crmBadge: enC.crm.badge,
+  crmDisclaimer: enC.crm.section.disclaimer,
+  crmCards: {
+    salesforce: enC.crm.salesforce,
+    inhouse: enC.crm.inhouse,
+  },
+  crmCard: {
+    title: enC.crm.cardLogTitle,
+    caption: enC.crm.cardLogCaption,
+    items: enC.crm.cardLogItems,
   },
   darija: {
     eyebrow: 'Darija',
@@ -453,13 +462,14 @@ export const grcPageEn = {
     items: [
       {
         q: 'What is live, and what is a pilot?',
-        a: 'Live: voice in the browser and on inbound phone; French, English, Moroccan Darija; transcript per session; clean hang-up; noise cancellation; EU hosting (GCP Belgium). Pilot: NPS/CSAT surveys, appointment reminders, Salesforce Task + summary (BYO SIP). Coming soon: human transfer, outbound campaigns, callbacks, local MA/FR numbers, recording.',
+        a: 'Live: voice in the browser and on inbound phone; French, English, Moroccan Darija; transcript per session; clean hang-up; noise cancellation; EU hosting (GCP Belgium). Pilot: NPS/CSAT surveys, appointment reminders, your CRM (Salesforce or in-house). Coming soon: human transfer, outbound campaigns, callbacks, local MA/FR numbers, recording.',
       },
       {
         q: 'Which spoken languages?',
         a: 'French, English and Moroccan Darija. Darija examples are in Arabic script, not Arabizi. In a CRC, Darija is beta: not a production-grade agent.',
       },
-      enC.salesforce.faq,
+      enC.crm.faq,
+      enC.crm.faqSalesforce,
       {
         q: 'Can you transfer the call to an advisor?',
         a: enC.soon.handoff.body,
@@ -474,18 +484,18 @@ export const grcPageEn = {
       },
       {
         q: 'How do we join the pilot programme?',
-        a: 'It is a paid pilot, scoped on your queues (NPS/CSAT or appointment reminders), your languages, and — if Salesforce is your system of record — Task + summary write-back via BYO SIP. Send the form and we schedule a conversation.',
+        a: 'It is a paid pilot, scoped on your queues (NPS/CSAT or appointment reminders), your languages, and your CRM — Salesforce (Task + summary via REST) or an in-house CRM (HMAC webhooks / REST API). Send the form and we schedule a conversation.',
       },
     ],
   },
   contact: {
     eyebrow: 'CRC pilot programme',
     title: 'Join a paid pilot, on your real queues.',
-    subtitle: `NPS/CSAT or appointment reminders, French first, Darija in beta. ${enC.salesforce.heroClause}`,
+    subtitle: `NPS/CSAT or appointment reminders, French first, Darija in beta. ${enC.crm.heroClause}`,
     points: [
       'Your CRC: bank, telco, insurer, utility — Morocco and/or France',
       'Queue languages: French, English, Darija (CRC beta)',
-      enC.salesforce.contactHint,
+      enC.crm.contactHint,
     ],
     name: 'Name',
     email: 'Email',
@@ -498,21 +508,21 @@ export const grcPageEn = {
     privacy: 'No account to create. Your message opens in your email client.',
   },
   footerBlurb:
-    'CRC voice agent: live voice (browser, inbound phone), transcript. Salesforce, surveys and reminders: pilot. CRC Darija: beta.',
+    'CRC voice agent: live voice (browser, inbound phone), transcript. Your CRM (Salesforce or in-house), surveys and reminders: pilot. CRC Darija: beta.',
 } as const;
 
 export const grcPageAr = {
   meta: {
-    title: 'YVARS · وكيل صوتي للمراكز — دارجة، فرنسية، Salesforce تجريبي',
+    title: 'YVARS · وكيل صوتي للمراكز — دارجة، فرنسية، نظام CRM لديكم',
     description:
-      'وكيل YVARS الصوتي لمراكز علاقة الزبناء: محادثات في المتصفح وعلى الهاتف الوارد بالفرنسية والإنجليزية والدارجة المغربية (تجريبي للمركز). تفريغ مباشر. برنامج تجريبي: NPS/CSAT، تذكير مواعيد، Salesforce Task + ملخص (BYO SIP).',
+      'وكيل YVARS الصوتي لمراكز علاقة الزبناء: محادثات في المتصفح وعلى الهاتف الوارد بالفرنسية والإنجليزية والدارجة المغربية (تجريبي للمركز). تفريغ مباشر. برنامج تجريبي: NPS/CSAT، تذكير مواعيد، التكامل مع نظام CRM لديكم (Salesforce أو CRM داخلي).',
   },
   skip: 'الانتقال إلى محتوى مراكز العلاقة',
   cta: arC.cta,
   nav: {
     problem: 'التحديات',
     how: 'كيف يعمل',
-    salesforce: 'Salesforce',
+    crm: 'CRM',
     darija: 'الدارجة',
     useCases: 'حالات الاستخدام',
     security: 'الأمان',
@@ -528,7 +538,7 @@ export const grcPageAr = {
   hero: {
     eyebrow: 'وكيل صوتي لمراكز علاقة الزبناء',
     lines: ['تكلّموا.', 'في المتصفح أو على الهاتف.', 'التفريغ يبقى.'],
-    subtitle: `${arC.liveIntro} ${arC.salesforce.heroClause}`,
+    subtitle: `${arC.liveIntro} ${arC.crm.heroClause}`,
     languages: 'الفرنسية والإنجليزية والدارجة المغربية — الدارجة تجريبية للمراكز.',
     cta: arC.cta,
     secondary: arC.ctaSecondary,
@@ -584,9 +594,9 @@ export const grcPageAr = {
       },
       {
         kicker: '03',
-        title: arC.salesforce.howStep.title,
-        body: `${arC.salesforce.howStep.body} التفريغ المباشر يُحفظ لكل جلسة: هذا هو السجل، لا تسجيل صوتي.`,
-        badge: arC.salesforce.badge,
+        title: arC.crm.howStep.title,
+        body: `${arC.crm.howStep.body} التفريغ المباشر يُحفظ لكل جلسة: هذا هو السجل، لا تسجيل صوتي.`,
+        badge: arC.crm.badge,
         tone: 'pilot' as const,
       },
       {
@@ -598,13 +608,17 @@ export const grcPageAr = {
       },
     ],
   },
-  salesforce: arC.salesforce.section,
-  salesforceBadge: arC.salesforce.badge,
-  salesforceDisclaimer: arC.salesforce.section.disclaimer,
-  salesforceCard: {
-    title: arC.salesforce.cardLogTitle,
-    caption: arC.salesforce.cardLogCaption,
-    items: arC.salesforce.cardLogItems,
+  crm: arC.crm.section,
+  crmBadge: arC.crm.badge,
+  crmDisclaimer: arC.crm.section.disclaimer,
+  crmCards: {
+    salesforce: arC.crm.salesforce,
+    inhouse: arC.crm.inhouse,
+  },
+  crmCard: {
+    title: arC.crm.cardLogTitle,
+    caption: arC.crm.cardLogCaption,
+    items: arC.crm.cardLogItems,
   },
   darija: {
     eyebrow: 'الدارجة',
@@ -701,13 +715,14 @@ export const grcPageAr = {
     items: [
       {
         q: 'ما المباشر وما التجريبي؟',
-        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد؛ فرنسية وإنجليزية ودارجة مغربية؛ تفريغ لكل جلسة؛ إنهاء نظيف؛ إلغاء ضوضاء؛ استضافة أوروبية (GCP بلجيكا). تجريبي: NPS/CSAT، تذكير مواعيد، Salesforce Task + ملخص (BYO SIP). قريبًا: تحويل بشري، حملات صادرة، إعادة اتصال، أرقام محلية، تسجيل.',
+        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد؛ فرنسية وإنجليزية ودارجة مغربية؛ تفريغ لكل جلسة؛ إنهاء نظيف؛ إلغاء ضوضاء؛ استضافة أوروبية (GCP بلجيكا). تجريبي: NPS/CSAT، تذكير مواعيد، التكامل مع نظام CRM لديكم (Salesforce أو CRM داخلي). قريبًا: تحويل بشري، حملات صادرة، إعادة اتصال، أرقام محلية، تسجيل.',
       },
       {
         q: 'ما اللغات المحكية؟',
         a: 'الفرنسية والإنجليزية والدارجة المغربية. أمثلة الدارجة بالحرف العربي، لا أرابيزي. في المركز، الدارجة تجريبية: ليست وكيل إنتاج.',
       },
-      arC.salesforce.faq,
+      arC.crm.faq,
+      arC.crm.faqSalesforce,
       {
         q: 'هل يمكن تحويل المكالمة إلى مستشار؟',
         a: arC.soon.handoff.body,
@@ -722,18 +737,18 @@ export const grcPageAr = {
       },
       {
         q: 'كيف ننضم إلى البرنامج التجريبي؟',
-        a: 'تجريب مدفوع، على خطوطكم (NPS/CSAT أو تذكير مواعيد)، ولغاتكم، وإن كان Salesforce نظام السجل — كتابة Task + ملخص عبر BYO SIP. أرسلوا الاستمارة لنضبط حديثًا.',
+        a: 'تجريب مدفوع، على خطوطكم (NPS/CSAT أو تذكير مواعيد)، ولغاتكم، ونظام CRM لديكم — Salesforce (Task + ملخص عبر REST) أو CRM داخلي (webhooks HMAC / REST API). أرسلوا الاستمارة لنضبط حديثًا.',
       },
     ],
   },
   contact: {
     eyebrow: 'برنامج تجريبي للمركز',
     title: 'انضموا إلى تجريب مدفوع، على خطوطكم الفعلية.',
-    subtitle: `NPS/CSAT أو تذكير مواعيد، الفرنسية أولًا، الدارجة تجريبية. ${arC.salesforce.heroClause}`,
+    subtitle: `NPS/CSAT أو تذكير مواعيد، الفرنسية أولًا، الدارجة تجريبية. ${arC.crm.heroClause}`,
     points: [
       'مركزكم: بنك، اتصالات، تأمين، مرفق — المغرب و/أو فرنسا',
       'لغات الخطوط: فرنسية، إنجليزية، دارجة (تجريبي للمركز)',
-      arC.salesforce.contactHint,
+      arC.crm.contactHint,
     ],
     name: 'الاسم',
     email: 'البريد',
@@ -746,5 +761,5 @@ export const grcPageAr = {
     privacy: 'لا حساب للإنشاء. تُفتح رسالتكم في برنامج البريد.',
   },
   footerBlurb:
-    'وكيل صوتي للمراكز: صوت مباشر (متصفح، هاتف وارد)، تفريغ. Salesforce والاستبيانات والتذكير: تجريبي. دارجة المركز: تجريبي.',
+    'وكيل صوتي للمراكز: صوت مباشر (متصفح، هاتف وارد)، تفريغ. نظام CRM لديكم (Salesforce أو داخلي)، الاستبيانات والتذكير: تجريبي. دارجة المركز: تجريبي.',
 } as const;

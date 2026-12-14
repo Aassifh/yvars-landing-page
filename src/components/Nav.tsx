@@ -27,7 +27,7 @@ export default function Nav() {
   const grcLinks = [
     { href: '#probleme', id: 'probleme', label: copy.grc.nav.problem },
     { href: '#fonctionnement', id: 'fonctionnement', label: copy.grc.nav.how },
-    { href: '#salesforce', id: 'salesforce', label: copy.grc.nav.salesforce },
+    { href: '#crm', id: 'crm', label: copy.grc.nav.crm },
     { href: '#darija', id: 'darija', label: copy.grc.nav.darija },
     { href: '#cas-crc', id: 'cas-crc', label: copy.grc.nav.useCases },
     { href: '#faq', id: 'faq', label: copy.grc.nav.faq },
