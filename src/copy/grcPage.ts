@@ -6,9 +6,9 @@ const arC = grcClaims.ar;
 
 export const grcPageFr = {
   meta: {
-    title: 'YVARS · Agent vocal CRC — darija, français, votre CRM',
+    title: 'YVARS · Agent vocal CRC, darija et CRM',
     description:
-      'YVARS comprend et parle la darija marocaine. Agent vocal CRC : NPS/CSAT, suivi après réclamation, écriture dans votre CRM (Salesforce ou interne). Transcript live. Demander une démo.',
+      'YVARS comprend et parle la darija marocaine. Enquêtes NPS/CSAT, relance après réclamation, rappel de RDV. Résultat dans Salesforce ou votre CRM interne. Demander une démo.',
   },
   skip: 'Aller au contenu CRC',
   cta: frC.cta,
@@ -24,17 +24,17 @@ export const grcPageFr = {
   },
   labels: frC.labels,
   liveEyebrow: 'Aujourd’hui',
-  liveTitle: 'Déjà en ligne.',
+  liveTitle: 'Ce qui tourne déjà',
   liveIntro: frC.liveIntro,
   liveItems: frC.liveItems,
   neverLine: frC.neverLine,
   darijaLine: frC.darijaLine,
   hero: {
-    eyebrow: 'Pour les CRC et les équipes qualité',
-    lines: ['Darija comprise.', 'Suivi après réclamation.', 'Retour dans le CRM.'],
+    eyebrow: 'CRC et équipes qualité',
+    lines: ['L’agent prend l’appel en darija.', 'Le résultat s’écrit dans votre CRM.'],
     subtitle:
-      'Agent vocal pour la satisfaction client : enquêtes NPS/CSAT, relance après réclamation, écriture dans votre CRM — Salesforce ou outil interne.',
-    languages: `${frC.darijaLine} — ainsi que le français et l’anglais.`,
+      'Enquêtes NPS/CSAT, relance après réclamation, rappel de rendez-vous. Salesforce ou le CRM interne du centre. Extension YVARS.',
+    languages: `${frC.darijaLine}. Aussi le français et l’anglais.`,
     cta: frC.cta,
     secondary: frC.ctaSecondary,
     card: {
@@ -42,27 +42,26 @@ export const grcPageFr = {
       liveChip: 'Appel en cours',
       title: 'Session CRC · darija',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'Accueil — darija en alphabet arabe, pas d’arabizi.',
+      quoteCaption: 'Accueil, darija en alphabet arabe (pas d’arabizi).',
       transcriptLabel: 'Transcript live · par session',
     },
   },
   problem: {
-    eyebrow: 'Le problème',
-    title: 'L’attente, le bilingue, le dossier qui ne remonte pas.',
-    subtitle:
-      'Directeurs CRC et qualité : banques, télécoms, assureurs, utilities — Maroc et France. Le volume monte ; le darija se mêle au français ; le suivi se perd.',
+    eyebrow: 'Le quotidien du CRC',
+    title: 'Les files s’allongent. Le dossier ne remonte pas.',
+    subtitle: 'Banques, télécoms, assurance, utilities. Maroc et France.',
     items: [
       {
-        title: 'Volumes et pics',
-        body: 'Soldes, factures, enquêtes : trop de contacts courts. Les conseillers y laissent le temps des cas sensibles.',
+        title: 'Volume',
+        body: 'Soldes, factures, enquêtes. Trop d’appels courts. Les conseillers manquent de temps pour les cas difficiles.',
       },
       {
-        title: 'Temps d’attente',
-        body: 'Une file trop longue, c’est un raccrochage — et un client qui revient plus énervé.',
+        title: 'Attente',
+        body: 'Un client qui attend raccroche. Il rappelle plus énervé.',
       },
       {
         title: 'Darija et français',
-        body: 'Le client commence en français, continue en darija. Un script monolingue casse la relation. YVARS comprend les deux.',
+        body: 'Le client commence en français, continue en darija. YVARS comprend les deux.',
       },
     ],
     sectorsLabel: 'Secteurs visés',
@@ -70,27 +69,27 @@ export const grcPageFr = {
   },
   how: {
     eyebrow: 'Comment ça marche',
-    title: 'De l’appel au CRM.',
-    subtitle: 'Live, extensions YVARS, et bientôt — sans les mélanger.',
+    title: 'De l’appel au CRM',
+    subtitle: 'Ce qui est live, ce qui est une extension YVARS, ce qui arrive bientôt.',
     steps: [
       {
         kicker: '01',
         title: 'L’appel arrive',
-        body: 'Voix dans le navigateur, ou appel entrant. Pas de numéros locaux MA / FR aujourd’hui — BYO SIP en attendant.',
+        body: 'Dans le navigateur, ou sur le téléphone. Les numéros locaux Maroc et France : bientôt.',
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '02',
-        title: 'L’agent conduit l’échange',
-        body: `${frC.darijaLine}. Aussi le français et l’anglais. Réduction de bruit. Fin d’appel propre. Pas de transfert humain live.`,
+        title: 'L’agent mène l’appel',
+        body: `${frC.darijaLine}. Aussi le français et l’anglais. Il réduit le bruit. Il raccroche proprement.`,
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '03',
         title: frC.crm.howStep.title,
-        body: `${frC.crm.howStep.body} Le transcript live est déjà le record.`,
+        body: frC.crm.howStep.body,
         badge: frC.crm.badge,
         tone: 'extension' as const,
       },
@@ -119,35 +118,34 @@ export const grcPageFr = {
     eyebrow: 'Darija',
     badge: frC.darija.badge,
     title: `${frC.darijaLine}.`,
-    subtitle: `${frC.darija.crcNote} Exemples en alphabet arabe — pas en latin « 3lik » ou « kifach ».`,
+    subtitle: `${frC.darija.crcNote} Exemples en alphabet arabe, pas en latin (« 3lik », « kifach »).`,
     examples: [
       {
         role: 'Accueil',
         text: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-        caption: 'Ouverture — darija en alphabet arabe',
+        caption: 'Ouverture, darija en alphabet arabe',
       },
       {
         role: 'NPS',
         text: 'من 0 لـ 10، شحال توصي بخدمتنا لصحابك؟',
-        caption: 'Enquête NPS — extension YVARS',
+        caption: 'Enquête NPS. Extension YVARS.',
       },
       {
         role: 'RDV',
         text: 'كنعيّط باش نأكّد الموعد ديالك. واش ما زال يناسبك غدا؟',
-        caption: 'Rappel de rendez-vous — extension YVARS',
+        caption: 'Rappel de rendez-vous. Extension YVARS.',
       },
       {
         role: 'Clôture',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'Fin d’appel propre — pas de transfert humain',
+        caption: 'Fin d’appel. Pas de transfert vers un conseiller pour l’instant.',
       },
     ],
   },
   useCases: {
     eyebrow: 'Cas d’usage CRC',
-    title: 'Qualité, satisfaction, suivi.',
-    subtitle:
-      'NPS/CSAT et rappels de RDV : extensions YVARS. Le reste est bientôt.',
+    title: 'Enquêtes, rappels, relances',
+    subtitle: 'NPS/CSAT et rappels de RDV : extensions YVARS. Le reste : bientôt.',
     items: [
       {
         status: 'extension' as const,
@@ -159,48 +157,44 @@ export const grcPageFr = {
         status: 'extension' as const,
         title: frC.soon.reminders.title,
         description: frC.soon.reminders.body,
-        chips: ['RDV', 'Confirm / reporter', frC.labels.extension],
+        chips: ['RDV', 'Confirmer / reporter', frC.labels.extension],
       },
       {
         status: 'soon' as const,
         title: frC.soon.inbound.title,
         description: frC.soon.inbound.body,
-        chips: ['Inbound', 'FAQ', frC.labels.soon],
+        chips: ['Entrant', 'FAQ', frC.labels.soon],
       },
       {
         status: 'soon' as const,
         title: frC.soon.outbound.title,
         description: frC.soon.outbound.body,
-        chips: ['Outbound', frC.labels.soon],
+        chips: ['Sortant', frC.labels.soon],
       },
       {
         status: 'soon' as const,
         title: frC.soon.callbacks.title,
         description: frC.soon.callbacks.body,
-        chips: ['Callback', frC.labels.soon],
+        chips: ['Rappel', frC.labels.soon],
       },
     ],
   },
   security: {
-    eyebrow: 'Sécurité et conformité',
-    title: 'Hébergement UE. Transcript comme record.',
+    eyebrow: 'Sécurité',
+    title: 'Le transcript est le dossier',
     subtitle: frC.neverLine,
     items: [
       {
-        title: 'Hébergement UE',
-        body: 'Application hébergée dans l’UE (GCP Belgique, europe-west1). Pas une résidence France ou Maroc.',
-      },
-      {
-        title: 'Transcript, pas replay',
+        title: 'Transcript',
         body: frC.soon.recording.body,
       },
       {
         title: 'RGPD',
-        body: 'Cadre RGPD (finalités, minimisation, sous-traitance) avec votre DPO. Nous ne sommes pas « certifiés RGPD ».',
+        body: 'Cadre RGPD (finalités, minimisation) avec votre DPO. Nous ne sommes pas certifiés RGPD.',
       },
       {
         title: 'CNDP · Maroc',
-        body: 'Loi 09-08 et CNDP : le cadre se précise avec vous. Pas de certification CNDP, pas d’autorisation déjà délivrée.',
+        body: 'Loi 09-08 et CNDP : le cadre se pose avec vous. Pas de certification CNDP.',
       },
     ],
   },
@@ -210,11 +204,11 @@ export const grcPageFr = {
     items: [
       {
         q: 'Qu’est-ce qui est live, et qu’est-ce qui est une extension ?',
-        a: 'Live : voix dans le navigateur et en appel entrant ; français, anglais, darija marocain ; transcript ; fin d’appel propre ; réduction de bruit ; hébergement UE. Extensions YVARS : NPS/CSAT, rappels de RDV, écriture CRM (Salesforce ou interne). Bientôt : transfert humain, campagnes sortantes, callbacks, numéros locaux MA/FR, enregistrement.',
+        a: 'Live : voix dans le navigateur et en appel entrant, français, anglais, darija marocaine, transcript, fin d’appel propre, réduction de bruit. Extensions YVARS : NPS/CSAT, rappels de RDV, écriture dans Salesforce ou le CRM interne. Bientôt : transfert vers un conseiller, campagnes sortantes, rappels automatiques, numéros locaux, enregistrement.',
       },
       {
         q: 'Quelles langues à l’oral ?',
-        a: `${frC.darijaLine}, ainsi que le français et l’anglais. Les exemples darija sont en alphabet arabe, pas en arabizi.`,
+        a: `${frC.darijaLine}. Aussi le français et l’anglais. Les exemples darija sont en alphabet arabe.`,
       },
       frC.crm.faq,
       frC.crm.faqSalesforce,
@@ -227,22 +221,22 @@ export const grcPageFr = {
         a: frC.soon.recording.body,
       },
       {
-        q: 'Êtes-vous certifiés RGPD ou CNDP ? Avez-vous une résidence France / Maroc ?',
-        a: 'Non. Hébergement applicatif dans l’UE (GCP Belgique). Pas de certification RGPD ou CNDP, pas de résidence des données en France ou au Maroc.',
+        q: 'Êtes-vous certifiés RGPD ou CNDP ?',
+        a: 'Non. Le cadre se pose avec votre DPO. Pas de certification RGPD ou CNDP.',
       },
       {
         q: 'Comment demander une démo ?',
-        a: 'Envoyez le formulaire : files (NPS/CSAT, suivi, rappels), langues, et CRM — Salesforce (Task + synthèse via REST) ou CRM interne (webhooks HMAC / API REST). Nous calons un échange.',
+        a: 'Le formulaire : vos files (NPS/CSAT, relance, rappels), les langues, et le CRM (Salesforce ou interne). On calera un échange.',
       },
     ],
   },
   contact: {
     eyebrow: 'Démo',
-    title: 'Voyez YVARS sur vos files.',
-    subtitle: `NPS/CSAT, suivi après réclamation, rappels de RDV. ${frC.darijaLine}. ${frC.crm.heroClause}`,
+    title: 'Une démo sur vos files',
+    subtitle: `NPS/CSAT, relance après réclamation, rappels de RDV. ${frC.darijaLine}. ${frC.crm.heroClause}`,
     points: [
-      'Votre CRC : banque, télécom, assurance, utility — Maroc et/ou France',
-      `Langues : français, anglais, darija — ${frC.darijaLine}.`,
+      'Votre CRC : banque, télécom, assurance, utility. Maroc et/ou France.',
+      `Langues : français, anglais, darija. ${frC.darijaLine}.`,
       frC.crm.contactHint,
     ],
     name: 'Nom',
@@ -256,14 +250,14 @@ export const grcPageFr = {
     privacy: 'Aucun compte à créer. Votre message s’ouvre dans votre client email.',
   },
   footerBlurb:
-    'Agent vocal CRC. YVARS comprend et parle la darija marocaine. CRM (Salesforce ou interne), enquêtes et rappels : extensions YVARS.',
+    'Agent vocal CRC. YVARS comprend et parle la darija marocaine. Salesforce ou CRM interne, enquêtes et rappels : extensions YVARS.',
 } as const;
 
 export const grcPageEn = {
   meta: {
-    title: 'YVARS · CRC voice agent — Darija, French, your CRM',
+    title: 'YVARS · CRC voice agent, Darija and CRM',
     description:
-      'YVARS understands and speaks Moroccan Darija. CRC voice agent: NPS/CSAT, post-complaint follow-up, write-back to your CRM (Salesforce or in-house). Live transcript. Request a demo.',
+      'YVARS understands and speaks Moroccan Darija. NPS/CSAT surveys, post-complaint follow-up, appointment reminders. Result in Salesforce or your in-house CRM. Request a demo.',
   },
   skip: 'Skip to CRC content',
   cta: enC.cta,
@@ -279,17 +273,17 @@ export const grcPageEn = {
   },
   labels: enC.labels,
   liveEyebrow: 'Today',
-  liveTitle: 'Already live.',
+  liveTitle: 'What already runs',
   liveIntro: enC.liveIntro,
   liveItems: enC.liveItems,
   neverLine: enC.neverLine,
   darijaLine: enC.darijaLine,
   hero: {
-    eyebrow: 'For CRCs and quality teams',
-    lines: ['Darija understood.', 'Follow-up after a complaint.', 'Back into the CRM.'],
+    eyebrow: 'CRC and quality teams',
+    lines: ['The agent takes the call in Darija.', 'The result lands in your CRM.'],
     subtitle:
-      'A voice agent for customer satisfaction: NPS/CSAT surveys, post-complaint follow-up, write-back to your CRM — Salesforce or in-house.',
-    languages: `${enC.darijaLine} — as well as French and English.`,
+      'NPS/CSAT surveys, follow-up after a complaint, appointment reminders. Salesforce or the centre’s own CRM. YVARS extension.',
+    languages: `${enC.darijaLine}. Also French and English.`,
     cta: enC.cta,
     secondary: enC.ctaSecondary,
     card: {
@@ -297,27 +291,26 @@ export const grcPageEn = {
       liveChip: 'Call in progress',
       title: 'CRC session · Darija',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'Greeting — Darija in Arabic script, not Arabizi.',
+      quoteCaption: 'Greeting, Darija in Arabic script (not Arabizi).',
       transcriptLabel: 'Live transcript · per session',
     },
   },
   problem: {
-    eyebrow: 'The problem',
-    title: 'Hold time, bilingual callers, cases that never land in the CRM.',
-    subtitle:
-      'CRC and quality leads: banks, telcos, insurers, utilities — Morocco and France. Volume rises; Darija mixes with French; follow-up drops.',
+    eyebrow: 'CRC day to day',
+    title: 'Queues grow. The case never lands in the CRM.',
+    subtitle: 'Banks, telcos, insurance, utilities. Morocco and France.',
     items: [
       {
-        title: 'Volume and peaks',
-        body: 'Balances, bills, surveys: too many short contacts. Advisors spend time there that sensitive cases need.',
+        title: 'Volume',
+        body: 'Balances, bills, surveys. Too many short calls. Advisors lack time for the hard cases.',
       },
       {
         title: 'Wait times',
-        body: 'A long queue is a hang-up — and a customer who returns angrier.',
+        body: 'A customer who waits hangs up. They call back angrier.',
       },
       {
         title: 'Darija and French',
-        body: 'Callers start in French, continue in Darija. A monolingual script breaks the call. YVARS understands both.',
+        body: 'Callers start in French, continue in Darija. YVARS understands both.',
       },
     ],
     sectorsLabel: 'Sectors in scope',
@@ -325,27 +318,27 @@ export const grcPageEn = {
   },
   how: {
     eyebrow: 'How it works',
-    title: 'From the call to the CRM.',
-    subtitle: 'Live, YVARS extensions, and coming soon — kept apart.',
+    title: 'From the call to the CRM',
+    subtitle: 'What is live, what is a YVARS extension, what is coming soon.',
     steps: [
       {
         kicker: '01',
         title: 'The call arrives',
-        body: 'Voice in the browser, or an inbound call. No local MA / FR numbers today — BYO SIP in the meantime.',
+        body: 'In the browser, or on the phone. Local Morocco and France numbers: coming soon.',
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '02',
-        title: 'The agent runs the exchange',
-        body: `${enC.darijaLine}. Also French and English. Noise cancellation. Clean hang-up. No live human transfer.`,
+        title: 'The agent runs the call',
+        body: `${enC.darijaLine}. Also French and English. It cuts the noise. It hangs up cleanly.`,
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '03',
         title: enC.crm.howStep.title,
-        body: `${enC.crm.howStep.body} The live transcript is already the record.`,
+        body: enC.crm.howStep.body,
         badge: enC.crm.badge,
         tone: 'extension' as const,
       },
@@ -374,34 +367,34 @@ export const grcPageEn = {
     eyebrow: 'Darija',
     badge: enC.darija.badge,
     title: `${enC.darijaLine}.`,
-    subtitle: `${enC.darija.crcNote} Examples in Arabic script — not Latin “3lik” or “kifach”.`,
+    subtitle: `${enC.darija.crcNote} Examples in Arabic script, not Latin (“3lik”, “kifach”).`,
     examples: [
       {
         role: 'Greeting',
         text: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-        caption: 'Opening — Darija in Arabic script',
+        caption: 'Opening, Darija in Arabic script',
       },
       {
         role: 'NPS',
         text: 'من 0 لـ 10، شحال توصي بخدمتنا لصحابك؟',
-        caption: 'NPS survey — YVARS extension',
+        caption: 'NPS survey. YVARS extension.',
       },
       {
         role: 'Appointment',
         text: 'كنعيّط باش نأكّد الموعد ديالك. واش ما زال يناسبك غدا؟',
-        caption: 'Appointment reminder — YVARS extension',
+        caption: 'Appointment reminder. YVARS extension.',
       },
       {
         role: 'Close',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'Clean hang-up — no human transfer',
+        caption: 'End of call. No transfer to an advisor for now.',
       },
     ],
   },
   useCases: {
     eyebrow: 'CRC use cases',
-    title: 'Quality, satisfaction, follow-up.',
-    subtitle: 'NPS/CSAT and appointment reminders: YVARS extensions. The rest is coming soon.',
+    title: 'Surveys, reminders, follow-ups',
+    subtitle: 'NPS/CSAT and appointment reminders: YVARS extensions. Everything else: coming soon.',
     items: [
       {
         status: 'extension' as const,
@@ -436,25 +429,21 @@ export const grcPageEn = {
     ],
   },
   security: {
-    eyebrow: 'Security and compliance',
-    title: 'EU hosting. Transcript as the record.',
+    eyebrow: 'Security',
+    title: 'The transcript is the record',
     subtitle: enC.neverLine,
     items: [
       {
-        title: 'EU hosting',
-        body: 'App hosted in the EU (GCP Belgium, europe-west1). Not France or Morocco residency.',
-      },
-      {
-        title: 'Transcript, not replay',
+        title: 'Transcript',
         body: enC.soon.recording.body,
       },
       {
         title: 'GDPR',
-        body: 'GDPR frame (purposes, minimisation, processors) with your DPO. We are not “GDPR certified”.',
+        body: 'GDPR frame (purposes, minimisation) with your DPO. We are not GDPR certified.',
       },
       {
         title: 'CNDP · Morocco',
-        body: 'Law 09-08 and CNDP: the frame is set with you. No CNDP certification, no authorisation already granted.',
+        body: 'Law 09-08 and CNDP: the frame is set with you. No CNDP certification.',
       },
     ],
   },
@@ -464,11 +453,11 @@ export const grcPageEn = {
     items: [
       {
         q: 'What is live, and what is an extension?',
-        a: 'Live: voice in the browser and on inbound phone; French, English, Moroccan Darija; transcript; clean hang-up; noise cancellation; EU hosting. YVARS extensions: NPS/CSAT, appointment reminders, CRM write-back (Salesforce or in-house). Coming soon: human transfer, outbound campaigns, callbacks, local MA/FR numbers, recording.',
+        a: 'Live: voice in the browser and on inbound phone, French, English, Moroccan Darija, transcript, clean hang-up, noise cancellation. YVARS extensions: NPS/CSAT, appointment reminders, writing into Salesforce or the in-house CRM. Coming soon: transfer to an advisor, outbound campaigns, automatic callbacks, local numbers, recording.',
       },
       {
         q: 'Which spoken languages?',
-        a: `${enC.darijaLine}, as well as French and English. Darija examples are in Arabic script, not Arabizi.`,
+        a: `${enC.darijaLine}. Also French and English. Darija examples are in Arabic script.`,
       },
       enC.crm.faq,
       enC.crm.faqSalesforce,
@@ -481,22 +470,22 @@ export const grcPageEn = {
         a: enC.soon.recording.body,
       },
       {
-        q: 'Are you GDPR or CNDP certified? Do you have France / Morocco residency?',
-        a: 'No. App hosting in the EU (GCP Belgium). No GDPR or CNDP certification, no data residency in France or Morocco.',
+        q: 'Are you GDPR or CNDP certified?',
+        a: 'No. The frame is set with your DPO. No GDPR or CNDP certification.',
       },
       {
         q: 'How do we request a demo?',
-        a: 'Send the form: queues (NPS/CSAT, follow-up, reminders), languages, and CRM — Salesforce (Task + summary via REST) or in-house (HMAC webhooks / REST API). We schedule a conversation.',
+        a: 'The form: your queues (NPS/CSAT, follow-up, reminders), languages, and CRM (Salesforce or in-house). We set up a call.',
       },
     ],
   },
   contact: {
     eyebrow: 'Demo',
-    title: 'See YVARS on your queues.',
-    subtitle: `NPS/CSAT, post-complaint follow-up, appointment reminders. ${enC.darijaLine}. ${enC.crm.heroClause}`,
+    title: 'A demo on your queues',
+    subtitle: `NPS/CSAT, follow-up after a complaint, appointment reminders. ${enC.darijaLine}. ${enC.crm.heroClause}`,
     points: [
-      'Your CRC: bank, telco, insurer, utility — Morocco and/or France',
-      `Languages: French, English, Darija — ${enC.darijaLine}.`,
+      'Your CRC: bank, telco, insurer, utility. Morocco and/or France.',
+      `Languages: French, English, Darija. ${enC.darijaLine}.`,
       enC.crm.contactHint,
     ],
     name: 'Name',
@@ -510,14 +499,14 @@ export const grcPageEn = {
     privacy: 'No account to create. Your message opens in your email client.',
   },
   footerBlurb:
-    'CRC voice agent. YVARS understands and speaks Moroccan Darija. CRM (Salesforce or in-house), surveys and reminders: YVARS extensions.',
+    'CRC voice agent. YVARS understands and speaks Moroccan Darija. Salesforce or in-house CRM, surveys and reminders: YVARS extensions.',
 } as const;
 
 export const grcPageAr = {
   meta: {
-    title: 'YVARS · وكيل صوتي للمراكز — دارجة، فرنسية، نظام CRM لديكم',
+    title: 'YVARS · وكيل صوتي للمراكز، دارجة وCRM',
     description:
-      'YVARS يفهم ويتحدث الدارجة المغربية. وكيل صوتي للمراكز: NPS/CSAT، متابعة بعد شكوى، كتابة في نظام CRM لديكم (Salesforce أو داخلي). تفريغ مباشر. اطلبوا عرضاً توضيحياً.',
+      'YVARS يفهم ويتحدث الدارجة المغربية. استبيانات NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد. النتيجة في Salesforce أو نظام CRM الداخلي. اطلبوا عرضاً توضيحياً.',
   },
   skip: 'الانتقال إلى محتوى مراكز العلاقة',
   cta: arC.cta,
@@ -533,17 +522,17 @@ export const grcPageAr = {
   },
   labels: arC.labels,
   liveEyebrow: 'اليوم',
-  liveTitle: 'متاح الآن.',
+  liveTitle: 'ما يعمل الآن',
   liveIntro: arC.liveIntro,
   liveItems: arC.liveItems,
   neverLine: arC.neverLine,
   darijaLine: arC.darijaLine,
   hero: {
-    eyebrow: 'لمراكز العلاقة وفرق الجودة',
-    lines: ['الدارجة مفهومة.', 'متابعة بعد الشكوى.', 'عودة إلى نظام CRM.'],
+    eyebrow: 'مراكز العلاقة وفرق الجودة',
+    lines: ['الوكيل يأخذ المكالمة بالدارجة.', 'والنتيجة تُكتب في نظام CRM لديكم.'],
     subtitle:
-      'وكيل صوتي لرضا العملاء: استبيانات NPS/CSAT، متابعة بعد شكوى، كتابة في نظام CRM لديكم — Salesforce أو أداة داخلية.',
-    languages: `${arC.darijaLine} — وكذلك الفرنسية والإنجليزية.`,
+      'استبيانات NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد. Salesforce أو نظام CRM الداخلي للمركز. إضافة YVARS.',
+    languages: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية.`,
     cta: arC.cta,
     secondary: arC.ctaSecondary,
     card: {
@@ -551,27 +540,26 @@ export const grcPageAr = {
       liveChip: 'مكالمة جارية',
       title: 'جلسة المركز · دارجة',
       quote: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-      quoteCaption: 'ترحيب — دارجة بالحرف العربي، لا أرابيزي.',
+      quoteCaption: 'ترحيب، دارجة بالحرف العربي (لا أرابيزي).',
       transcriptLabel: 'تفريغ مباشر · لكل جلسة',
     },
   },
   problem: {
-    eyebrow: 'المشكلة',
-    title: 'الانتظار، ثنائية اللغة، والملف الذي لا يصل إلى نظام CRM.',
-    subtitle:
-      'مدراء المراكز والجودة: بنوك، اتصالات، تأمين، مرافق — في المغرب وفرنسا. يرتفع الحجم؛ تختلط الدارجة بالفرنسية؛ تضيع المتابعة.',
+    eyebrow: 'يوم المركز',
+    title: 'الطوابير تطول. والملف لا يصل إلى نظام CRM.',
+    subtitle: 'بنوك، اتصالات، تأمين، مرافق. المغرب وفرنسا.',
     items: [
       {
-        title: 'الحجم والذروات',
-        body: 'أرصدة، فواتير، استبيانات: اتصالات قصيرة كثيرة. يصرف المستشارون فيها وقت الحالات الحساسة.',
+        title: 'الحجم',
+        body: 'أرصدة، فواتير، استبيانات. مكالمات قصيرة كثيرة. لا يبقى للمستشارين وقت الحالات الصعبة.',
       },
       {
-        title: 'زمن الانتظار',
-        body: 'طابور يطول يعني قطع الخط — وزبوناً يعود أكثر انفعالاً.',
+        title: 'الانتظار',
+        body: 'زبون ينتظر يقطع الخط. ثم يعود أكثر انفعالاً.',
       },
       {
         title: 'دارجة وفرنسية',
-        body: 'يبدأ الزبون بالفرنسية ويكمل بالدارجة. سكربت أحادي اللغة يكسر العلاقة. YVARS يفهم الاثنتين.',
+        body: 'يبدأ الزبون بالفرنسية ويكمل بالدارجة. YVARS يفهم الاثنتين.',
       },
     ],
     sectorsLabel: 'القطاعات المعنية',
@@ -579,27 +567,27 @@ export const grcPageAr = {
   },
   how: {
     eyebrow: 'كيف يعمل',
-    title: 'من المكالمة إلى نظام CRM.',
-    subtitle: 'مباشر، إضافات YVARS، وقريبًا — دون خلط.',
+    title: 'من المكالمة إلى نظام CRM',
+    subtitle: 'ما هو مباشر، وما هو إضافة YVARS، وما يأتي قريبًا.',
     steps: [
       {
         kicker: '01',
         title: 'تصل المكالمة',
-        body: 'صوت في المتصفح، أو مكالمة واردة. لا أرقام محلية للمغرب / فرنسا اليوم — BYO SIP في الأثناء.',
+        body: 'في المتصفح، أو على الهاتف. الأرقام المحلية للمغرب وفرنسا: قريبًا.',
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '02',
-        title: 'الوكيل يدير التبادل',
-        body: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية. إلغاء ضوضاء. إنهاء نظيف. لا تحويل بشري مباشر.`,
+        title: 'الوكيل يدير المكالمة',
+        body: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية. يقلل الضوضاء. وينهي المكالمة بشكل نظيف.`,
         badge: '',
         tone: 'extension' as const,
       },
       {
         kicker: '03',
         title: arC.crm.howStep.title,
-        body: `${arC.crm.howStep.body} التفريغ المباشر هو السجل.`,
+        body: arC.crm.howStep.body,
         badge: arC.crm.badge,
         tone: 'extension' as const,
       },
@@ -628,34 +616,34 @@ export const grcPageAr = {
     eyebrow: 'الدارجة',
     badge: arC.darija.badge,
     title: `${arC.darijaLine}.`,
-    subtitle: `${arC.darija.crcNote} الأمثلة بالحرف العربي — لا باللاتيني «3lik» أو «kifach».`,
+    subtitle: `${arC.darija.crcNote} الأمثلة بالحرف العربي، لا باللاتيني («3lik» أو «kifach»).`,
     examples: [
       {
         role: 'ترحيب',
         text: 'السلام عليكم، أنا الوكيل الصوتي ديال المركز. كيفاش نقدر نعاونك؟',
-        caption: 'افتتاح — دارجة بالحرف العربي',
+        caption: 'افتتاح، دارجة بالحرف العربي',
       },
       {
         role: 'NPS',
         text: 'من 0 لـ 10، شحال توصي بخدمتنا لصحابك؟',
-        caption: 'استبيان NPS — إضافة YVARS',
+        caption: 'استبيان NPS. إضافة YVARS.',
       },
       {
         role: 'موعد',
         text: 'كنعيّط باش نأكّد الموعد ديالك. واش ما زال يناسبك غدا؟',
-        caption: 'تذكير موعد — إضافة YVARS',
+        caption: 'تذكير موعد. إضافة YVARS.',
       },
       {
         role: 'إغلاق',
         text: 'شكراً ليك. هاد الاستطلاع تسجّل. بسلامة.',
-        caption: 'إنهاء نظيف — لا تحويل بشري',
+        caption: 'نهاية المكالمة. لا تحويل إلى مستشار حالياً.',
       },
     ],
   },
   useCases: {
     eyebrow: 'حالات استخدام المركز',
-    title: 'الجودة، الرضا، المتابعة.',
-    subtitle: 'NPS/CSAT وتذكير المواعيد: إضافات YVARS. الباقي قريبًا.',
+    title: 'استبيانات، تذكير، متابعة',
+    subtitle: 'NPS/CSAT وتذكير المواعيد: إضافات YVARS. الباقي: قريبًا.',
     items: [
       {
         status: 'extension' as const,
@@ -690,25 +678,21 @@ export const grcPageAr = {
     ],
   },
   security: {
-    eyebrow: 'الأمان والامتثال',
-    title: 'استضافة أوروبية. التفريغ هو السجل.',
+    eyebrow: 'الأمان',
+    title: 'التفريغ هو الملف',
     subtitle: arC.neverLine,
     items: [
       {
-        title: 'استضافة أوروبية',
-        body: 'التطبيق مستضاف في الاتحاد الأوروبي (GCP بلجيكا، europe-west1). ليست إقامة فرنسا أو المغرب.',
-      },
-      {
-        title: 'تفريغ لا إعادة تشغيل',
+        title: 'التفريغ',
         body: arC.soon.recording.body,
       },
       {
         title: 'RGPD',
-        body: 'إطار RGPD (الغايات، التقليل، المعالِجون) مع مسؤول الحماية لديكم. لسنا «معتمدين RGPD».',
+        body: 'إطار RGPD (الغايات، التقليل) مع مسؤول الحماية لديكم. لسنا معتمدين RGPD.',
       },
       {
         title: 'CNDP · المغرب',
-        body: 'القانون 09-08 وCNDP: يُضبط الإطار معكم. لا شهادة CNDP ولا ترخيص سبق منحه.',
+        body: 'القانون 09-08 وCNDP: يُضبط الإطار معكم. لا شهادة CNDP.',
       },
     ],
   },
@@ -718,11 +702,11 @@ export const grcPageAr = {
     items: [
       {
         q: 'ما المباشر وما الإضافة؟',
-        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد؛ فرنسية وإنجليزية ودارجة مغربية؛ تفريغ؛ إنهاء نظيف؛ إلغاء ضوضاء؛ استضافة أوروبية. إضافات YVARS: NPS/CSAT، تذكير مواعيد، كتابة CRM (Salesforce أو داخلي). قريبًا: تحويل بشري، حملات صادرة، إعادة اتصال، أرقام محلية، تسجيل.',
+        a: 'مباشر: صوت في المتصفح وعلى الهاتف الوارد، فرنسية وإنجليزية ودارجة مغربية، تفريغ، إنهاء نظيف، إلغاء ضوضاء. إضافات YVARS: NPS/CSAT، تذكير مواعيد، كتابة في Salesforce أو نظام CRM الداخلي. قريبًا: تحويل إلى مستشار، حملات صادرة، إعادة اتصال تلقائية، أرقام محلية، تسجيل.',
       },
       {
         q: 'ما اللغات المحكية؟',
-        a: `${arC.darijaLine}، وكذلك الفرنسية والإنجليزية. أمثلة الدارجة بالحرف العربي، لا أرابيزي.`,
+        a: `${arC.darijaLine}. وكذلك الفرنسية والإنجليزية. أمثلة الدارجة بالحرف العربي.`,
       },
       arC.crm.faq,
       arC.crm.faqSalesforce,
@@ -735,22 +719,22 @@ export const grcPageAr = {
         a: arC.soon.recording.body,
       },
       {
-        q: 'هل أنتم معتمدون RGPD أو CNDP؟ هل لديكم إقامة فرنسا / المغرب؟',
-        a: 'لا. استضافة التطبيق في الاتحاد الأوروبي (GCP بلجيكا). لا شهادة RGPD أو CNDP، ولا إقامة بيانات في فرنسا أو المغرب.',
+        q: 'هل أنتم معتمدون RGPD أو CNDP؟',
+        a: 'لا. يُضبط الإطار مع مسؤول الحماية لديكم. لا شهادة RGPD أو CNDP.',
       },
       {
         q: 'كيف نطلب عرضاً توضيحياً؟',
-        a: 'أرسلوا الاستمارة: الخطوط (NPS/CSAT، متابعة، تذكير)، اللغات، ونظام CRM — Salesforce (Task + ملخص عبر REST) أو CRM داخلي (webhooks HMAC / REST API). نضبط حديثاً.',
+        a: 'الاستمارة: خطوطكم (NPS/CSAT، متابعة، تذكير)، اللغات، ونظام CRM (Salesforce أو داخلي). نضبط موعداً.',
       },
     ],
   },
   contact: {
     eyebrow: 'عرض توضيحي',
-    title: 'شاهدوا YVARS على خطوطكم.',
+    title: 'عرض على خطوطكم',
     subtitle: `NPS/CSAT، متابعة بعد شكوى، تذكير مواعيد. ${arC.darijaLine}. ${arC.crm.heroClause}`,
     points: [
-      'مركزكم: بنك، اتصالات، تأمين، مرفق — المغرب و/أو فرنسا',
-      `اللغات: فرنسية، إنجليزية، دارجة — ${arC.darijaLine}.`,
+      'مركزكم: بنك، اتصالات، تأمين، مرفق. المغرب و/أو فرنسا.',
+      `اللغات: فرنسية، إنجليزية، دارجة. ${arC.darijaLine}.`,
       arC.crm.contactHint,
     ],
     name: 'الاسم',
@@ -764,5 +748,5 @@ export const grcPageAr = {
     privacy: 'لا حساب للإنشاء. تُفتح رسالتكم في برنامج البريد.',
   },
   footerBlurb:
-    'وكيل صوتي للمراكز. YVARS يفهم ويتحدث الدارجة المغربية. نظام CRM (Salesforce أو داخلي)، الاستبيانات والتذكير: إضافات YVARS.',
+    'وكيل صوتي للمراكز. YVARS يفهم ويتحدث الدارجة المغربية. Salesforce أو CRM داخلي، الاستبيانات والتذكير: إضافات YVARS.',
 } as const;
