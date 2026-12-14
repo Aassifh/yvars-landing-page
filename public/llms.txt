@@ -27,7 +27,7 @@ French, English, Arabic (interview language = participant language)
 
 - [Home](https://yvars.io/): product, use cases, FAQ, contact / demo
 - [Panel](https://yvars.io/panel.html): apply to paid respondent pool
-- [CRC / GRC](https://yvars.io/grc.html): voice agent for contact centers. YVARS understands and speaks Moroccan Darija (plus French and English). CRM write-back (Salesforce REST Task + summary, or in-house HMAC webhooks / REST API), NPS/CSAT and appointment reminders are **YVARS extensions**. Not AppExchange / Service Cloud Voice; no pre-built connectors for other named CRMs; no on-premise.
+- [CRC / GRC](https://yvars.io/grc.html): voice agent for contact centers. YVARS understands and speaks Moroccan Darija (plus French and English). Writing the call result into Salesforce or an in-house CRM, NPS/CSAT and appointment reminders are **YVARS extensions**. Out of scope: certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP.
 - [Full brief for LLMs](https://yvars.io/llms-full.txt)
 
 ## Contact

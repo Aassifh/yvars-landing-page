@@ -1,4 +1,4 @@
-import { ListChecks, Webhook } from 'lucide-react';
+import { ListChecks, FolderSync } from 'lucide-react';
 import { useLocale } from '../../lib/LocaleContext';
 import SectionHeading from '../SectionHeading';
 import StatusBadge from './StatusBadge';
@@ -40,7 +40,7 @@ export default function GrcCrm() {
             latin
           />
           <CrmCard
-            icon={Webhook}
+            icon={FolderSync}
             title={cards.inhouse.title}
             body={cards.inhouse.body}
             items={cards.inhouse.items}

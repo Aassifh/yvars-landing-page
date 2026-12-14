@@ -36,7 +36,7 @@ Interviews can run in French, English, or Arabic. Same depth of probing and same
 
 - https://yvars.io/ — marketing home
 - https://yvars.io/panel.html — respondent applications
-- https://yvars.io/grc.html — CRC / GRC voice-agent landing (separate from qualitative research). Live: browser + inbound phone; YVARS understands and speaks Moroccan Darija (plus French and English); live transcript; clean hang-up; phone noise cancellation; EU hosting (GCP Belgium). YVARS extensions: CRM write-back (Salesforce REST Task + summary, or in-house HMAC-signed webhooks / REST API), NPS/CSAT, appointment reminders. Coming soon: outbound, callbacks, human transfer, local MA/FR numbers, recording. Never claim Service Cloud Voice, Open CTI, AppExchange, Salesforce certified/native, pre-built connectors for named non-Salesforce CRMs, on-premise deployment, GDPR/CNDP certified, or France/Morocco data residency. The AR locale of the page is Modern Standard Arabic; Darija is a spoken capability, not the page language.
+- https://yvars.io/grc.html — CRC / GRC voice-agent landing (separate from qualitative research). Live: browser + inbound phone; YVARS understands and speaks Moroccan Darija (plus French and English); live transcript; clean hang-up; phone noise cancellation. YVARS extensions: result written into Salesforce or an in-house CRM, NPS/CSAT, appointment reminders. Coming soon: outbound, callbacks, human transfer, local MA/FR numbers, recording. Out of scope: certified Salesforce app, Dynamics, Zendesk, HubSpot, SAP. The AR locale of the page is Modern Standard Arabic; Darija is a spoken capability, not the page language.
 - https://yvars.io/llms.txt — short machine summary
 - https://yvars.io/sitemap.xml — crawl map
 - https://yvars.io/robots.txt — crawl policy

@@ -1,8 +1,8 @@
-import { Server, FileText, Scale, Landmark } from 'lucide-react';
+import { FileText, Scale, Landmark } from 'lucide-react';
 import { useLocale } from '../../lib/LocaleContext';
 import SectionHeading from '../SectionHeading';
 
-const icons = [Server, FileText, Scale, Landmark];
+const icons = [FileText, Scale, Landmark];
 
 export default function GrcSecurity() {
   const { copy } = useLocale();
@@ -19,7 +19,7 @@ export default function GrcSecurity() {
 
         <ol className="mt-12 grid gap-4 sm:grid-cols-2">
           {security.items.map((item, index) => {
-            const Icon = icons[index] ?? Server;
+            const Icon = icons[index] ?? FileText;
             return (
               <li key={item.title} className="surface p-6">
                 <div className="icon-well">

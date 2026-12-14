@@ -1,8 +1,8 @@
-import { Headphones, Languages, FileText, PhoneOff, AudioLines, Server } from 'lucide-react';
+import { Headphones, Languages, FileText, PhoneOff, AudioLines } from 'lucide-react';
 import { useLocale } from '../../lib/LocaleContext';
 import SectionHeading from '../SectionHeading';
 
-const icons = [Languages, Headphones, FileText, PhoneOff, AudioLines, Server];
+const icons = [Languages, Headphones, FileText, PhoneOff, AudioLines];
 
 export default function GrcLive() {
   const { copy } = useLocale();
