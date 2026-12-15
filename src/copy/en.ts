@@ -22,6 +22,7 @@ export const en: Copy = {
     why: 'Why YVARS',
     faq: 'FAQ',
     about: 'About',
+    grc: 'GRC offer',
     cta: 'Request a demo',
     participate: 'Take part',
     openMenu: 'Open menu',
@@ -35,6 +36,7 @@ export const en: Copy = {
     languages: 'Studies run in French, English and Arabic.',
     cta: 'Request a demo',
     secondary: 'See the product',
+    grc: 'GRC offer',
     card: {
       eyebrow: 'Generated study',
       voiceChip: 'Voice interview',

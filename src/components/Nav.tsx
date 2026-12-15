@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { useActiveSection } from '../lib/useActiveSection';
 import { useLocale } from '../lib/LocaleContext';
-import { homeHref, isGrcPage, panelHref, sectionHref } from '../lib/site';
+import { grcHref, homeHref, isGrcPage, panelHref, sectionHref } from '../lib/site';
 import BidiText from './BidiText';
 import LangSwitcher from './LangSwitcher';
 import Logo from './Logo';
@@ -23,6 +23,7 @@ export default function Nav() {
     { href: sectionHref('#pourquoi'), id: 'pourquoi', label: copy.nav.why },
     { href: sectionHref('#faq'), id: 'faq', label: copy.nav.faq },
     { href: sectionHref('#a-propos'), id: 'a-propos', label: copy.nav.about },
+    { href: grcHref(), id: 'grc', label: copy.nav.grc },
   ] as const;
 
   const grcLinks = [

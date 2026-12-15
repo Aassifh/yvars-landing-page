@@ -21,6 +21,7 @@ export const fr = {
     why: 'Pourquoi YVARS',
     faq: 'FAQ',
     about: 'À propos',
+    grc: 'Offre GRC',
     cta: 'Demander une démo',
     participate: 'Participer',
     openMenu: 'Ouvrir le menu',
@@ -34,6 +35,7 @@ export const fr = {
     languages: 'Études menées en français, anglais et arabe.',
     cta: 'Demander une démo',
     secondary: 'Voir le produit',
+    grc: 'Offre GRC',
     card: {
       eyebrow: 'Étude générée',
       voiceChip: 'Entretien vocal',

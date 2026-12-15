@@ -1,5 +1,7 @@
 import { ArrowDown } from 'lucide-react';
 import { useLocale } from '../lib/LocaleContext';
+import { grcHref } from '../lib/site';
+import BidiText from './BidiText';
 import HeroStudyCard from './HeroStudyCard';
 
 export default function Hero() {
@@ -37,11 +39,14 @@ export default function Hero() {
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a href="#contact" className="btn-primary">
-              {copy.hero.cta}
+              <BidiText>{copy.hero.cta}</BidiText>
             </a>
             <a href="#produit" className="btn-ghost gap-2">
               {copy.hero.secondary}
               <ArrowDown className="size-4" aria-hidden />
+            </a>
+            <a href={grcHref()} className="btn-ghost">
+              <BidiText>{copy.hero.grc}</BidiText>
             </a>
           </div>
         </div>

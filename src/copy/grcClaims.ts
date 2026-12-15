@@ -14,7 +14,7 @@
  *   - Appointment reminders
  *   - Follow-up after a complaint
  *
- * BIENTÔT / COMING SOON:
+ * OTHER (without a live or extension badge):
  *   - Outbound campaigns, callbacks
  *   - Moroccan or French local numbers
  *   - Transfer to a human agent
@@ -29,7 +29,7 @@
 export const grcClaims = {
   fr: {
     labels: {
-      soon: 'Bientôt',
+      soon: '',
       extension: 'Extension YVARS',
       extensions: 'Extensions YVARS',
       illustration: 'Illustration',
@@ -125,19 +125,19 @@ export const grcClaims = {
     },
     soon: {
       handoff: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Transfert vers un conseiller',
-        body: 'Bientôt. Aujourd’hui l’agent clôt l’appel. Le dossier se traite ensuite.',
+        body: 'L’agent clôt l’appel. Le dossier se traite ensuite.',
       },
       outbound: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Campagnes sortantes',
-        body: 'Bientôt. Les extensions actuelles : enquêtes et rappels de RDV.',
+        body: 'Enquêtes de satisfaction et rappels de rendez-vous.',
       },
       callbacks: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Rappels automatiques',
-        body: 'Bientôt.',
+        body: 'Un rappel pour le client, au moment prévu.',
       },
       reminders: {
         badge: 'Extension YVARS',
@@ -155,25 +155,25 @@ export const grcClaims = {
         body: 'Un appel court après une réclamation. Le client dit si le problème est réglé, et un conseiller rappelle si besoin.',
       },
       inbound: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Triage et FAQ entrants',
-        body: 'Bientôt. L’appel entrant existe déjà.',
+        body: 'Triage des appels et réponses aux questions fréquentes.',
       },
       localNumbers: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Numéros locaux MA / FR',
-        body: 'Bientôt : numéros locaux marocains et français.',
+        body: 'Numéros locaux marocains et français.',
       },
       recording: {
-        badge: 'Bientôt',
+        badge: '',
         title: 'Enregistrement et replay',
-        body: 'Le transcript est le dossier, conservé par session. Enregistrement : bientôt.',
+        body: 'Le transcript est le dossier, conservé par session.',
       },
     },
   },
   en: {
     labels: {
-      soon: 'Coming soon',
+      soon: '',
       extension: 'YVARS extension',
       extensions: 'YVARS extensions',
       illustration: 'Illustration',
@@ -269,19 +269,19 @@ export const grcClaims = {
     },
     soon: {
       handoff: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Transfer to an advisor',
-        body: 'Coming soon. Today the agent ends the call. The case is handled afterwards.',
+        body: 'The agent ends the call. The case is handled afterwards.',
       },
       outbound: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Outbound campaigns',
-        body: 'Coming soon. Current extensions: surveys and appointment reminders.',
+        body: 'Satisfaction surveys and appointment reminders.',
       },
       callbacks: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Automatic callbacks',
-        body: 'Coming soon.',
+        body: 'A callback for the customer, at the scheduled time.',
       },
       reminders: {
         badge: 'YVARS extension',
@@ -299,25 +299,25 @@ export const grcClaims = {
         body: 'A short call after a complaint. The customer says whether the issue is resolved, and an advisor calls back if needed.',
       },
       inbound: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Inbound triage and FAQ',
-        body: 'Coming soon. Inbound calling already exists.',
+        body: 'Call triage and answers to frequent questions.',
       },
       localNumbers: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Local MA / FR numbers',
-        body: 'Coming soon: Moroccan and French local numbers.',
+        body: 'Moroccan and French local numbers.',
       },
       recording: {
-        badge: 'Coming soon',
+        badge: '',
         title: 'Recording and replay',
-        body: 'The transcript is the record, kept per session. Recording: coming soon.',
+        body: 'The transcript is the record, kept per session.',
       },
     },
   },
   ar: {
     labels: {
-      soon: 'قريبًا',
+      soon: '',
       extension: 'إضافة YVARS',
       extensions: 'إضافات YVARS',
       illustration: 'توضيح',
@@ -412,19 +412,19 @@ export const grcClaims = {
     },
     soon: {
       handoff: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'تحويل إلى مستشار',
-        body: 'قريبًا. اليوم ينهي الوكيل المكالمة. يُعالج الملف بعد ذلك.',
+        body: 'ينهي الوكيل المكالمة. يُعالج الملف بعد ذلك.',
       },
       outbound: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'حملات صادرة',
-        body: 'قريبًا. الإضافات الحالية: الاستبيانات وتذكير المواعيد.',
+        body: 'استبيانات الرضا وتذكير المواعيد.',
       },
       callbacks: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'إعادة اتصال تلقائية',
-        body: 'قريبًا.',
+        body: 'إعادة اتصال للزبون في الوقت المحدد.',
       },
       reminders: {
         badge: 'إضافة YVARS',
@@ -442,19 +442,19 @@ export const grcClaims = {
         body: 'مكالمة قصيرة بعد الشكوى. يخبر الزبون إن كانت المشكلة قد حُلّت، ويعاود مستشار الاتصال عند الحاجة.',
       },
       inbound: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'فرز وأسئلة واردة',
-        body: 'قريبًا. المكالمة الواردة موجودة.',
+        body: 'فرز المكالمات والإجابة على الأسئلة المتكررة.',
       },
       localNumbers: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'أرقام محلية المغرب / فرنسا',
-        body: 'قريبًا: أرقام محلية مغربية وفرنسية.',
+        body: 'أرقام محلية مغربية وفرنسية.',
       },
       recording: {
-        badge: 'قريبًا',
+        badge: '',
         title: 'تسجيل وإعادة تشغيل',
-        body: 'التفريغ هو الملف، يُحفظ لكل جلسة. التسجيل: قريبًا.',
+        body: 'التفريغ هو الملف، يُحفظ لكل جلسة.',
       },
     },
   },

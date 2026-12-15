@@ -21,9 +21,6 @@ export default function GrcUseCases() {
         <div className="mt-10 grid gap-4 lg:grid-cols-2">
           {useCases.items.map((item, index) => {
             const Icon = icons[index] ?? ClipboardCheck;
-            const tone = item.status === 'soon' ? 'soon' : 'extension';
-            const badge =
-              item.status === 'soon' ? copy.grc.labels.soon : copy.grc.labels.extension;
             return (
               <article
                 key={item.title}
@@ -33,7 +30,9 @@ export default function GrcUseCases() {
                   <div className="icon-well">
                     <Icon className="size-5" aria-hidden />
                   </div>
-                  <StatusBadge tone={tone}>{badge}</StatusBadge>
+                  {item.status === 'extension' ? (
+                    <StatusBadge tone="extension">{copy.grc.labels.extension}</StatusBadge>
+                  ) : null}
                 </div>
                 <h3 className="mt-5 text-lg font-semibold tracking-tight text-foreground">
                   {item.title}

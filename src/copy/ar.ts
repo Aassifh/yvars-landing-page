@@ -22,6 +22,7 @@ export const ar: Copy = {
     why: 'لماذا YVARS',
     faq: 'الأسئلة الشائعة',
     about: 'من نحن',
+    grc: 'عرض GRC',
     cta: 'طلب عرض',
     participate: 'المشاركة',
     openMenu: 'فتح القائمة',
@@ -35,6 +36,7 @@ export const ar: Copy = {
     languages: 'دراسات تُجرى بالفرنسية والإنجليزية والعربية.',
     cta: 'طلب عرض',
     secondary: 'شاهدوا المنتج',
+    grc: 'عرض GRC',
     card: {
       eyebrow: 'دراسة مُنشأة',
       voiceChip: 'مقابلة صوتية',
